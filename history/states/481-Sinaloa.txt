@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=481
@@ -12,6 +13,18 @@ state={
 	
 	history={
 		owner = MEX
+=======
+state = {
+	id = 481
+	name = "STATE_481"
+	manpower = 1255094
+	resources = {
+		coal = 1
+	}
+	state_category = rural
+	history = {
+		owner = PGM
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			dockyard = 1
@@ -19,6 +32,7 @@ state={
 				naval_base = 3
 			}
 		}
+<<<<<<< Updated upstream
 		add_core_of = MEX
 		victory_points = {
 			7921 10
@@ -37,4 +51,21 @@ state={
 	
 
 	local_supplies=6.0 
+=======
+		victory_points = { 7921 10 }
+		add_core_of = PGM
+	}
+	provinces = {
+		1945
+		4946
+		7921
+		8003
+		8057
+		10853
+		10871
+		10895
+		12804
+	}
+	local_supplies = 6.0
+>>>>>>> Stashed changes
 }

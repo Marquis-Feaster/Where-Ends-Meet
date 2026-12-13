@@ -1,6 +1,7 @@
 state = {
 	id = 912
 	name = "STATE_912"
+<<<<<<< Updated upstream
 
 	manpower = 418058
 	state_category = rural
@@ -12,11 +13,20 @@ state = {
 			13258 1 
 		}
 
+=======
+	manpower = 418058
+	state_category = rural
+	history = {
+		owner = NEU
+		add_core_of = DEN
+		victory_points = { 13258 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 2
 		}
 	}
+<<<<<<< Updated upstream
 
 
 	provinces={
@@ -24,4 +34,8 @@ state = {
 	}
 	
 	local_supplies=0.000
+=======
+	provinces = { 332 11251 13258 }
+	local_supplies = 0.000
+>>>>>>> Stashed changes
 }

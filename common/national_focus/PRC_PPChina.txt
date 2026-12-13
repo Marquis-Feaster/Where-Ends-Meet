@@ -1,0 +1,276 @@
+focus_tree = {
+	id = PRC_PPChina
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = PRC
+		}
+	}
+	default = no
+	reset_on_civilwar = no
+	focus = {
+		id = Peace
+		icon = GFX_goal_unknown
+		x = -3
+		y = 0
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = War
+		icon = GFX_goal_unknown
+		x = 1
+		y = 0
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = Love
+		icon = GFX_goal_unknown
+		x = 9
+		y = 0
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = Blood
+		icon = GFX_goal_unknown
+		x = 5
+		y = 0
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = Year_Of_The_Meta_Dragon
+		icon = GFX_goal_unknown
+		x = 3
+		y = -2
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_Guanxi_Debate
+		icon = GFX_goal_unknown
+		x = -4
+		y = 1
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_Zhangzhou_Massacre
+		icon = GFX_goal_unknown
+		x = 0
+		y = 1
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = A_dual_government
+		icon = GFX_goal_unknown
+		x = -2
+		y = 1
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = Capitalist_And_Communist
+		icon = GFX_goal_unknown
+		x = -2
+		y = 2
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = Replace_Xia
+		icon = GFX_goal_unknown
+		x = -4
+		y = 2
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_New_Emperer
+		icon = GFX_goal_unknown
+		x = 4
+		y = 1
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = Replace_New_Tradition
+		icon = GFX_goal_unknown
+		x = 6
+		y = 1
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_Zhejiang_Counter_Attack
+		icon = GFX_goal_unknown
+		x = 2
+		y = 1
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_Second_Qing
+		icon = GFX_goal_unknown
+		x = 4
+		y = 2
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = Tear_Down_Maos_Portraits
+		icon = GFX_goal_unknown
+		x = 6
+		y = 2
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = A_cease_fire
+		icon = GFX_goal_unknown
+		x = 8
+		y = 1
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = A_peaceful_union
+		icon = GFX_goal_unknown
+		x = 8
+		y = 2
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_New_Republic_Of_China
+		icon = GFX_goal_unknown
+		x = 10
+		y = 1
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = Eco_Central_Democrocy
+		icon = GFX_goal_unknown
+		x = 10
+		y = 2
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = No_mercy
+		icon = GFX_goal_unknown
+		x = 0
+		y = 2
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = Xia_Have_Mercy_Because_I_Wont
+		icon = GFX_goal_unknown
+		x = 2
+		y = 2
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = For_Xia_And_China
+		icon = GFX_goal_unknown
+		x = -1
+		y = 4
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = For_Myself_And_My_Country
+		icon = GFX_goal_unknown
+		x = 7
+		y = 4
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_Second_Chinese_Civil_War_Continues
+		icon = GFX_goal_unknown
+		x = -4
+		y = 5
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = Xias_Declaration
+		icon = GFX_goal_unknown
+		x = 2
+		y = 5
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = For_The_Emperor
+		icon = GFX_goal_unknown
+		x = 4
+		y = 5
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = For_China
+		icon = GFX_goal_unknown
+		x = 10
+		y = 5
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_West
+		icon = GFX_goal_unknown
+		x = -6
+		y = 6
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_North
+		icon = GFX_goal_unknown
+		x = -2
+		y = 6
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_East
+		icon = GFX_goal_unknown
+		x = -4
+		y = 6
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_Mongols
+		icon = GFX_goal_unknown
+		x = -2
+		y = 7
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_Korean_Penisula_Problem
+		icon = GFX_goal_unknown
+		x = -4
+		y = 7
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_Tibetan_Troubles
+		icon = GFX_goal_unknown
+		x = -6
+		y = 7
+		cost = 10
+		completion_reward = {}
+	}
+}

@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 set_research_slots = 4
 set_stability = 1
 set_war_support = 0.48
@@ -34,3 +35,53 @@ add_ideas = {
 	the_US_navy
 }
 recruit_character = FOA_Hunter_Dunson
+=======
+set_research_slots = 4
+set_stability = 1
+set_war_support = 0.48
+set_politics = {
+	ruling_party = Federalism
+	last_election = "2060.11.3"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 3
+	communism = 2
+	fascism = 7
+	neutrality = 0
+	Conservative = 4
+	Liberal = 5
+	Patriot = 0
+	Federalism = 76
+	Socialism = 3
+	Militia = 0
+	Parlimentary_Federation = 0
+}
+add_manpower = 1284000
+set_oob = "FOA_2044"
+set_naval_oob = "unlock_marines"
+set_air_oob = "ENG_1939_air_legacy"
+capital = 361
+add_ideas = { federal_ideals federal_economy }
+recruit_character = FOA_Hunter_Dunson
+declare_war_on = {
+	target = PRC
+	type = puppet_wargoal_focus
+}
+puppet = FOC
+puppet = FCE
+puppet = FCA
+puppet = FAL
+puppet = PGC
+puppet = PGM
+puppet = PGQ
+create_faction = "North American Federal Alliance"
+add_to_faction = FAL
+add_to_faction = FCA
+add_to_faction = FCE
+add_to_faction = FOC
+add_to_faction = PGC
+add_to_faction = PCM
+add_to_faction = PGQ
+>>>>>>> Stashed changes

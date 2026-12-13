@@ -1,0 +1,20 @@
+set_research_slots = 3
+set_stability = .23
+set_war_support = .13
+set_politics = {
+	ruling_party = Patriot
+	last_election = "2035.3.2"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	communism = 2
+	fascism = 13
+	neutrality = 2
+	Conservative = 3
+	Patriot = 68
+	Federalism = 6
+	Socialism = 3
+	Parlimentary_Federation = 3
+}
+set_cosmetic_tag = UKR_Ukraine_Federal_Republic

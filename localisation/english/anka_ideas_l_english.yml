@@ -1,5 +1,17 @@
+<<<<<<< Updated upstream
 ﻿l_english:
  chinese_intervention:0 "Chinese Intervention"
  federal_ideals:0 "Federal Ideals"
  federal_economy:0 "Federal Economy"
  european_protector:0 "European Protector"
+=======
+﻿l_english:
+ chinese_intervention:0 "Chinese Intervention"
+ federal_ideals:0 "Federal Ideals"
+ federal_economy:0 "Federal Economy"
+ european_protector:0 "European Protector"
+ the_USMC:0 "The USMC"
+ the_US_Army:0 "The US Army"
+ the_US_navy:0 "The US Navy"
+ the_US_airforce:0 "The US Airforce"
+>>>>>>> Stashed changes

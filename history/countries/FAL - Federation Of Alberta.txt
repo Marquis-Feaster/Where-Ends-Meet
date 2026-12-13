@@ -1,0 +1,18 @@
+set_research_slots = 3
+set_stability = 0.5
+set_war_support = 0.5
+set_politics = {
+	ruling_party = Federalism
+	last_election = "2060.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	neutrality = 8
+	Conservative = 16
+	Liberal = 13
+	Patriot = 3
+	Federalism = 42
+	Militia = 18
+}
+set_cosmetic_tag = FAL_Federation_Of_Alberta

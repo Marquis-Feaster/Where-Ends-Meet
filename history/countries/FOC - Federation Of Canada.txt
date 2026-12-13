@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 set_research_slots = 2
 set_stability = .97
 set_war_support = 0.3
@@ -16,3 +17,27 @@ set_popularities = {
 add_manpower = 239000
 capital = 276
 recruit_character = FOC_Canadian_Federal_Congress
+=======
+set_research_slots = 2
+set_stability = .97
+set_war_support = 0.3
+set_politics = {
+	ruling_party = Federalism
+	last_election = "2060.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 0
+	communism = 3
+	fascism = 0
+	neutrality = 0
+	Liberal = 11
+	Patriot = 13
+	Federalism = 69
+	Socialism = 4
+}
+add_manpower = 239000
+capital = 276
+set_cosmetic_tag = FOC_Federation_Of_Canada
+>>>>>>> Stashed changes

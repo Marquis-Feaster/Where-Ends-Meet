@@ -1,0 +1,19 @@
+set_research_slots = 5
+set_stability = .96
+set_war_support = 1
+set_politics = {
+	ruling_party = Patriot
+	last_election = "2060.5.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 15
+	Liberal = 22
+	Patriot = 53
+	Socialism = 10
+}
+declare_war_on = {
+	target = INS
+	type = annex_everything
+}

@@ -3,6 +3,7 @@ state = {
 	name = "STATE_909"
 	manpower = 152520
 	state_category = rural
+<<<<<<< Updated upstream
 	
 	history = {
 
@@ -15,10 +16,16 @@ state = {
 			317 3  # Flensburg
 		}
 
+=======
+	history = {
+		owner = CEU
+		victory_points = { 317 3 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			arms_factory = 1
 		}
+<<<<<<< Updated upstream
 		
 	}
 
@@ -27,4 +34,10 @@ state = {
  	}
 
 	local_supplies = 0.0 
+=======
+		add_core_of = CEU
+	}
+	provinces = { 317 3231 11366 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

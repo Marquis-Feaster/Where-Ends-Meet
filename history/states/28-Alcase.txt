@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=28
@@ -17,6 +18,22 @@ state={
 		}
 		#victory_points = { 6529 1 }
 		#victory_points = { 549 1 }
+=======
+state = {
+	id = 28
+	name = "STATE_28"
+	manpower = 1915600
+	state_category = city
+	resources = {
+		steel = 42
+		coal = 5
+	}
+	history = {
+		owner = WEU
+		add_dynamic_modifier = {
+			modifier = FRA_maginot_line_dynamic_modifier
+		}
+>>>>>>> Stashed changes
 		victory_points = { 678 5 }
 		victory_points = { 9503 5 }
 		victory_points = { 9559 10 }
@@ -25,6 +42,7 @@ state={
 			industrial_complex = 3
 			549 = {
 				bunker = 10
+<<<<<<< Updated upstream
 
 			}
 			678 = {
@@ -34,6 +52,14 @@ state={
 			3629 = {
 				bunker = 10
 
+=======
+			}
+			678 = {
+				bunker = 10
+			}
+			3629 = {
+				bunker = 10
+>>>>>>> Stashed changes
 			}
 			6529 = {
 				bunker = 10
@@ -43,6 +69,7 @@ state={
 			}
 			9559 = {
 				bunker = 10
+<<<<<<< Updated upstream
 
 			}
 			11502 = {
@@ -54,11 +81,21 @@ state={
 
 		}
 		add_core_of = FRA
+=======
+			}
+			11502 = {
+				bunker = 10
+			}
+			anti_air_building = 5
+			air_base = 5
+		}
+>>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				industrial_complex = 4
 			}
 		}
+<<<<<<< Updated upstream
 	}
 
 	provinces={
@@ -66,4 +103,19 @@ state={
 	}
 
 	local_supplies=14.0 
+=======
+		add_core_of = WEU
+	}
+	provinces = {
+		549
+		678
+		1346
+		3629
+		6529
+		9503
+		9559
+		11502
+	}
+	local_supplies = 14.0
+>>>>>>> Stashed changes
 }

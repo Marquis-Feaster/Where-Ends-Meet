@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=310
@@ -9,12 +10,22 @@ state={
 	history={
 		owner = FRA
 		add_core_of = CAY
+=======
+state = {
+	id = 310
+	name = "STATE_310"
+	manpower = 47341
+	state_category = pastoral
+	history = {
+		owner = WEU
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 1
 			12885 = {
 				naval_base = 1
 			}
 		}
+<<<<<<< Updated upstream
 		victory_points = {
 			12885 1 
 		}
@@ -25,4 +36,11 @@ state={
 	}
 
 	local_supplies=0.0 
+=======
+		victory_points = { 12885 1 }
+		add_core_of = WEU
+	}
+	provinces = { 4934 12885 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

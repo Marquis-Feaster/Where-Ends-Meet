@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=684
@@ -7,6 +8,15 @@ state={
 
 	history={
 		owner = JAP
+=======
+state = {
+	id = 684
+	name = "STATE_684"
+	manpower = 42357
+	state_category = small_island
+	history = {
+		owner = AST
+>>>>>>> Stashed changes
 		add_core_of = FSM
 		buildings = {
 			infrastructure = 2
@@ -37,6 +47,7 @@ state={
 				naval_base = 1
 			}
 		}
+<<<<<<< Updated upstream
 		victory_points = {
 			2489 5 
 		}
@@ -47,14 +58,38 @@ state={
 			natural_harbor = 2489
 		}
 		
+=======
+		victory_points = { 2489 5 }
+		victory_points = { 13028 1 }
+		strategic_province_location = {
+			natural_harbor = 2489
+		}
+>>>>>>> Stashed changes
 		strategic_state_location = {
 			favorable_approach = 13031
 		}
 	}
+<<<<<<< Updated upstream
 
 	provinces={
 		2489 13027 13028 13029 13030 13031 13032 13033 13034 13035 13036 
 	}
 
 	local_supplies=0.0 
+=======
+	provinces = {
+		2489
+		13027
+		13028
+		13029
+		13030
+		13031
+		13032
+		13033
+		13034
+		13035
+		13036
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

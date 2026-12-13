@@ -1,0 +1,321 @@
+focus_tree = {
+	id = ISR_Israel
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ISR
+		}
+	}
+	default = no
+	reset_on_civilwar = no
+	focus = {
+		id = The_Year_Of_Our_Victory
+		icon = GFX_goal_unknown
+		x = -6
+		y = 3
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = Continue_Our_Domination
+		icon = GFX_goal_unknown
+		x = -9
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Year_Of_Our_Victory
+		}
+		mutually_exclusive = {
+			focus = Delay_The_Inevitable
+		}
+	}
+	focus = {
+		id = Delay_The_Inevitable
+		icon = GFX_goal_unknown
+		x = -3
+		y = 4
+		cost = 10
+		completion_reward = {}
+		mutually_exclusive = {
+			focus = Continue_Our_Domination
+		}
+		prerequisite = {
+			focus = The_Year_Of_Our_Victory
+		}
+	}
+	focus = {
+		id = Secure_The_Federation
+		icon = GFX_goal_unknown
+		x = 0
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Delay_The_Inevitable
+		}
+	}
+	focus = {
+		id = Prepare_Operation_Blue_Fox
+		icon = GFX_goal_unknown
+		x = -12
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Continue_Our_Domination
+		}
+	}
+	focus = {
+		id = Plan_West
+		icon = GFX_goal_unknown
+		x = -15
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Prepare_Operation_Blue_Fox
+		}
+	}
+	focus = {
+		id = Plan_East
+		icon = GFX_goal_unknown
+		x = -9
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Prepare_Operation_Blue_Fox
+		}
+	}
+	focus = {
+		id = Plan_North
+		icon = GFX_goal_unknown
+		x = -3
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Secure_The_Federation
+		}
+	}
+	focus = {
+		id = Plan_South
+		icon = GFX_goal_unknown
+		x = 3
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Secure_The_Federation
+		}
+	}
+	focus = {
+		id = Revenge_For_Ottoman_Rule
+		icon = GFX_goal_unknown
+		x = -3
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Plan_North
+		}
+	}
+	focus = {
+		id = Sqaush_The_Sudanese
+		icon = GFX_goal_unknown
+		x = 3
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Plan_South
+		}
+	}
+	focus = {
+		id = The_Western_Muslims
+		icon = GFX_goal_unknown
+		x = -15
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Plan_West
+		}
+	}
+	focus = {
+		id = The_Eastern_Muslims
+		icon = GFX_goal_unknown
+		x = -9
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Plan_East
+		}
+	}
+	focus = {
+		id = War_Preparations
+		icon = GFX_goal_unknown
+		x = -6
+		y = 9
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Revenge_For_Ottoman_Rule
+			focus = The_Eastern_Muslims
+		}
+		prerequisite = {
+			focus = Sqaush_The_Sudanese
+			focus = The_Western_Muslims
+		}
+	}
+	focus = {
+		id = Reform_The_IDF
+		icon = GFX_goal_unknown
+		x = -20
+		y = 3
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = Purchase_American_Tanks
+		icon = GFX_goal_unknown
+		x = -22
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Reform_The_IDF
+		}
+	}
+	focus = {
+		id = Purchase_Euro_Fighters
+		icon = GFX_goal_unknown
+		x = -18
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Reform_The_IDF
+		}
+	}
+	focus = {
+		id = The_IGF
+		icon = GFX_goal_unknown
+		x = -23
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Reverse_Engineer
+		}
+	}
+	focus = {
+		id = The_IAF
+		icon = GFX_goal_unknown
+		x = -20
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Reverse_Engineer
+		}
+	}
+	focus = {
+		id = The_IN
+		icon = GFX_goal_unknown
+		x = -17
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Reverse_Engineer
+		}
+	}
+	focus = {
+		id = Fund_Israeli_Exo_Suits
+		icon = GFX_goal_unknown
+		x = -23
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_IGF
+		}
+	}
+	focus = {
+		id = New_Israeli_Tanks
+		icon = GFX_goal_unknown
+		x = -23
+		y = 8
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Fund_Israeli_Exo_Suits
+		}
+	}
+	focus = {
+		id = Reverse_Engineer
+		icon = GFX_goal_unknown
+		x = -20
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Purchase_American_Tanks
+		}
+		prerequisite = {
+			focus = Purchase_Euro_Fighters
+		}
+	}
+	focus = {
+		id = New_Israeli_Fighters
+		icon = GFX_goal_unknown
+		x = -20
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_IAF
+		}
+	}
+	focus = {
+		id = Missiles_For_Days
+		icon = GFX_goal_unknown
+		x = -20
+		y = 8
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = New_Israeli_Fighters
+		}
+	}
+	focus = {
+		id = New_Naval_Fighters
+		icon = GFX_goal_unknown
+		x = -17
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_IN
+		}
+	}
+	focus = {
+		id = Masters_Of_The_Western_Medditerarainian
+		icon = GFX_goal_unknown
+		x = -17
+		y = 8
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = New_Naval_Fighters
+		}
+	}
+	continuous_focus_position = {
+		x = 10000
+		y = 10000
+	}
+}

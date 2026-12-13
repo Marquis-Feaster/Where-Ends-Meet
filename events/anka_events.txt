@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 add_namespace = FOA_Events
 country_event = {
 	id = FOA_Events.1
@@ -19,3 +20,38 @@ country_event = {
 	}
 	is_triggered_only = yes
 }
+=======
+add_namespace = FOA_Events
+add_namespace = WEM_News
+country_event = {
+	id = FOA_Events.1
+	title = FOA_Events.1.t
+	desc = FOA_Events.1.d
+	picture = GFX_report_event_FOA_Events_1
+	option = {
+		name = The_Bear
+		complete_national_focus = The_Bear
+	}
+	timeout_days = 30
+	option = {
+		name = The_Dragon
+		complete_national_focus = The_Dragon
+	}
+	option = {
+		name = The_Gazelle
+		complete_national_focus = The_Gazelle
+	}
+	is_triggered_only = yes
+}
+news_event = {
+	id = FOA_Events.2
+	title = FOA_Events.2.t
+	desc = FOA_Events.2.d
+	picture = GFX_report_event_FOA_Events_2
+	is_triggered_only = yes
+	option = {
+		name = FOA_Events.2.a
+	}
+	major = yes
+}
+>>>>>>> Stashed changes

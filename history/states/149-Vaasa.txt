@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state = {
 	id = 149
@@ -28,6 +29,19 @@ state = {
 			6141 1
 		}
 
+=======
+state = {
+	id = 149
+	name = "STATE_149"
+	manpower = 594860
+	state_category = town
+	history = {
+		owner = NEU
+		victory_points = { 3122 2 }
+		victory_points = { 66 1 }
+		victory_points = { 6013 1 }
+		victory_points = { 6141 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 2
@@ -35,6 +49,7 @@ state = {
 				naval_base = 1
 			}
 		}
+<<<<<<< Updated upstream
 		
 	}
 
@@ -43,4 +58,29 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		add_core_of = NEU
+	}
+	provinces = {
+		63
+		66
+		3119
+		3122
+		3172
+		6013
+		6138
+		6141
+		6198
+		9038
+		9156
+		9166
+		9219
+		11033
+		11065
+		11126
+		11144
+		13113
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

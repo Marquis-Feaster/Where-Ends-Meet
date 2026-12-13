@@ -1,5 +1,6 @@
 state = {
 	id = 200
+<<<<<<< Updated upstream
 	name = "STATE_200" # Zaporozhe
 	manpower = 1294082
 	state_category = town
@@ -23,16 +24,48 @@ state = {
 			
 		}
 		
+=======
+	name = "STATE_200"
+	manpower = 1294082
+	state_category = town
+	history = {
+		owner = UKR
+		add_core_of = SOV
+		add_core_of = UKR
+		victory_points = { 11405 1 }
+		buildings = {
+			infrastructure = 3
+			air_base = 3
+			11405 = {
+				dam = 1
+			}
+		}
+>>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				industrial_complex = 1
 			}
 		}
 	}
+<<<<<<< Updated upstream
 
 	provinces = {
 		429 588 3399 3767 6596 9571 9729 11405 11700 
 	}
 
 	local_supplies = 0.0 
+=======
+	provinces = {
+		429
+		588
+		3399
+		3767
+		6596
+		9571
+		9729
+		11405
+		11700
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

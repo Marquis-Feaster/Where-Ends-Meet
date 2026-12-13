@@ -1,0 +1,15 @@
+set_research_slots = 4
+set_stability = 1
+set_war_support = 1
+set_politics = {
+	ruling_party = Federalism
+	last_election = "2060.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	neutrality = 0
+	Liberal = 0
+	Federalism = 100
+}
+set_cosmetic_tag = IEU_Iberian_EU

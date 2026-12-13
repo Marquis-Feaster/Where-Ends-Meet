@@ -1,5 +1,6 @@
 state = {
 	id = 928
+<<<<<<< Updated upstream
 	name = "STATE_928" #KYME
 
 	manpower = 43457
@@ -35,3 +36,30 @@ state = {
 	local_supplies = 0.0
 }
 
+=======
+	name = "STATE_928"
+	manpower = 43457
+	state_category = rural
+	history = {
+		owner = NEU
+		victory_points = { 3061 2 }
+		victory_points = { 9183 1 }
+		victory_points = { 6082 1 }
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = NEU
+	}
+	provinces = {
+		52
+		139
+		3061
+		6082
+		6186
+		9183
+		11056
+		13105
+	}
+	local_supplies = 0.0
+}
+>>>>>>> Stashed changes

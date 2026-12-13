@@ -2,6 +2,7 @@ state = {
 	id = 294
 	name = "STATE_294"
 	manpower = 369000
+<<<<<<< Updated upstream
 	
 	state_category = rural
 	
@@ -18,10 +19,24 @@ state = {
 			infrastructure = 1
 			arms_factory = 1
 			industrial_complex = 1 
+=======
+	state_category = rural
+	resources = {
+		oil = 1
+	}
+	history = {
+		owner = AMA
+		add_core_of = OMA
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+			industrial_complex = 1
+>>>>>>> Stashed changes
 			10760 = {
 				naval_base = 3
 			}
 		}
+<<<<<<< Updated upstream
 
 		victory_points = {
 			10760 3 # Muscat
@@ -34,4 +49,10 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		victory_points = { 10760 3 }
+	}
+	provinces = { 1947 4993 8002 8020 10760 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

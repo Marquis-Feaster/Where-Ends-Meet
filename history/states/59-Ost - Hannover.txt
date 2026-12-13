@@ -3,6 +3,7 @@ state = {
 	name = "STATE_59"
 	manpower = 2438286
 	resources = {
+<<<<<<< Updated upstream
 		oil = 2 # was: 4
 	}
 	
@@ -31,11 +32,23 @@ state = {
 			6377 10 # Hannover
 		}
 
+=======
+		oil = 2
+	}
+	state_category = large_city
+	history = {
+		owner = CEU
+		victory_points = { 3326 5 }
+		victory_points = { 374 2 }
+		victory_points = { 6298 1 }
+		victory_points = { 6377 10 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 4
 			arms_factory = 2
 			industrial_complex = 1
 			dockyard = 2
+<<<<<<< Updated upstream
 			6325 = { # Buxtehude
 				naval_base = 1
 			}
@@ -44,15 +57,28 @@ state = {
 			}
 		}
 
+=======
+			6325 = {
+				naval_base = 1
+			}
+			374 = {
+				naval_base = 1
+			}
+		}
+>>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				air_base = 6
 				arms_factory = 4
+<<<<<<< Updated upstream
 				# Two more than before due to "Establish the Reichswerke"
+=======
+>>>>>>> Stashed changes
 				industrial_complex = 5
 				dockyard = 3
 			}
 		}
+<<<<<<< Updated upstream
 	}
 
 	provinces = {
@@ -60,4 +86,29 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		add_core_of = CEU
+	}
+	provinces = {
+		374
+		526
+		3271
+		3326
+		3395
+		6218
+		6263
+		6298
+		6325
+		6349
+		6377
+		6513
+		9238
+		9264
+		9375
+		11402
+		11468
+		11493
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

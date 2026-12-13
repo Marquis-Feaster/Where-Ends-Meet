@@ -1,6 +1,7 @@
 state = {
 	id = 152
 	name = "STATE_152"
+<<<<<<< Updated upstream
 	manpower = 675377 # was 2275377
 	
 	state_category = city
@@ -29,11 +30,29 @@ state = {
 			9665 3
 		}
 
+=======
+	manpower = 675377
+	state_category = city
+	resources = {
+		steel = 15
+		aluminium = 1
+		coal = 4
+	}
+	history = {
+		owner = CEU
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+		victory_points = { 688 10 }
+		victory_points = { 9665 3 }
+>>>>>>> Stashed changes
 		1938.3.12 = {
 			owner = GER
 			controller = GER
 			add_core_of = GER
 		}
+<<<<<<< Updated upstream
 	}
 
 	provinces = {
@@ -41,4 +60,17 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		add_core_of = CEU
+	}
+	provinces = {
+		688
+		3684
+		3703
+		6691
+		6708
+		9665
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

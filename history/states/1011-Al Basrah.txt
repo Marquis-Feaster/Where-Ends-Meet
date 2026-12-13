@@ -1,11 +1,15 @@
 state = {
 	id = 1011
 	name = "STATE_1011"
+<<<<<<< Updated upstream
 
+=======
+>>>>>>> Stashed changes
 	resources = {
 		steel = 4
 		aluminium = 7
 	}
+<<<<<<< Updated upstream
 	
 	state_category = town
 	manpower = 980164
@@ -27,6 +31,18 @@ state = {
 
 		buildings = {
 			infrastructure = 2 #was: 5
+=======
+	state_category = town
+	manpower = 980164
+	history = {
+		owner = AMA
+		add_core_of = IRQ
+		victory_points = { 2089 5 }
+		victory_points = { 8001 3 }
+		victory_points = { 12726 1 }
+		buildings = {
+			infrastructure = 2
+>>>>>>> Stashed changes
 			arms_factory = 1
 			industrial_complex = 1
 			2089 = {
@@ -34,9 +50,19 @@ state = {
 			}
 		}
 	}
+<<<<<<< Updated upstream
 	
 	provinces = {
 		78 2004 2089 7977 8001 12726 
+=======
+	provinces = {
+		78
+		2004
+		2089
+		7977
+		8001
+		12726
+>>>>>>> Stashed changes
 	}
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000

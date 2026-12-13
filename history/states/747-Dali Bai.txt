@@ -1,6 +1,7 @@
 state = {
 	id = 747
 	name = "STATE_747"
+<<<<<<< Updated upstream
 	
 	manpower = 1000000
 	buildings_max_level_factor = 1.000
@@ -21,6 +22,16 @@ state = {
 			10863 1 # Heshun  
 		}
 
+=======
+	manpower = 1000000
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	history = {
+		owner = PRC
+		add_core_of = PRC
+		victory_points = { 7965 3 }
+		victory_points = { 10863 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 		}
@@ -28,6 +39,7 @@ state = {
 			if = {
 				limit = {
 					NOT = {
+<<<<<<< Updated upstream
 						has_dlc = "Waking the Tiger" 
 					}
 
@@ -47,4 +59,28 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+						has_dlc = "Waking the Tiger"
+					}
+				}
+				CHI = {
+					transfer_state = PREV
+				}
+			}
+		}
+	}
+	provinces = {
+		4559
+		4937
+		5009
+		7965
+		7976
+		8126
+		10413
+		10863
+		12789
+		12898
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

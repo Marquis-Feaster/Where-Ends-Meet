@@ -2,6 +2,7 @@ state = {
 	id = 56
 	name = "STATE_56"
 	manpower = 2058467
+<<<<<<< Updated upstream
 	
 	state_category = city
 
@@ -24,6 +25,14 @@ state = {
 			11388 5 # Münster
 		}
 
+=======
+	state_category = city
+	history = {
+		owner = CEU
+		victory_points = { 241 5 }
+		victory_points = { 11360 1 }
+		victory_points = { 11388 5 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 2
@@ -40,12 +49,16 @@ state = {
 			}
 			air_base = 3
 		}
+<<<<<<< Updated upstream
 		
+=======
+>>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				industrial_complex = 4
 				dockyard = 3
 				241 = {
+<<<<<<< Updated upstream
 					naval_facility = 1 # Wilhelmshaven Naval Dockyards
 				}
 			}
@@ -57,4 +70,25 @@ state = {
 	}
 
 	local_supplies = 14.0 
+=======
+					naval_facility = 1
+				}
+			}
+		}
+		add_core_of = CEU
+	}
+	provinces = {
+		241
+		247
+		309
+		336
+		3234
+		9281
+		11233
+		11264
+		11360
+		11388
+	}
+	local_supplies = 14.0
+>>>>>>> Stashed changes
 }

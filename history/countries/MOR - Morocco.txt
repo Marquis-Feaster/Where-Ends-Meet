@@ -1,0 +1,17 @@
+set_research_slots = 3
+set_stability = .45
+set_war_support = 1
+set_politics = {
+	ruling_party = Patriot
+	last_election = "2048.5.2"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 3
+	fascism = 17
+	Conservative = 8
+	Liberal = 1
+	Patriot = 70
+	Federalism = 1
+}

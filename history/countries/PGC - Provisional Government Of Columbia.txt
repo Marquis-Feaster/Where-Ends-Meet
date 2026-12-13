@@ -1,0 +1,15 @@
+set_research_slots = 1
+set_stability = 0.5
+set_war_support = 0.5
+set_politics = {
+	ruling_party = Federalism
+	last_election = "2040.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	Patriot = 22
+	Federalism = 14
+	Militia = 64
+}
+set_cosmetic_tag = PGC_Provisional_Government_Of_Columbia

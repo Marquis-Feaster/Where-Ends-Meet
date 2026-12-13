@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=555
@@ -11,10 +12,22 @@ state={
 		add_core_of = ANU
 		add_core_of = JAP
 		#add_claim_by = SOV # Removed because of too much aggression
+=======
+state = {
+	id = 555
+	name = "STATE_555"
+	manpower = 15000
+	state_category = tiny_island
+	history = {
+		owner = SOV
+		add_core_of = ANU
+		add_core_of = JAP
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			1399 = {
 				naval_base = 3
+<<<<<<< Updated upstream
 
 			}
 
@@ -27,4 +40,11 @@ state={
 	}
 
 	local_supplies=0.0 
+=======
+			}
+		}
+	}
+	provinces = { 1399 1515 13037 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

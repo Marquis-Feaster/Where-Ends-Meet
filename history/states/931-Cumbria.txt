@@ -1,4 +1,5 @@
 state = {
+<<<<<<< Updated upstream
 	id=931
 	name="STATE_931"
 	manpower = 745101
@@ -22,5 +23,24 @@ state = {
 	provinces = {
 		219 6399 9285 11332 
 	}
+=======
+	id = 931
+	name = "STATE_931"
+	manpower = 745101
+	state_category = town
+	resources = {
+		steel = 20
+		aluminium = 5
+	}
+	history = {
+		owner = ENG
+		add_core_of = ENG
+		victory_points = { 11332 3 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = { 219 6399 9285 11332 }
+>>>>>>> Stashed changes
 	local_supplies = 0.000
 }

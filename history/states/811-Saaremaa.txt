@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=811
@@ -20,4 +21,21 @@ state={
 	manpower=32370
 	buildings_max_level_factor=1.000
 	state_category=small_island
+=======
+state = {
+	id = 811
+	name = "STATE_811"
+	history = {
+		owner = EEU
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = { 185 1 }
+		add_core_of = EST
+	}
+	provinces = { 185 6201 }
+	manpower = 32370
+	buildings_max_level_factor = 1.000
+	state_category = small_island
+>>>>>>> Stashed changes
 }

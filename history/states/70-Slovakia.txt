@@ -1,4 +1,5 @@
 state = {
+<<<<<<< Updated upstream
 
 	id = 70
 
@@ -16,6 +17,17 @@ state = {
 
 		owner = CZE
 		
+=======
+	id = 70
+	name = "STATE_70"
+	manpower = 1230500
+	state_category = city
+	resources = {
+		tungsten = 1
+	}
+	history = {
+		owner = EEU
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 3
@@ -29,6 +41,7 @@ state = {
 					}
 				}
 			}
+<<<<<<< Updated upstream
 
 		}
 
@@ -47,10 +60,19 @@ state = {
 		add_core_of = CZE
 		add_core_of = SLO
 
+=======
+		}
+		victory_points = { 9692 10 }
+		victory_points = { 11539 5 }
+		victory_points = { 541 2 }
+		add_core_of = CZE
+		add_core_of = SLO
+>>>>>>> Stashed changes
 		1939.3.14 = {
 			owner = SLO
 			controller = SLO
 		}
+<<<<<<< Updated upstream
 		
 	}
 
@@ -59,4 +81,17 @@ state = {
 	}
 
 	local_supplies = 3.0 
+=======
+	}
+	provinces = {
+		541
+		3484
+		3537
+		9539
+		9692
+		11522
+		11539
+	}
+	local_supplies = 3.0
+>>>>>>> Stashed changes
 }

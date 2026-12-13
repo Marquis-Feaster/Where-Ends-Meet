@@ -4,6 +4,7 @@ state = {
 	resources = {
 		tungsten = 1.000
 	}
+<<<<<<< Updated upstream
 
 	history = {
 		owner = XSM
@@ -11,10 +12,16 @@ state = {
 		add_core_of = CHI
 		add_core_of = PRC
 
+=======
+	history = {
+		owner = PRC
+		add_core_of = PRC
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
 		}
+<<<<<<< Updated upstream
 
 		victory_points = {
 			7911 1 # Tianshui
@@ -30,12 +37,27 @@ state = {
 					has_dlc = "No Compromise, No Surrender" 
 				}
 				XIC = { transfer_state = PREV }
+=======
+		victory_points = { 7911 1 }
+		victory_points = { 2022 3 }
+		1936.1.1 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+				XIC = {
+					transfer_state = PREV
+				}
+>>>>>>> Stashed changes
 				add_core_of = XIC
 				add_core_of = GSM
 				remove_core_of = XSM
 			}
 		}
+<<<<<<< Updated upstream
 
+=======
+>>>>>>> Stashed changes
 		1938.10.25 = {
 			IF = {
 				limit = {
@@ -49,21 +71,46 @@ state = {
 			}
 			IF = {
 				limit = {
+<<<<<<< Updated upstream
 					has_dlc = "No Compromise, No Surrender" 
 				}
 				remove_core_of = XIC
 			}		
+=======
+					has_dlc = "No Compromise, No Surrender"
+				}
+				remove_core_of = XIC
+			}
+>>>>>>> Stashed changes
 			owner = CHI
 			controller = CHI
 		}
 	}
+<<<<<<< Updated upstream
 
 	provinces = {
 		531 556 1647 1933 2022 4313 7397 7911 12797 12882 
+=======
+	provinces = {
+		531
+		556
+		1647
+		1933
+		2022
+		4313
+		7397
+		7911
+		12797
+		12882
+>>>>>>> Stashed changes
 	}
 	manpower = 2705400
 	buildings_max_level_factor = 1.000
 	state_category = rural
+<<<<<<< Updated upstream
 
 	local_supplies = 0.0 
+=======
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state = {
 	id = 849
@@ -18,12 +19,29 @@ state = {
 		victory_points = { #Foggia
 			883 3
 		}
+=======
+state = {
+	id = 849
+	name = "STATE_849"
+	manpower = 2642000
+	state_category = city
+	history = {
+		owner = CEU
+		victory_points = { 9784 3 }
+		victory_points = { 11998 3 }
+		victory_points = { 11837 15 }
+		victory_points = { 883 3 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
 			dockyard = 4
 			air_base = 5
+<<<<<<< Updated upstream
 			11837 = { #Taranto
+=======
+			11837 = {
+>>>>>>> Stashed changes
 				naval_base = 10
 				naval_headquarters = {
 					level = 1
@@ -32,6 +50,7 @@ state = {
 					}
 				}
 			}
+<<<<<<< Updated upstream
 			9784 = { #Bari
 				naval_base = 3
 			}
@@ -39,14 +58,34 @@ state = {
 		add_core_of = ITA
 		add_core_of = TTS
 
+=======
+			9784 = {
+				naval_base = 3
+			}
+		}
+>>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				dockyard = 5
 			}
 		}
+<<<<<<< Updated upstream
 	}
 	provinces = {
 		883	6843 6939 6980 6979 9784 11837 11998
+=======
+		add_core_of = CEU
+	}
+	provinces = {
+		883
+		6843
+		6939
+		6980
+		6979
+		9784
+		11837
+		11998
+>>>>>>> Stashed changes
 	}
 	local_supplies = 0.000
 }

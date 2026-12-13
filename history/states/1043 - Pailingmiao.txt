@@ -3,6 +3,7 @@ state = {
 	name = "STATE_1043"
 	manpower = 3500
 	state_category = pastoral
+<<<<<<< Updated upstream
 
 	resources = {
 		coal = 1 #initial distribution
@@ -16,10 +17,19 @@ state = {
 		add_core_of = PRC
 		add_core_of = MEN
 
+=======
+	resources = {
+		coal = 1
+	}
+	history = {
+		owner = PRC
+		add_core_of = PRC
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1
 		}
+<<<<<<< Updated upstream
 
 		victory_points = {
 			12331 1 # Pailingmiao
@@ -31,6 +41,11 @@ state = {
 		7048 12331 
 	}
 
+=======
+		victory_points = { 12331 1 }
+	}
+	provinces = { 7048 12331 }
+>>>>>>> Stashed changes
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.0
 }

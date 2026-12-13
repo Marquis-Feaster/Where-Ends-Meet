@@ -1,5 +1,6 @@
 state = {
 	id = 978
+<<<<<<< Updated upstream
 	name = "STATE_978" # Baden
 	manpower = 2056854
 
@@ -27,11 +28,25 @@ state = {
 			6712 1 #Freiburg
 		}
 
+=======
+	name = "STATE_978"
+	manpower = 2056854
+	resources = {
+		aluminium = 6
+	}
+	state_category = large_city
+	history = {
+		owner = CEU
+		victory_points = { 3530 10 }
+		victory_points = { 11640 1 }
+		victory_points = { 6712 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			arms_factory = 2
 			air_base = 1
 		}
+<<<<<<< Updated upstream
 
 		set_demilitarized_zone = yes
 		
@@ -45,6 +60,12 @@ state = {
 				# From "The Four Year Plan"
 				industrial_complex = 2
 				#Westwall Forts
+=======
+		1939.1.1 = {
+			buildings = {
+				arms_factory = 3
+				industrial_complex = 2
+>>>>>>> Stashed changes
 				3530 = {
 					bunker = 2
 				}
@@ -59,6 +80,7 @@ state = {
 				}
 			}
 		}
+<<<<<<< Updated upstream
 	}
 
 	provinces = {
@@ -67,4 +89,19 @@ state = {
 	
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.0 
+=======
+		add_core_of = CEU
+	}
+	provinces = {
+		3530
+		3679
+		3692
+		6542
+		6568
+		6712
+		11640
+	}
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

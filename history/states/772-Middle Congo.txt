@@ -1,13 +1,20 @@
+<<<<<<< Updated upstream
 
 state = {
 	id = 772
 	name = "STATE_772" # Middle Congo (Brazzaville)
 
+=======
+state = {
+	id = 772
+	name = "STATE_772"
+>>>>>>> Stashed changes
 	manpower = 746415
 	state_category = pastoral
 	resources = {
 		rubber = 2
 	}
+<<<<<<< Updated upstream
 
 	history = {
 
@@ -22,12 +29,20 @@ state = {
 			12975 1 #Loango
 		}
 
+=======
+	history = {
+		owner = COG
+		add_core_of = RCG
+		victory_points = { 8193 3 }
+		victory_points = { 12975 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			12975 = {
 				naval_base = 1
 			}
 		}
+<<<<<<< Updated upstream
 
 	}
 
@@ -36,4 +51,9 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+	}
+	provinces = { 2192 3109 6008 8193 12975 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

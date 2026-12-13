@@ -2,6 +2,7 @@ state = {
 	id = 972
 	name = "STATE_972"
 	manpower = 353750
+<<<<<<< Updated upstream
 	
 	state_category = town
 	
@@ -32,11 +33,31 @@ state = {
 
 		}
 
+=======
+	state_category = town
+	resources = {
+		steel = 2
+	}
+	history = {
+		owner = CEU
+		victory_points = { 557 1 }
+		buildings = {
+			infrastructure = 3
+			anti_air_building = 1
+			5283 = {
+				bunker = 1
+			}
+			11525 = {
+				dam = 1
+			}
+		}
+>>>>>>> Stashed changes
 		1938.9.30 = {
 			owner = GER
 			controller = GER
 			add_core_of = GER
 		}
+<<<<<<< Updated upstream
 
 	}
 
@@ -45,4 +66,10 @@ state = {
 	}
 	local_supplies = 0.0 
 
+=======
+		add_core_of = CEU
+	}
+	provinces = { 543 557 5283 7857 11525 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

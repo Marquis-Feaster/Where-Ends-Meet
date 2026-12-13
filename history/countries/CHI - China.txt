@@ -1,0 +1,18 @@
+set_research_slots = 3
+set_stability = .87
+set_war_support = 1
+set_politics = {
+	ruling_party = Conservative
+	last_election = "2060.5.13"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	Conservative = 63
+	Liberal = 11
+	Patriot = 26
+}
+declare_war_on = {
+	target = PRC
+	type = annex_everything
+}

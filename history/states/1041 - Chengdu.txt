@@ -4,6 +4,7 @@ state = {
 	resources = {
 		steel = 4
 	}
+<<<<<<< Updated upstream
 
 	history = {
 
@@ -11,11 +12,17 @@ state = {
 		add_core_of = CHI
 		add_core_of = PRC
 		
+=======
+	history = {
+		owner = PRC
+		add_core_of = PRC
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			arms_factory = 1
 			industrial_complex = 1
 		}
+<<<<<<< Updated upstream
 
 		victory_points = {
 			4925 10 # Chengdu
@@ -25,6 +32,10 @@ state = {
 			1367 1 # Guanghan
 		}
 
+=======
+		victory_points = { 4925 10 }
+		victory_points = { 1367 1 }
+>>>>>>> Stashed changes
 		1936.1.1 = {
 			IF = {
 				limit = {
@@ -34,6 +45,7 @@ state = {
 				add_core_of = SIC
 			}
 		}
+<<<<<<< Updated upstream
 
 		1938.10.25 = {
 		IF = {
@@ -46,11 +58,24 @@ state = {
 			controller = CHI
 		}
 		
+=======
+		1938.10.25 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+				remove_core_of = SIC
+			}
+			owner = CHI
+			controller = CHI
+		}
+>>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				industrial_complex = 2
 				infrastructure = 3
 				arms_factory = 1
+<<<<<<< Updated upstream
 
 			}
 		}
@@ -59,10 +84,28 @@ state = {
 
 	provinces = {
 		1367 1395 4925 8026 10132 12141 12767 12819
+=======
+			}
+		}
+	}
+	provinces = {
+		1367
+		1395
+		4925
+		8026
+		10132
+		12141
+		12767
+		12819
+>>>>>>> Stashed changes
 	}
 	manpower = 5448874
 	buildings_max_level_factor = 1.000
 	state_category = town
+<<<<<<< Updated upstream
 
 	local_supplies = 0.0 
+=======
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

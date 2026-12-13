@@ -1,0 +1,22 @@
+set_research_slots = 5
+set_stability = .63
+set_war_support = 1
+set_politics = {
+	ruling_party = communism
+	last_election = "2060.5.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 3
+	communism = 88
+	Liberal = 3
+	Socialism = 6
+}
+declare_war_on = {
+	target = CHI
+	type = annex_everything
+}
+create_faction = "Asian Socialist Pact"
+add_to_faction = LAO
+add_to_faction = VIN

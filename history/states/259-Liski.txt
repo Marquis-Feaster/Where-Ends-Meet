@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=259
@@ -13,14 +14,42 @@ state={
 		owner = SOV
 		buildings = {
 			infrastructure = 3 #was: 5
+=======
+state = {
+	id = 259
+	name = "STATE_259"
+	manpower = 1442584
+	state_category = rural
+	history = {
+		victory_points = { 11504 3 }
+		owner = UKR
+		buildings = {
+			infrastructure = 3
+>>>>>>> Stashed changes
 		}
 		add_core_of = SOV
 		add_core_of = UKR
 	}
+<<<<<<< Updated upstream
 
 	provinces={
 		511 559 3557 6495 6507 6578 6605 9413 9519 11504 
 	}
 
 	local_supplies=10.0 
+=======
+	provinces = {
+		511
+		559
+		3557
+		6495
+		6507
+		6578
+		6605
+		9413
+		9519
+		11504
+	}
+	local_supplies = 10.0
+>>>>>>> Stashed changes
 }

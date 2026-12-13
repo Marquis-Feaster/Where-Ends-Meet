@@ -2,6 +2,7 @@ state = {
 	id = 71
 	name = "STATE_71"
 	manpower = 1197800
+<<<<<<< Updated upstream
 	
 	resources = {
 		coal = 2 # initial distribution / 60 total
@@ -14,10 +15,19 @@ state = {
 		
 		owner = CZE
 
+=======
+	resources = {
+		coal = 2
+	}
+	state_category = rural
+	history = {
+		owner = EEU
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 2
 		}
+<<<<<<< Updated upstream
 
 		add_core_of = CZE
 		add_core_of = SLO
@@ -26,15 +36,33 @@ state = {
 			3581 3 # Presov
 		}
 
+=======
+		add_core_of = CZE
+		add_core_of = SLO
+		victory_points = { 3581 3 }
+>>>>>>> Stashed changes
 		1939.3.14 = {
 			owner = SLO
 			controller = SLO
 		}
 	}
+<<<<<<< Updated upstream
 
 	provinces = {
 		555 581 3550 3581 6586 6604 11554 
 	}
 
 	local_supplies = 0.0 
+=======
+	provinces = {
+		555
+		581
+		3550
+		3581
+		6586
+		6604
+		11554
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

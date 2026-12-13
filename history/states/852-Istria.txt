@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state = {
 	id = 852
@@ -15,6 +16,19 @@ state = {
 		victory_points = { #Fiume (Rijeka)
 			11564 1 
 		}
+=======
+state = {
+	id = 852
+	name = "STATE_852"
+	manpower = 125850
+	state_category = town
+	resources = {
+		coal = 2
+	}
+	history = {
+		owner = CRO
+		victory_points = { 11564 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			dockyard = 1
@@ -26,6 +40,7 @@ state = {
 		add_core_of = YUG
 		add_core_of = CRO
 		add_core_of = LBV
+<<<<<<< Updated upstream
 
 		### CHANGED TO A MROE ROBUST SYSTEM
 		##CONTROLLED BY ITALY AT GAME START -> ITALIAN NAMES
@@ -37,4 +52,9 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+	}
+	provinces = { 11564 11735 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

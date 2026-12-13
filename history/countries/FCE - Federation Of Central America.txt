@@ -1,0 +1,19 @@
+set_research_slots = 3
+set_stability = 0.5
+set_war_support = 0.5
+set_politics = {
+	ruling_party = Federalism
+	last_election = "2060.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	communism = 2
+	neutrality = 18
+	Conservative = 6
+	Liberal = 3
+	Patriot = 2
+	Federalism = 27
+	Militia = 42
+}
+set_cosmetic_tag = FCE_Federation_Of_Central_America

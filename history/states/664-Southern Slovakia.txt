@@ -1,4 +1,5 @@
 state = {
+<<<<<<< Updated upstream
 
 	id = 664
 
@@ -30,6 +31,25 @@ state = {
 		add_core_of = SLO
 
 		# This should isntead be reclaimable through Hungarian focuses with ww
+=======
+	id = 664
+	name = "STATE_664"
+	manpower = 854300
+	resources = {
+		steel = 13
+		chromium = 3
+	}
+	state_category = town
+	history = {
+		owner = EEU
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+		}
+		victory_points = { 6573 1 }
+		add_core_of = CZE
+		add_core_of = SLO
+>>>>>>> Stashed changes
 		IF = {
 			limit = {
 				NOT = {
@@ -38,8 +58,11 @@ state = {
 			}
 			add_claim_by = HUN
 		}
+<<<<<<< Updated upstream
 		
 
+=======
+>>>>>>> Stashed changes
 		1939.3.14 = {
 			owner = HUN
 			controller = HUN
@@ -47,10 +70,22 @@ state = {
 			add_core_of = HUN
 		}
 	}
+<<<<<<< Updated upstream
 	
 	provinces = {
 		3565 3716 6561 6573 9537 11679 
 	}
 
 	local_supplies = 3.0 
+=======
+	provinces = {
+		3565
+		3716
+		6561
+		6573
+		9537
+		11679
+	}
+	local_supplies = 3.0
+>>>>>>> Stashed changes
 }

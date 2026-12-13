@@ -2,6 +2,7 @@ state = {
 	id = 615
 	name = "STATE_615"
 	manpower = 11601000
+<<<<<<< Updated upstream
 
 	resources = {
 		coal = 19 #initial distribution
@@ -28,6 +29,18 @@ state = {
 			1180 1 # Jincheng 
 		}
 
+=======
+	resources = {
+		coal = 19
+	}
+	state_category = town
+	history = {
+		owner = PRC
+		add_core_of = PRC
+		victory_points = { 4174 5 }
+		victory_points = { 12432 1 }
+		victory_points = { 1180 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			arms_factory = 2
@@ -36,9 +49,13 @@ state = {
 				bunker = 1
 			}
 		}
+<<<<<<< Updated upstream
 
 		1938.10.25 = {
 			#remove_core_of = SHX
+=======
+		1938.10.25 = {
+>>>>>>> Stashed changes
 			owner = PRC
 			controller = JAP
 			PRC = {
@@ -48,6 +65,7 @@ state = {
 				set_province_controller = 10367
 			}
 		}
+<<<<<<< Updated upstream
 
 	}
 
@@ -57,3 +75,32 @@ state = {
 
 	local_supplies = 0.0 
 }
+=======
+	}
+	provinces = {
+		1027
+		1034
+		1180
+		1203
+		1438
+		1519
+		1531
+		1575
+		4074
+		4174
+		4469
+		4538
+		4634
+		7571
+		10367
+		10421
+		10480
+		10507
+		12078
+		12300
+		12344
+		12432
+	}
+	local_supplies = 0.0
+}
+>>>>>>> Stashed changes

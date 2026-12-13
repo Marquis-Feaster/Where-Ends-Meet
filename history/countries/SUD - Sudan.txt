@@ -1,0 +1,12 @@
+set_research_slots = 3
+set_stability = .72
+set_war_support = 1
+set_politics = {
+	ruling_party = Militia
+	last_election = "2054.6.2"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	Militia = 100
+}

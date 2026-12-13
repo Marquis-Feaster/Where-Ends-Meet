@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=639
@@ -7,6 +8,15 @@ state={
 
 	history={
 		owner = ENG
+=======
+state = {
+	id = 639
+	name = "STATE_639"
+	manpower = 1035
+	state_category = small_island
+	history = {
+		owner = AST
+>>>>>>> Stashed changes
 		add_core_of = FIJ
 		buildings = {
 			infrastructure = 2
@@ -23,6 +33,7 @@ state={
 				naval_base = 1
 			}
 		}
+<<<<<<< Updated upstream
 		victory_points = {
 			13021 1 
 		}
@@ -42,4 +53,16 @@ state={
 	}
 
 	local_supplies=0.0 
+=======
+		victory_points = { 13021 1 }
+		strategic_province_location = {
+			defensible_coastline = 13021
+		}
+		strategic_province_location = {
+			defensible_coastline = 7393
+		}
+	}
+	provinces = { 4387 7393 13020 13021 13022 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

@@ -2,6 +2,7 @@ state = {
 	id = 1016
 	name = "STATE_1016"
 	manpower = 85000
+<<<<<<< Updated upstream
 	
 	state_category = pastoral
 
@@ -11,12 +12,20 @@ state = {
 		add_core_of = OMA
 		add_core_of = FSA
 
+=======
+	state_category = pastoral
+	history = {
+		owner = AMA
+		add_core_of = OMA
+		add_core_of = FSA
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 1
 			2103 = {
 				naval_base = 1
 			}
 		}
+<<<<<<< Updated upstream
 
 		victory_points = {
 			2103 1 # Salalah
@@ -29,4 +38,10 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		victory_points = { 2103 1 }
+	}
+	provinces = { 2059 2103 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

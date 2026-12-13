@@ -1,0 +1,16 @@
+set_research_slots = 5
+set_stability = 0.94
+set_war_support = 0.74
+set_politics = {
+	ruling_party = Federalism
+	last_election = "2060.6.3"
+	election_frequency = 24
+	elections_allowed = yes
+}
+set_popularities = {
+	neutrality = 3
+	Conservative = 0
+	Liberal = 4
+	Federalism = 82
+	Militia = 11
+}

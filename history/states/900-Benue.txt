@@ -2,6 +2,7 @@ state = {
 	id = 900
 	name = "STATE_900"
 	manpower = 1163674
+<<<<<<< Updated upstream
 
 	resources = {
 		coal = 2 #initial distribution
@@ -29,6 +30,22 @@ state = {
 		1992 4889 7978 8034 10831 
 	}
 	
+=======
+	resources = {
+		coal = 2
+	}
+	state_category = pastoral
+	history = {
+		owner = NGA
+		add_core_of = NGA
+		add_core_of = BIA
+		victory_points = { 8034 2 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = { 1992 4889 7978 8034 10831 }
+>>>>>>> Stashed changes
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000
 }

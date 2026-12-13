@@ -1,5 +1,6 @@
 state = {
 	id = 974
+<<<<<<< Updated upstream
 	name = "STATE_974" # South Transdanubia
 	manpower = 732535
 	
@@ -20,11 +21,25 @@ state = {
 			11610 5 
 		} 
 
+=======
+	name = "STATE_974"
+	manpower = 732535
+	state_category = large_town
+	resources = {
+		oil = 1
+		aluminium = 20
+		coal = 2
+	}
+	history = {
+		owner = EEU
+		victory_points = { 11610 5 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
 			air_base = 2
 		}
+<<<<<<< Updated upstream
 		
 	}
 
@@ -33,4 +48,17 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		add_core_of = EEU
+	}
+	provinces = {
+		682
+		3680
+		6685
+		9624
+		9643
+		11610
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

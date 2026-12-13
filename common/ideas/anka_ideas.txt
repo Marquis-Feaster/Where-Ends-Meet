@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 ideas = {
 	country = {
 		chinese_intervention = {
@@ -41,3 +42,79 @@ ideas = {
 		}
 	}
 }
+=======
+ideas = {
+	country = {
+		chinese_intervention = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = Chinese_Intervention
+			modifier = {
+				army_org_factor = 0.05
+				air_cas_efficiency = 0.05
+				army_attack_factor = 0.1
+			}
+			ledger = military
+		}
+		federal_ideals = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.05
+			}
+			picture = federal_ideals
+		}
+		federal_economy = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {}
+		}
+		european_protector = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = european_protector
+			modifier = {}
+		}
+		the_USMC = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {}
+		}
+		the_US_Army = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = the_US_Army
+			modifier = {}
+		}
+		the_US_navy = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = the_US_navy
+			modifier = {}
+		}
+		the_US_airforce = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = the_US_airforce
+			modifier = {}
+		}
+	}
+}
+>>>>>>> Stashed changes

@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 state={
 	id=719
 	name="STATE_719" # Natal
@@ -14,6 +15,21 @@ state={
 		owner = SAF
 		buildings = {
 			infrastructure = 3 #was: 5
+=======
+state = {
+	id = 719
+	name = "STATE_719"
+	manpower = 3962157
+	resources = {
+		chromium = 60
+		coal = 4
+	}
+	state_category = city
+	history = {
+		owner = SEA
+		buildings = {
+			infrastructure = 3
+>>>>>>> Stashed changes
 			industrial_complex = 2
 			air_base = 1
 			1468 = {
@@ -23,6 +39,7 @@ state={
 				naval_base = 2
 			}
 		}
+<<<<<<< Updated upstream
 		victory_points = {
 			1468 3 
 		}
@@ -37,4 +54,22 @@ state={
 	}
 
 	local_supplies=0.0 
+=======
+		victory_points = { 1468 3 }
+		victory_points = { 4696 1 }
+		add_core_of = SAF
+	}
+	provinces = {
+		1468
+		1494
+		1833
+		4556
+		4584
+		4696
+		7576
+		7900
+		8178
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 state={
 	id=711
 	name="STATE_711"
@@ -7,6 +8,15 @@ state={
 	history=
 	{
 		owner = ENG
+=======
+state = {
+	id = 711
+	name = "STATE_711"
+	manpower = 1625
+	state_category = tiny_island
+	history = {
+		owner = AST
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			13005 = {
@@ -14,10 +24,15 @@ state={
 			}
 		}
 	}
+<<<<<<< Updated upstream
 	
 	provinces={
 		13005 
 	}
 
 	local_supplies=0.0 
+=======
+	provinces = { 13005 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

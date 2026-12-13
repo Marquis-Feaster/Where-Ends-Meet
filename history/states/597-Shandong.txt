@@ -1,9 +1,13 @@
 state = {
+<<<<<<< Updated upstream
 
+=======
+>>>>>>> Stashed changes
 	id = 597
 	name = "STATE_597"
 	manpower = 12791066
 	state_category = rural
+<<<<<<< Updated upstream
 	
 	resources = {
 		aluminium = 8 
@@ -15,6 +19,15 @@ state = {
 		add_core_of = CHI
 		add_core_of = PRC
 
+=======
+	resources = {
+		aluminium = 8
+	}
+	history = {
+		owner = PRC
+		add_core_of = CHI
+		add_core_of = PRC
+>>>>>>> Stashed changes
 		1936.1.1 = {
 			IF = {
 				limit = {
@@ -24,6 +37,7 @@ state = {
 				add_core_of = SND
 			}
 		}
+<<<<<<< Updated upstream
 
 		victory_points = {
 			1104 2 # Yantai
@@ -36,17 +50,27 @@ state = {
 		buildings = {
 			infrastructure = 2
 
+=======
+		victory_points = { 1104 2 }
+		victory_points = { 4205 1 }
+		buildings = {
+			infrastructure = 2
+>>>>>>> Stashed changes
 			4205 = {
 				naval_base = 2
 				coastal_bunker = 1
 				bunker = 1
 			}
+<<<<<<< Updated upstream
 
+=======
+>>>>>>> Stashed changes
 			1104 = {
 				naval_base = 1
 				coastal_bunker = 1
 				bunker = 1
 			}
+<<<<<<< Updated upstream
 
 		}
 
@@ -65,4 +89,31 @@ state = {
 	}
 
 	local_supplies = 4.0 
+=======
+		}
+		1938.10.25 = {
+			owner = CHI
+			controller = JAP
+			buildings = {
+				air_base = 1
+			}
+		}
+	}
+	provinces = {
+		1104
+		1154
+		1184
+		1200
+		4089
+		4157
+		4186
+		4205
+		7089
+		7105
+		9971
+		10018
+		12074
+	}
+	local_supplies = 4.0
+>>>>>>> Stashed changes
 }

@@ -1,0 +1,2030 @@
+focus_tree = {
+	id = SOV_Russian_Federation
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = SOV
+		}
+	}
+	default = no
+	reset_on_civilwar = no
+	focus = {
+		id = New_Year_New_Empire
+		icon = GFX_goal_unknown
+		x = 9
+		y = 0
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = Eyes_West
+		icon = GFX_goal_unknown
+		x = -1
+		y = 1
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = New_Year_New_Empire
+		}
+		mutually_exclusive = {
+			focus = Eyes_East
+			focus = Bring_Back_The_Soviet
+		}
+	}
+	focus = {
+		id = Eyes_East
+		icon = GFX_goal_unknown
+		x = 9
+		y = 1
+		cost = 10
+		completion_reward = {}
+		mutually_exclusive = {
+			focus = Eyes_West
+			focus = Bring_Back_The_Soviet
+		}
+		prerequisite = {
+			focus = New_Year_New_Empire
+		}
+	}
+	focus = {
+		id = Bring_Back_The_Soviet
+		icon = GFX_goal_unknown
+		x = 18
+		y = 1
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = New_Year_New_Empire
+		}
+		mutually_exclusive = {
+			focus = Eyes_West
+			focus = Eyes_East
+		}
+	}
+	focus = {
+		id = Preparing_For_Europes_Demise
+		icon = GFX_goal_unknown
+		x = 0
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Placate_America
+		}
+	}
+	focus = {
+		id = Placate_America
+		icon = GFX_goal_unknown
+		x = 0
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Phase_One
+		}
+	}
+	focus = {
+		id = Increase_Military_Spending
+		icon = GFX_goal_unknown
+		x = -3
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Operation_Comet
+		}
+	}
+	focus = {
+		id = Operation_Comet
+		icon = GFX_goal_unknown
+		x = -2
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Phase_One
+		}
+	}
+	focus = {
+		id = Phase_One
+		icon = GFX_goal_unknown
+		x = -1
+		y = 2
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Eyes_West
+		}
+	}
+	focus = {
+		id = Increase_Conscription
+		icon = GFX_goal_unknown
+		x = -4
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Increase_Military_Spending
+		}
+	}
+	focus = {
+		id = Military_Reforms
+		icon = GFX_goal_unknown
+		x = -2
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Increase_Military_Spending
+		}
+	}
+	focus = {
+		id = Every_Man_Must_Serve
+		icon = GFX_goal_unknown
+		x = -4
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Increase_Conscription
+		}
+	}
+	focus = {
+		id = Tighten_Security
+		icon = GFX_goal_unknown
+		x = 2
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Secret_Police
+		}
+	}
+	focus = {
+		id = A_Corrupt_Officer_Corp
+		icon = GFX_goal_unknown
+		x = -6
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Increase_Military_Spending
+		}
+	}
+	focus = {
+		id = Reign_In_The_Republics
+		icon = GFX_goal_unknown
+		x = 0
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Preparing_For_Europes_Demise
+		}
+	}
+	focus = {
+		id = VDV_Training
+		icon = GFX_goal_unknown
+		x = 2
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Tighten_Security
+		}
+	}
+	focus = {
+		id = Secret_Police
+		icon = GFX_goal_unknown
+		x = 2
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Placate_America
+		}
+	}
+	focus = {
+		id = The_Great_European_War
+		icon = GFX_goal_unknown
+		x = -1
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Military_Reforms
+		}
+		prerequisite = {
+			focus = Reign_In_The_Republics
+		}
+	}
+	focus = {
+		id = Operation_Falling_Stars
+		icon = GFX_goal_unknown
+		x = -3
+		y = 10
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Baltic_Domination
+		}
+	}
+	focus = {
+		id = Operation_Snow_Ball
+		icon = GFX_goal_unknown
+		x = 1
+		y = 11
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Integrate_Local_Populations
+		}
+	}
+	focus = {
+		id = Operation_Molotov
+		icon = GFX_goal_unknown
+		x = -1
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Great_European_War
+		}
+	}
+	focus = {
+		id = Air_Drop_Propoganda
+		icon = GFX_goal_unknown
+		x = -4
+		y = 11
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Operation_Falling_Stars
+		}
+	}
+	focus = {
+		id = TV_Broadcast_Hijacking
+		icon = GFX_goal_unknown
+		x = -2
+		y = 11
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Operation_Falling_Stars
+		}
+	}
+	focus = {
+		id = Russia_Supreme
+		icon = GFX_goal_unknown
+		x = -4
+		y = 12
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Air_Drop_Propoganda
+		}
+	}
+	focus = {
+		id = Refer_To_39
+		icon = GFX_goal_unknown
+		x = -2
+		y = 8
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Operation_Molotov
+		}
+	}
+	focus = {
+		id = The_Second_Winter_War
+		icon = GFX_goal_unknown
+		x = 0
+		y = 8
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Operation_Molotov
+		}
+	}
+	focus = {
+		id = No_More_White_Death
+		icon = GFX_goal_unknown
+		x = 0
+		y = 9
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Second_Winter_War
+		}
+	}
+	focus = {
+		id = Strike_The_Balkans
+		icon = GFX_goal_unknown
+		x = 1
+		y = 12
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Operation_Snow_Ball
+		}
+	}
+	focus = {
+		id = Baltic_Domination
+		icon = GFX_goal_unknown
+		x = -2
+		y = 9
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Refer_To_39
+		}
+	}
+	focus = {
+		id = Integrate_Local_Populations
+		icon = GFX_goal_unknown
+		x = 0
+		y = 10
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = No_More_White_Death
+		}
+	}
+	focus = {
+		id = A_Second_Yugoslavia
+		icon = GFX_goal_unknown
+		x = 2
+		y = 13
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Strike_The_Balkans
+		}
+	}
+	focus = {
+		id = Support_Serbia
+		icon = GFX_goal_unknown
+		x = 2
+		y = 14
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = A_Second_Yugoslavia
+		}
+	}
+	focus = {
+		id = Phase_Two
+		icon = GFX_goal_unknown
+		x = -5
+		y = 13
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Russia_Supreme
+		}
+	}
+	focus = {
+		id = Counter_The_EuroFighter
+		icon = GFX_goal_unknown
+		x = -5
+		y = 14
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Phase_Two
+		}
+		mutually_exclusive = {
+			focus = New_T_Series
+			focus = Plunder_Citys
+		}
+	}
+	focus = {
+		id = New_T_Series
+		icon = GFX_goal_unknown
+		x = -8
+		y = 14
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Phase_Two
+		}
+		mutually_exclusive = {
+			focus = Counter_The_EuroFighter
+		}
+	}
+	focus = {
+		id = Plunder_Citys
+		icon = GFX_goal_unknown
+		x = -2
+		y = 14
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Phase_Two
+		}
+		mutually_exclusive = {
+			focus = Counter_The_EuroFighter
+		}
+	}
+	focus = {
+		id = Focus_On_Tanks
+		icon = GFX_goal_unknown
+		x = -8
+		y = 15
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = New_T_Series
+		}
+	}
+	focus = {
+		id = Focus_On_Air
+		icon = GFX_goal_unknown
+		x = -5
+		y = 15
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Counter_The_EuroFighter
+		}
+	}
+	focus = {
+		id = A_Russian_Economy
+		icon = GFX_goal_unknown
+		x = -2
+		y = 15
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Plunder_Citys
+		}
+	}
+	focus = {
+		id = Steam_Rolling_Dirt
+		icon = GFX_goal_unknown
+		x = -7
+		y = 16
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Focus_On_Air
+			focus = Focus_On_Tanks
+		}
+	}
+	focus = {
+		id = Revive_Old_Soviet_Blocs
+		icon = GFX_goal_unknown
+		x = -3
+		y = 16
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = A_Russian_Economy
+			focus = Focus_On_Air
+		}
+	}
+	focus = {
+		id = Phase_Three
+		icon = GFX_goal_unknown
+		x = -5
+		y = 17
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Steam_Rolling_Dirt
+		}
+		prerequisite = {
+			focus = Revive_Old_Soviet_Blocs
+		}
+	}
+	focus = {
+		id = That_Damn_Eagle
+		icon = GFX_goal_unknown
+		x = -2
+		y = 18
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Phase_Three
+		}
+		mutually_exclusive = {
+			focus = Our_Natural_Borders
+		}
+	}
+	focus = {
+		id = Our_Natural_Borders
+		icon = GFX_goal_unknown
+		x = -8
+		y = 18
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Phase_Three
+		}
+		mutually_exclusive = {
+			focus = That_Damn_Eagle
+		}
+	}
+	focus = {
+		id = New_Satelite_States
+		icon = GFX_goal_unknown
+		x = -9
+		y = 19
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Our_Natural_Borders
+		}
+	}
+	focus = {
+		id = Federal_Republics_To_Cover_Europe
+		icon = GFX_goal_unknown
+		x = -9
+		y = 20
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = New_Satelite_States
+		}
+	}
+	focus = {
+		id = November_Preceeded_December
+		icon = GFX_goal_unknown
+		x = -7
+		y = 19
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Our_Natural_Borders
+		}
+	}
+	focus = {
+		id = The_Coldest_Winter_Ever
+		icon = GFX_goal_unknown
+		x = -7
+		y = 20
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = November_Preceeded_December
+		}
+	}
+	focus = {
+		id = Our_Sphere
+		icon = GFX_goal_unknown
+		x = -3
+		y = 19
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = That_Damn_Eagle
+		}
+	}
+	focus = {
+		id = Prepare_The_Silos
+		icon = GFX_goal_unknown
+		x = -1
+		y = 19
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = That_Damn_Eagle
+		}
+	}
+	focus = {
+		id = Our_World
+		icon = GFX_goal_unknown
+		x = -3
+		y = 20
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Our_Sphere
+		}
+	}
+	focus = {
+		id = The_Wrong_Option
+		icon = GFX_goal_unknown
+		x = -1
+		y = 20
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Prepare_The_Silos
+		}
+	}
+	focus = {
+		id = The_End
+		icon = GFX_goal_unknown
+		x = -5
+		y = 22
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Federal_Republics_To_Cover_Europe
+			focus = Our_World
+			focus = The_Coldest_Winter_Ever
+			focus = The_Wrong_Option
+		}
+	}
+	focus = {
+		id = The_Second_Sino_Russian_Alliance
+		icon = GFX_goal_unknown
+		x = 7
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Taipai
+		}
+	}
+	focus = {
+		id = Why_Because
+		icon = GFX_goal_unknown
+		x = 9
+		y = 2
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Eyes_East
+		}
+	}
+	focus = {
+		id = Taiwan
+		icon = GFX_goal_unknown
+		x = 11
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Why_Because
+		}
+		mutually_exclusive = {
+			focus = Taipai
+		}
+	}
+	focus = {
+		id = Taipai
+		icon = GFX_goal_unknown
+		x = 7
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Why_Because
+		}
+		mutually_exclusive = {
+			focus = Taiwan
+		}
+	}
+	focus = {
+		id = Another_Russo_Japanese_War
+		icon = GFX_goal_unknown
+		x = 6
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Second_Sino_Russian_Alliance
+		}
+	}
+	focus = {
+		id = Operation_Khan
+		icon = GFX_goal_unknown
+		x = 8
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Second_Sino_Russian_Alliance
+		}
+	}
+	focus = {
+		id = The_Eagle_And_The_Bear
+		icon = GFX_goal_unknown
+		x = 11
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Taiwan
+		}
+	}
+	focus = {
+		id = An_Unholy_Alliance
+		icon = GFX_goal_unknown
+		x = 10
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Placate_Europe
+		}
+	}
+	focus = {
+		id = Invest_In_Naval_Infantry
+		icon = GFX_goal_unknown
+		x = 12
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Eagle_And_The_Bear
+		}
+	}
+	focus = {
+		id = An_Independant_Marine_Corp
+		icon = GFX_goal_unknown
+		x = 12
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Invest_In_Naval_Infantry
+		}
+	}
+	focus = {
+		id = The_RFMC
+		icon = GFX_goal_unknown
+		x = 12
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = An_Independant_Marine_Corp
+		}
+	}
+	focus = {
+		id = A_Holy_Alliance
+		icon = GFX_goal_unknown
+		x = 10
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = An_Unholy_Alliance
+		}
+	}
+	focus = {
+		id = Invade_Hokaido
+		icon = GFX_goal_unknown
+		x = 6
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Another_Russo_Japanese_War
+		}
+	}
+	focus = {
+		id = Operation_Setting_Sun
+		icon = GFX_goal_unknown
+		x = 6
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Invade_Hokaido
+		}
+	}
+	focus = {
+		id = Experience_From_The_Urals
+		icon = GFX_goal_unknown
+		x = 8
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Operation_Khan
+		}
+	}
+	focus = {
+		id = A_Mongolian_Federal_Republic
+		icon = GFX_goal_unknown
+		x = 8
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Experience_From_The_Urals
+		}
+	}
+	focus = {
+		id = Eastern_Federal_Republics
+		icon = GFX_goal_unknown
+		x = 9
+		y = 9
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = A_Holy_Alliance
+			focus = A_Mongolian_Federal_Republic
+		}
+	}
+	focus = {
+		id = A_New_Asian_Order
+		icon = GFX_goal_unknown
+		x = 9
+		y = 10
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Eastern_Federal_Republics
+		}
+	}
+	focus = {
+		id = Steal_Manchurian_Industry
+		icon = GFX_goal_unknown
+		x = 7
+		y = 11
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = A_New_Asian_Order
+		}
+	}
+	focus = {
+		id = American_Connections
+		icon = GFX_goal_unknown
+		x = 9
+		y = 12
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = A_European_Thorn
+		}
+	}
+	focus = {
+		id = A_European_Thorn
+		icon = GFX_goal_unknown
+		x = 9
+		y = 11
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = A_New_Asian_Order
+		}
+	}
+	focus = {
+		id = Bribe_Dunson
+		icon = GFX_goal_unknown
+		x = 9
+		y = 13
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = American_Connections
+		}
+	}
+	focus = {
+		id = A_Turkish_Tour
+		icon = GFX_goal_unknown
+		x = 10
+		y = 14
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Bribe_Dunson
+		}
+	}
+	focus = {
+		id = Securing_Istanbul
+		icon = GFX_goal_unknown
+		x = 10
+		y = 15
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = A_Turkish_Tour
+		}
+	}
+	focus = {
+		id = Proval_Master_Of_The_Black_Sea
+		icon = GFX_goal_unknown
+		x = 11
+		y = 16
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Securing_Istanbul
+		}
+	}
+	focus = {
+		id = A_Federal_Frenzy
+		icon = GFX_goal_unknown
+		x = 8
+		y = 14
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Bribe_Dunson
+		}
+	}
+	focus = {
+		id = Global_Federalism
+		icon = GFX_goal_unknown
+		x = 8
+		y = 15
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = A_Federal_Frenzy
+		}
+	}
+	focus = {
+		id = The_Northern_Federal_Republic
+		icon = GFX_goal_unknown
+		x = 8
+		y = 16
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Global_Federalism
+		}
+	}
+	focus = {
+		id = The_Dragon_In_The_Bears_Shadow
+		icon = GFX_goal_unknown
+		x = 7
+		y = 12
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Steal_Manchurian_Industry
+		}
+	}
+	focus = {
+		id = True_Dominance
+		icon = GFX_goal_unknown
+		x = 6
+		y = 13
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Dragon_In_The_Bears_Shadow
+		}
+	}
+	focus = {
+		id = Our_Fate
+		icon = GFX_goal_unknown
+		x = 6
+		y = 14
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = True_Dominance
+		}
+	}
+	focus = {
+		id = Our_Grand_Navy
+		icon = GFX_goal_unknown
+		x = 9
+		y = 17
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Northern_Federal_Republic
+		}
+	}
+	focus = {
+		id = Pure_Dominance
+		icon = GFX_goal_unknown
+		x = 7
+		y = 17
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Northern_Federal_Republic
+		}
+	}
+	focus = {
+		id = Finish_The_Last_Threat
+		icon = GFX_goal_unknown
+		x = 7
+		y = 18
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Pure_Dominance
+		}
+	}
+	focus = {
+		id = Global_Invasion
+		icon = GFX_goal_unknown
+		x = 7
+		y = 19
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Finish_The_Last_Threat
+		}
+	}
+	focus = {
+		id = Supreme_Soviet
+		icon = GFX_goal_unknown
+		x = 16
+		y = 2
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Bring_Back_The_Soviet
+		}
+		mutually_exclusive = {
+			focus = General_Secratary
+		}
+	}
+	focus = {
+		id = General_Secratary
+		icon = GFX_goal_unknown
+		x = 20
+		y = 2
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Bring_Back_The_Soviet
+		}
+		mutually_exclusive = {
+			focus = Supreme_Soviet
+		}
+	}
+	focus = {
+		id = A_Second_Stalin
+		icon = GFX_goal_unknown
+		x = 20
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = General_Secratary
+		}
+	}
+	focus = {
+		id = Dreams_Of_World_Revolution
+		icon = GFX_goal_unknown
+		x = 21
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = A_Second_Stalin
+		}
+	}
+	focus = {
+		id = Renew_The_SIno_Soviet_Alliance
+		icon = GFX_goal_unknown
+		x = 21
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Dreams_Of_World_Revolution
+		}
+	}
+	focus = {
+		id = Red_Star_Shine_So_Bright
+		icon = GFX_goal_unknown
+		x = 18
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = New_Country
+			focus = Renew_The_SIno_Soviet_Alliance
+		}
+	}
+	focus = {
+		id = Trotskys_Dream
+		icon = GFX_goal_unknown
+		x = 16
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Supreme_Soviet
+		}
+	}
+	focus = {
+		id = Old_Leader
+		icon = GFX_goal_unknown
+		x = 15
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Trotskys_Dream
+		}
+	}
+	focus = {
+		id = New_Country
+		icon = GFX_goal_unknown
+		x = 15
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Old_Leader
+		}
+	}
+	focus = {
+		id = Marx_path
+		icon = GFX_goal_unknown
+		x = 15
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Red_Star_Shine_So_Bright
+		}
+		mutually_exclusive = {
+			focus = Stalin_path
+			focus = Lenin_path
+		}
+	}
+	focus = {
+		id = Lenin_path
+		icon = GFX_goal_unknown
+		x = 18
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Red_Star_Shine_So_Bright
+		}
+		mutually_exclusive = {
+			focus = Marx_path
+			focus = Stalin_path
+		}
+	}
+	focus = {
+		id = Stalin_path
+		icon = GFX_goal_unknown
+		x = 21
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Red_Star_Shine_So_Bright
+		}
+		mutually_exclusive = {
+			focus = Marx_path
+			focus = Lenin_path
+		}
+	}
+	focus = {
+		id = The_New_NKVD
+		icon = GFX_goal_unknown
+		x = 21
+		y = 8
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Stalin_path
+		}
+	}
+	focus = {
+		id = Soviet_Education
+		icon = GFX_goal_unknown
+		x = 15
+		y = 8
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Marx_path
+		}
+	}
+	focus = {
+		id = A_Slow_Revolution
+		icon = GFX_goal_unknown
+		x = 18
+		y = 9
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Icon_Of_Communism
+		}
+	}
+	focus = {
+		id = A_Global_Revolution
+		icon = GFX_goal_unknown
+		x = 15
+		y = 9
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Soviet_Education
+		}
+	}
+	focus = {
+		id = A_Local_Revolution
+		icon = GFX_goal_unknown
+		x = 21
+		y = 9
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_New_NKVD
+		}
+	}
+	focus = {
+		id = The_Icon_Of_Communism
+		icon = GFX_goal_unknown
+		x = 18
+		y = 8
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Lenin_path
+		}
+	}
+	focus = {
+		id = Red_I_Believe_Red_I_Bleed
+		icon = GFX_goal_unknown
+		x = 18
+		y = 11
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = A_Global_Revolution
+			focus = A_Local_Revolution
+			focus = A_Slow_Revolution
+		}
+	}
+	focus = {
+		id = Ripples_Of_The_Fortys_Crash
+		icon = GFX_goal_unknown
+		x = -13
+		y = 0
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_Lone_Survivor
+		icon = GFX_goal_unknown
+		x = -13
+		y = 1
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Ripples_Of_The_Fortys_Crash
+		}
+	}
+	focus = {
+		id = Revive_Russian_Industry
+		icon = GFX_goal_unknown
+		x = -11
+		y = 2
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Lone_Survivor
+		}
+	}
+	focus = {
+		id = The_Roaring_Sixties
+		icon = GFX_goal_unknown
+		x = -15
+		y = 2
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Lone_Survivor
+		}
+	}
+	focus = {
+		id = Cut_Euro_Oil_Exports
+		icon = GFX_goal_unknown
+		x = -12
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Revive_Russian_Industry
+		}
+	}
+	focus = {
+		id = New_Russian_Bloc_Housing
+		icon = GFX_goal_unknown
+		x = -10
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Revive_Russian_Industry
+		}
+	}
+	focus = {
+		id = New_Trade_With_America
+		icon = GFX_goal_unknown
+		x = -16
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Roaring_Sixties
+		}
+	}
+	focus = {
+		id = Provals_Plan
+		icon = GFX_goal_unknown
+		x = -14
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Roaring_Sixties
+		}
+	}
+	focus = {
+		id = The_10_Year_Plan
+		icon = GFX_goal_unknown
+		x = -13
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Provals_Plan
+		}
+		prerequisite = {
+			focus = Cut_Euro_Oil_Exports
+		}
+		prerequisite = {
+			focus = New_Russian_Bloc_Housing
+		}
+		prerequisite = {
+			focus = New_Trade_With_America
+		}
+	}
+	focus = {
+		id = Invest_In_Our_Oil
+		icon = GFX_goal_unknown
+		x = -14
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_10_Year_Plan
+		}
+	}
+	focus = {
+		id = Invest_In_Tech
+		icon = GFX_goal_unknown
+		x = -12
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_10_Year_Plan
+		}
+	}
+	focus = {
+		id = Data_Centers_For_Siberia
+		icon = GFX_goal_unknown
+		x = -10
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_10_Year_Plan
+		}
+	}
+	focus = {
+		id = Drone_Bubble_Blowing
+		icon = GFX_goal_unknown
+		x = -16
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_10_Year_Plan
+		}
+	}
+	focus = {
+		id = Plan_A_Crash
+		icon = GFX_goal_unknown
+		x = -16
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Drone_Bubble_Blowing
+		}
+	}
+	focus = {
+		id = Persian_Deals
+		icon = GFX_goal_unknown
+		x = -14
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Invest_In_Our_Oil
+		}
+	}
+	focus = {
+		id = Russian_Coding_Expertise
+		icon = GFX_goal_unknown
+		x = -12
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Invest_In_Tech
+		}
+	}
+	focus = {
+		id = More_Money_More_Centers_Of_Data
+		icon = GFX_goal_unknown
+		x = -10
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Data_Centers_For_Siberia
+		}
+	}
+	focus = {
+		id = In_Russia_Money_Dream_Of_You
+		icon = GFX_goal_unknown
+		x = -13
+		y = 8
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Plan_A_Crash
+		}
+		prerequisite = {
+			focus = Persian_Deals
+		}
+		prerequisite = {
+			focus = Russian_Coding_Expertise
+		}
+		prerequisite = {
+			focus = More_Money_More_Centers_Of_Data
+		}
+	}
+	focus = {
+		id = Invest_In_White_Collars
+		icon = GFX_goal_unknown
+		x = -14
+		y = 9
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = In_Russia_Money_Dream_Of_You
+		}
+	}
+	focus = {
+		id = Push_The_Working_Class_Aside
+		icon = GFX_goal_unknown
+		x = -12
+		y = 9
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = In_Russia_Money_Dream_Of_You
+		}
+	}
+	focus = {
+		id = No_Government_Job_No_Healthcare
+		icon = GFX_goal_unknown
+		x = -14
+		y = 10
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Invest_In_White_Collars
+		}
+	}
+	focus = {
+		id = Corruption_Not_Made_By_Me_In_My_Russia
+		icon = GFX_goal_unknown
+		x = -12
+		y = 10
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Push_The_Working_Class_Aside
+		}
+	}
+	focus = {
+		id = Provals_Sponsered_Bribes
+		icon = GFX_goal_unknown
+		x = -11
+		y = 11
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Corruption_Not_Made_By_Me_In_My_Russia
+		}
+	}
+	focus = {
+		id = Priotitize_Useful_People
+		icon = GFX_goal_unknown
+		x = -15
+		y = 11
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = No_Government_Job_No_Healthcare
+		}
+	}
+	focus = {
+		id = Execute_The_Market
+		icon = GFX_goal_unknown
+		x = -13
+		y = 12
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Priotitize_Useful_People
+		}
+		prerequisite = {
+			focus = Provals_Sponsered_Bribes
+		}
+	}
+	focus = {
+		id = Knock_The_Americans_Down_A_Peg
+		icon = GFX_goal_unknown
+		x = -13
+		y = 13
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Execute_The_Market
+		}
+	}
+	focus = {
+		id = Europe_Uneffected
+		icon = GFX_goal_unknown
+		x = -15
+		y = 14
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Knock_The_Americans_Down_A_Peg
+		}
+	}
+	focus = {
+		id = Asia_Unaffected
+		icon = GFX_goal_unknown
+		x = -11
+		y = 14
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Knock_The_Americans_Down_A_Peg
+		}
+	}
+	focus = {
+		id = How
+		icon = GFX_goal_unknown
+		x = -14
+		y = 15
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Europe_Uneffected
+		}
+	}
+	focus = {
+		id = What
+		icon = GFX_goal_unknown
+		x = -12
+		y = 15
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Asia_Unaffected
+		}
+	}
+	focus = {
+		id = Theyre_Back
+		icon = GFX_goal_unknown
+		x = -13
+		y = 17
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = How
+		}
+		prerequisite = {
+			focus = What
+		}
+	}
+	focus = {
+		id = The_Federal_Army
+		icon = GFX_goal_unknown
+		x = 32
+		y = 0
+		cost = 10
+		completion_reward = {}
+	}
+	focus = {
+		id = The_VKS
+		icon = GFX_goal_unknown
+		x = 32
+		y = 1
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Federal_Army
+		}
+	}
+	focus = {
+		id = The_SV
+		icon = GFX_goal_unknown
+		x = 28
+		y = 1
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Federal_Army
+		}
+	}
+	focus = {
+		id = The_VMF
+		icon = GFX_goal_unknown
+		x = 36
+		y = 1
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Federal_Army
+		}
+	}
+	focus = {
+		id = More_Jets_More_Bombers
+		icon = GFX_goal_unknown
+		x = 31
+		y = 2
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_VKS
+		}
+	}
+	focus = {
+		id = The_Black_Sea_Fleet
+		icon = GFX_goal_unknown
+		x = 35
+		y = 2
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_VMF
+		}
+	}
+	focus = {
+		id = The_Baltic_Fleet
+		icon = GFX_goal_unknown
+		x = 37
+		y = 2
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_VMF
+		}
+	}
+	focus = {
+		id = T_Series_PBA
+		icon = GFX_goal_unknown
+		x = 27
+		y = 2
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_SV
+		}
+	}
+	focus = {
+		id = Russian_Exo_Suits
+		icon = GFX_goal_unknown
+		x = 29
+		y = 2
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_SV
+		}
+	}
+	focus = {
+		id = Perfect_ATA_Missiles
+		icon = GFX_goal_unknown
+		x = 33
+		y = 2
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_VKS
+		}
+	}
+	focus = {
+		id = New_Cargo_Planes
+		icon = GFX_goal_unknown
+		x = 31
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = More_Jets_More_Bombers
+		}
+	}
+	focus = {
+		id = AK_188
+		icon = GFX_goal_unknown
+		x = 29
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Russian_Exo_Suits
+		}
+	}
+	focus = {
+		id = Elevate_The_VDV
+		icon = GFX_goal_unknown
+		x = 31
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = New_Cargo_Planes
+		}
+	}
+	focus = {
+		id = Invest_In_Uralvagonzavod
+		icon = GFX_goal_unknown
+		x = 27
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = T_Series_PBA
+		}
+	}
+	focus = {
+		id = Invest_In_Kalashnikov_Concern
+		icon = GFX_goal_unknown
+		x = 29
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = AK_188
+		}
+	}
+	focus = {
+		id = Joint_Drone_Usage_Program
+		icon = GFX_goal_unknown
+		x = 30
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Invest_In_Kalashnikov_Concern
+		}
+		prerequisite = {
+			focus = Elevate_The_VDV
+		}
+	}
+	focus = {
+		id = The_Moscow_District_Airfield
+		icon = GFX_goal_unknown
+		x = 33
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Perfect_ATA_Missiles
+		}
+	}
+	focus = {
+		id = The_Ukraine_District_Airfield
+		icon = GFX_goal_unknown
+		x = 33
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Moscow_District_Airfield
+		}
+	}
+	focus = {
+		id = Invite_Chinese_Designers
+		icon = GFX_goal_unknown
+		x = 27
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Invest_In_Uralvagonzavod
+		}
+	}
+	focus = {
+		id = New_Torpedo_Boats
+		icon = GFX_goal_unknown
+		x = 37
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Baltic_Fleet
+		}
+	}
+	focus = {
+		id = Russian_Hunters
+		icon = GFX_goal_unknown
+		x = 37
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = New_Torpedo_Boats
+		}
+	}
+	focus = {
+		id = The_Proval_Class
+		icon = GFX_goal_unknown
+		x = 35
+		y = 4
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Crimean_Bases
+		}
+	}
+	focus = {
+		id = The_New_Carrier_Fighters
+		icon = GFX_goal_unknown
+		x = 34
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Ukraine_District_Airfield
+		}
+		prerequisite = {
+			focus = The_Proval_Class
+		}
+	}
+	focus = {
+		id = The_Crimean_Bases
+		icon = GFX_goal_unknown
+		x = 35
+		y = 3
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Black_Sea_Fleet
+		}
+	}
+	focus = {
+		id = The_New_Russian_Military
+		icon = GFX_goal_unknown
+		x = 32
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = Joint_Drone_Usage_Program
+		}
+		prerequisite = {
+			focus = The_New_Carrier_Fighters
+		}
+	}
+	focus = {
+		id = The_New_SV
+		icon = GFX_goal_unknown
+		x = 30
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_New_Russian_Military
+		}
+	}
+	focus = {
+		id = The_New_VMF
+		icon = GFX_goal_unknown
+		x = 34
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_New_Russian_Military
+		}
+	}
+	focus = {
+		id = The_New_VKS
+		icon = GFX_goal_unknown
+		x = 32
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_New_Russian_Military
+		}
+	}
+	focus = {
+		id = The_Next_Generation_Of_Generals
+		icon = GFX_goal_unknown
+		x = 30
+		y = 8
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_New_SV
+		}
+	}
+	focus = {
+		id = The_Next_Generation_Of_Aces
+		icon = GFX_goal_unknown
+		x = 32
+		y = 8
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_New_VKS
+		}
+	}
+	focus = {
+		id = The_Next_Generation_Of_Admirals
+		icon = GFX_goal_unknown
+		x = 34
+		y = 8
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_New_VMF
+		}
+	}
+	focus = {
+		id = Reinventing_The_Bear
+		icon = GFX_goal_unknown
+		x = 32
+		y = 10
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Next_Generation_Of_Aces
+		}
+		prerequisite = {
+			focus = The_Next_Generation_Of_Admirals
+		}
+		prerequisite = {
+			focus = The_Next_Generation_Of_Generals
+		}
+	}
+	focus = {
+		id = Expose_The_Liars
+		icon = GFX_goal_unknown
+		x = -8
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = A_Corrupt_Officer_Corp
+		}
+	}
+	focus = {
+		id = A_Fresh_Batch
+		icon = GFX_goal_unknown
+		x = -6
+		y = 6
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = A_Corrupt_Officer_Corp
+		}
+	}
+	focus = {
+		id = No_More_Corruption
+		icon = GFX_goal_unknown
+		x = -7
+		y = 7
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = A_Fresh_Batch
+		}
+		prerequisite = {
+			focus = Expose_The_Liars
+		}
+	}
+	focus = {
+		id = Placate_Europe
+		icon = GFX_goal_unknown
+		x = 10
+		y = 5
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = The_Eagle_And_The_Bear
+		}
+	}
+	continuous_focus_position = {
+		x = 100000
+		y = 100000
+	}
+}

@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=109
@@ -12,10 +13,23 @@ state={
 
 	history={
 		owner = YUG
+=======
+state = {
+	id = 109
+	name = "STATE_109"
+	manpower = 2224400
+	resources = {
+		coal = 1
+	}
+	state_category = large_town
+	history = {
+		owner = CRO
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 3
 		}
+<<<<<<< Updated upstream
 		victory_points = {
 			11581 3 
 		}
@@ -28,4 +42,24 @@ state={
 	}
 
 	local_supplies=0.0 
+=======
+		victory_points = { 11581 3 }
+		add_core_of = YUG
+		add_core_of = CRO
+	}
+	provinces = {
+		624
+		3592
+		3596
+		3627
+		6647
+		9595
+		9611
+		11577
+		11580
+		11581
+		11594
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 state={
 	id=896
 	name="STATE_896"
@@ -18,5 +19,21 @@ state={
 	}
 
 	buildings_max_level_factor=1.000
+=======
+state = {
+	id = 896
+	name = "STATE_896"
+	manpower = 831900
+	state_category = pastoral
+	history = {
+		owner = MZB
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = MZB
+	}
+	provinces = { 2120 5155 12935 12950 }
+	buildings_max_level_factor = 1.000
+>>>>>>> Stashed changes
 	local_supplies = 0.000
 }

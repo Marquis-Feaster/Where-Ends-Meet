@@ -1,6 +1,7 @@
 state = {
 	id = 34
 	name = "STATE_34"
+<<<<<<< Updated upstream
 	manpower = 3043170 # was 3381300, 10% was split off to the Ardennes (980)
 	resources={
 		steel=22 # was: 14
@@ -26,12 +27,26 @@ state = {
 			9536 3 # Charleroi
 		}
 
+=======
+	manpower = 3043170
+	resources = {
+		steel = 22
+		coal = 5
+	}
+	state_category = large_city
+	history = {
+		owner = WEU
+		victory_points = { 3516 5 }
+		victory_points = { 11519 10 }
+		victory_points = { 9536 3 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			arms_factory = 1
 			industrial_complex = 4
 			air_base = 1
 		}
+<<<<<<< Updated upstream
 		
 	}
 
@@ -40,4 +55,10 @@ state = {
 	}
 
 	local_supplies = 14.0 
+=======
+		add_core_of = WEU
+	}
+	provinces = { 3516 9536 11519 13081 }
+	local_supplies = 14.0
+>>>>>>> Stashed changes
 }

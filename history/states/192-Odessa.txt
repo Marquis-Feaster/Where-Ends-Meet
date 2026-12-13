@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state = {
 	id = 192
@@ -16,6 +17,21 @@ state = {
 			industrial_complex = 1
 			air_base = 6
 			11670 ={
+=======
+state = {
+	id = 192
+	name = "STATE_192"
+	manpower = 1286238
+	state_category = city
+	history = {
+		owner = UKR
+		victory_points = { 11670 10 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 6
+			11670 = {
+>>>>>>> Stashed changes
 				naval_base = 3
 				coastal_bunker = 1
 			}
@@ -28,10 +44,22 @@ state = {
 			}
 		}
 	}
+<<<<<<< Updated upstream
 
 	provinces = {
 		  3575 3738 9698 9714 11670 11703 
 	}
 
 	local_supplies = 6.0 
+=======
+	provinces = {
+		3575
+		3738
+		9698
+		9714
+		11670
+		11703
+	}
+	local_supplies = 6.0
+>>>>>>> Stashed changes
 }

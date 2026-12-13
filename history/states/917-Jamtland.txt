@@ -1,6 +1,7 @@
 state = {
 	id = 917
 	name = "STATE_917"
+<<<<<<< Updated upstream
 	
 	manpower = 65000
 	state_category = rural
@@ -26,4 +27,41 @@ state = {
 		46 113 168 3039 3111 3162 6010 6129 6185 9066 9154 9171 9229 11049 11052 11116 11148 11187 13117 
 	}
 	local_supplies=0.000
+=======
+	manpower = 65000
+	state_category = rural
+	resources = {
+		steel = 20
+	}
+	history = {
+		victory_points = { 11148 1 }
+		owner = NEU
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = NEU
+	}
+	provinces = {
+		46
+		113
+		168
+		3039
+		3111
+		3162
+		6010
+		6129
+		6185
+		9066
+		9154
+		9171
+		9229
+		11049
+		11052
+		11116
+		11148
+		11187
+		13117
+	}
+	local_supplies = 0.000
+>>>>>>> Stashed changes
 }

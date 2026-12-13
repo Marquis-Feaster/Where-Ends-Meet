@@ -3,6 +3,7 @@ state = {
 	name = "STATE_658"
 	manpower = 170200
 	resources = {
+<<<<<<< Updated upstream
 		oil = 5 # was: 6
 	}
 	
@@ -18,12 +19,22 @@ state = {
 			7960 1 # Abu Dhabi
 		}
 
+=======
+		oil = 5
+	}
+	state_category = pastoral
+	history = {
+		owner = AMA
+		add_core_of = UAE
+		victory_points = { 7960 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 1
 			7960 = {
 				naval_base = 3
 			}
 		}
+<<<<<<< Updated upstream
 
 	}
 
@@ -32,4 +43,9 @@ state = {
 	}
 
 	local_supplies = 4.0 
+=======
+	}
+	provinces = { 2048 7960 8108 10904 }
+	local_supplies = 4.0
+>>>>>>> Stashed changes
 }

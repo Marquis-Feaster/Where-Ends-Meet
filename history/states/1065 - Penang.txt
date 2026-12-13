@@ -2,6 +2,7 @@ state = {
 	id = 1065
 	name = "STATE_1065"
 	manpower = 201100
+<<<<<<< Updated upstream
 	
 	state_category = town
 	
@@ -21,10 +22,21 @@ state = {
 
 			infrastructure = 2
 
+=======
+	state_category = town
+	resources = {}
+	history = {
+		owner = MAL
+		add_core_of = MAL
+		victory_points = { 13408 1 }
+		buildings = {
+			infrastructure = 2
+>>>>>>> Stashed changes
 			13408 = {
 				naval_base = 1
 				bunker = 2
 			}
+<<<<<<< Updated upstream
 
 		}
 		
@@ -35,4 +47,10 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		}
+	}
+	provinces = { 13408 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

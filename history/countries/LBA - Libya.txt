@@ -1,0 +1,16 @@
+set_research_slots = 3
+set_stability = .45
+set_war_support = .22
+set_popularities = {
+	democratic = 1
+	Conservative = 4
+	Patriot = 83
+	Socialism = 5
+	Militia = 7
+}
+set_politics = {
+	ruling_party = Patriot
+	last_election = "2038.8.2"
+	election_frequency = 0
+	elections_allowed = no
+}

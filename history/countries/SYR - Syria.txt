@@ -1,0 +1,16 @@
+set_research_slots = 3
+set_stability = .74
+set_war_support = .34
+set_politics = {
+	ruling_party = Conservative
+	last_election = "2052.4.22"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	Conservative = 73
+	Patriot = 4
+	Federalism = 23
+	Militia = 0
+}
+set_cosmetic_tag = SYR_Israeli_bubea

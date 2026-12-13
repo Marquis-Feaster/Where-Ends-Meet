@@ -1,0 +1,16 @@
+set_research_slots = 2
+set_stability = 1
+set_war_support = .5
+set_politics = {
+	ruling_party = Conservative
+	last_election = "2060.11.5"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 5
+	Conservative = 35
+	Liberal = 26
+	Federalism = 28
+	Socialism = 6
+}

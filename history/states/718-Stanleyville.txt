@@ -3,6 +3,7 @@ state = {
 	name = "STATE_718"
 	manpower = 1656749
 	state_category = pastoral
+<<<<<<< Updated upstream
 
 	resources = {
 		rubber = 3.000
@@ -12,6 +13,13 @@ state = {
 
 		owner = BEL
 
+=======
+	resources = {
+		rubber = 3.000
+	}
+	history = {
+		owner = COG
+>>>>>>> Stashed changes
 		IF = {
 			limit = {
 				has_dlc = "Gotterdammerung"
@@ -21,6 +29,7 @@ state = {
 				modifier = COG_state_loyal_to_free_congo_modifier
 			}
 		}
+<<<<<<< Updated upstream
 
 		buildings = {
 			infrastructure = 1
@@ -38,6 +47,24 @@ state = {
 		1950 2034 2073 2154 6027 11934 12808 12847 
 	}
 	
+=======
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = { 1950 3 }
+		add_core_of = COG
+	}
+	provinces = {
+		1950
+		2034
+		2073
+		2154
+		6027
+		11934
+		12808
+		12847
+	}
+>>>>>>> Stashed changes
 	buildings_max_level_factor = 1.000
 	local_supplies = 2.000
 }

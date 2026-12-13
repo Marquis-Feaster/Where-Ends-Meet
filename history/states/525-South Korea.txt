@@ -1,4 +1,5 @@
 state = {
+<<<<<<< Updated upstream
 
 	id = 525
 	name = "STATE_525"
@@ -14,10 +15,21 @@ state = {
 		owner = JAP
 		add_core_of = KOR
 
+=======
+	id = 525
+	name = "STATE_525"
+	manpower = 6961368
+	state_category = town
+	resources = {}
+	history = {
+		owner = KOR
+		add_core_of = KOR
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			arms_factory = 1
 		}
+<<<<<<< Updated upstream
 
 		victory_points = {
 			7125 3 # Seoul/Keijō/Gyeongseong
@@ -30,4 +42,10 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		victory_points = { 7125 3 }
+	}
+	provinces = { 1100 7125 7221 10036 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

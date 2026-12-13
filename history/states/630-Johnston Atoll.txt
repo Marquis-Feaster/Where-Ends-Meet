@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 state=
 {
 	id=630
@@ -8,12 +9,22 @@ state=
 	history={
 		owner = USA
 		add_core_of = HAW
+=======
+state = {
+	id = 630
+	name = "STATE_630"
+	manpower = 100
+	state_category = tiny_island
+	history = {
+		owner = FOA
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 1
 			13051 = {
 				naval_base = 1
 			}
 		}
+<<<<<<< Updated upstream
 	}
 	
 	provinces={
@@ -21,4 +32,10 @@ state=
 	}
 
 	local_supplies=0.0 
+=======
+		add_core_of = FOA
+	}
+	provinces = { 13051 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

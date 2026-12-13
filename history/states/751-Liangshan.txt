@@ -1,6 +1,7 @@
 state = {
 	id = 751
 	name = "STATE_751"
+<<<<<<< Updated upstream
 	
 	manpower = 300000
 	buildings_max_level_factor = 1.000
@@ -24,6 +25,19 @@ state = {
 			10841 3 # Ya'An 
 		}
 
+=======
+	manpower = 300000
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	history = {
+		owner = PRC
+		add_core_of = PRC
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = { 7294 1 }
+		victory_points = { 10841 3 }
+>>>>>>> Stashed changes
 		1936.1.1 = {
 			IF = {
 				limit = {
@@ -33,6 +47,7 @@ state = {
 				add_core_of = SIC
 			}
 		}
+<<<<<<< Updated upstream
 
 		1938.10.25 = {
 		IF = {
@@ -45,10 +60,23 @@ state = {
 			controller = CHI
 		}
 
+=======
+		1938.10.25 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+				remove_core_of = SIC
+			}
+			owner = CHI
+			controller = CHI
+		}
+>>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				industrial_complex = 1
 				infrastructure = 1
+<<<<<<< Updated upstream
 
 			}
 		}
@@ -59,4 +87,11 @@ state = {
 		2067 7294 10726 10841
 	}
 	local_supplies = 1.0 
+=======
+			}
+		}
+	}
+	provinces = { 2067 7294 10726 10841 }
+	local_supplies = 1.0
+>>>>>>> Stashed changes
 }

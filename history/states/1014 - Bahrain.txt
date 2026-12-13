@@ -3,6 +3,7 @@ state = {
 	name = "STATE_1014"
 	manpower = 89970
 	state_category = pastoral
+<<<<<<< Updated upstream
 
 	history = {
 		
@@ -13,6 +14,12 @@ state = {
 			13313 2 # Manama
 		}
 
+=======
+	history = {
+		owner = AMA
+		add_core_of = BHR
+		victory_points = { 13313 2 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 1
 			13313 = {
@@ -20,10 +27,15 @@ state = {
 			}
 		}
 	}
+<<<<<<< Updated upstream
 
 	provinces = {
 		13313
 	}
 
 	local_supplies = 0.0 
+=======
+	provinces = { 13313 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

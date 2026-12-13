@@ -3,6 +3,7 @@ state = {
 	name = "STATE_901"
 	manpower = 166240
 	state_category = pastoral
+<<<<<<< Updated upstream
 
 	history = {
 
@@ -20,6 +21,17 @@ state = {
 		4997 5028 8109 10820 
 	}
 
+=======
+	history = {
+		owner = NGA
+		add_core_of = NGA
+		add_core_of = SOK
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 4997 5028 8109 10820 }
+>>>>>>> Stashed changes
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000
 }

@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state = {
 	id = 141
@@ -23,6 +24,23 @@ state = {
 
 		buildings = {
 			infrastructure = 4 #was: 7
+=======
+state = {
+	id = 141
+	name = "STATE_141"
+	manpower = 1488181
+	state_category = city
+	resources = {
+		steel = 24
+		aluminium = 2
+	}
+	history = {
+		owner = NEU
+		victory_points = { 6050 20 }
+		victory_points = { 9149 3 }
+		buildings = {
+			infrastructure = 4
+>>>>>>> Stashed changes
 			arms_factory = 2
 			industrial_complex = 3
 			dockyard = 1
@@ -32,6 +50,7 @@ state = {
 				coastal_bunker = 3
 			}
 		}
+<<<<<<< Updated upstream
 
 		add_core_of = SWE
 
@@ -42,4 +61,32 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		add_core_of = NEU
+	}
+	provinces = {
+		35
+		161
+		3106
+		3182
+		6050
+		6084
+		6127
+		6164
+		6188
+		6209
+		9109
+		9149
+		9185
+		9209
+		11044
+		11082
+		11163
+		11188
+		11278
+		13097
+		13098
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

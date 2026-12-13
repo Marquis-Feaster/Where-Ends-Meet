@@ -1,0 +1,18 @@
+set_research_slots = 3
+set_stability = .84
+set_war_support = .77
+set_politics = {
+	ruling_party = Federalism
+	last_election = "2048.2.5"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	communism = 11
+	Conservative = 22
+	Liberal = 1
+	Patriot = 13
+	Federalism = 44
+	Parlimentary_Federation = 9
+}
+set_cosmetic_tag = KAZ_Kazakstan_Federal_Republic

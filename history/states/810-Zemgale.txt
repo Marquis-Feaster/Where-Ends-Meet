@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=810
@@ -13,6 +14,15 @@ state={
 			222 1 #Rezekne
 		}
 
+=======
+state = {
+	id = 810
+	name = "STATE_810"
+	history = {
+		owner = EEU
+		victory_points = { 310 3 }
+		victory_points = { 222 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			arms_factory = 1
@@ -20,6 +30,7 @@ state={
 			air_base = 3
 			310 = {
 				bunker = 2
+<<<<<<< Updated upstream
 
 			}
 
@@ -34,4 +45,24 @@ state={
 	manpower=600250
 	buildings_max_level_factor=1.000
 	state_category=town
+=======
+			}
+		}
+		add_core_of = LAT
+	}
+	provinces = {
+		222
+		310
+		319
+		341
+		3298
+		6459
+		7482
+		9275
+		11222
+	}
+	manpower = 600250
+	buildings_max_level_factor = 1.000
+	state_category = town
+>>>>>>> Stashed changes
 }

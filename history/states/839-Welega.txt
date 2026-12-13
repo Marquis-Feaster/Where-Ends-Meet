@@ -1,4 +1,5 @@
 state = {
+<<<<<<< Updated upstream
 	id = 839 # Welega
 	name = "STATE_839"
 	manpower = 600000
@@ -13,6 +14,20 @@ state = {
 		#set_variable = { ETH_state_decentralization_defence = 0.2 }
 		#set_variable = { ETH_state_decentralization_infrastructure = -0.3 }
 		#set_variable = { ETH_state_decentralization_resources = -0.3 }
+=======
+	id = 839
+	name = "STATE_839"
+	manpower = 600000
+	resources = {}
+	state_category = pastoral
+	history = {
+		set_variable = {
+			ETH_state_development_production_speed = -0.3
+		}
+		set_variable = {
+			ETH_state_development_local_building_slots_factor = -0.3
+		}
+>>>>>>> Stashed changes
 		add_dynamic_modifier = {
 			modifier = ETH_state_development_dynamic_modifier
 		}
@@ -20,6 +35,7 @@ state = {
 			modifier = ETH_state_decentralization_dynamic_modifier
 			scope = ETH
 		}
+<<<<<<< Updated upstream
 		
 		buildings = {
 			# infrastructure = 1
@@ -37,15 +53,29 @@ state = {
 		add_core_of = BEG
 		add_core_of = ORO
 
+=======
+		buildings = {}
+		victory_points = { 2009 2 }
+		victory_points = { 13243 1 }
+		owner = EAU
+		add_core_of = ETH
+		add_core_of = BEG
+		add_core_of = ORO
+>>>>>>> Stashed changes
 		1936.6.1 = {
 			owner = ITA
 			controller = ITA
 		}
 	}
+<<<<<<< Updated upstream
 
 	provinces = {
  		2009 12856 13243
  	}
 
 	local_supplies = 0.0 
+=======
+	provinces = { 2009 12856 13243 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

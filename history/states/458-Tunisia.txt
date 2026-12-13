@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=458
@@ -20,6 +21,22 @@ state={
 		victory_points = {
 			11921 1 
 		}
+=======
+state = {
+	id = 458
+	name = "STATE_458"
+	manpower = 1982940
+	state_category = town
+	resources = {
+		steel = 31
+	}
+	history = {
+		owner = TUN
+		add_core_of = TUN
+		victory_points = { 11969 10 }
+		victory_points = { 9994 1 }
+		victory_points = { 11921 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -29,10 +46,28 @@ state={
 			}
 		}
 	}
+<<<<<<< Updated upstream
 
 	provinces={
 		1037 1046 4061 4129 4163 7077 7162 7180 9994 10091 11921 11969 
 	}
 
 	local_supplies=0.0 
+=======
+	provinces = {
+		1037
+		1046
+		4061
+		4129
+		4163
+		7077
+		7162
+		7180
+		9994
+		10091
+		11921
+		11969
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

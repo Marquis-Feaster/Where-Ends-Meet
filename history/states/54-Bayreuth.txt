@@ -2,6 +2,7 @@ state = {
 	id = 54
 	name = "STATE_54"
 	manpower = 2508159
+<<<<<<< Updated upstream
 
 	state_category = city
 
@@ -28,16 +29,31 @@ state = {
 			9557 2 # Würtzburg
 		}
 
+=======
+	state_category = city
+	resources = {
+		coal = 8
+	}
+	history = {
+		owner = CEU
+		victory_points = { 11544 10 }
+		victory_points = { 6421 2 }
+		victory_points = { 9557 2 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 4
 			industrial_complex = 2
 		}
+<<<<<<< Updated upstream
 
+=======
+>>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				air_base = 3
 			}
 		}
+<<<<<<< Updated upstream
 	}
 
 	provinces = {
@@ -45,4 +61,23 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		add_core_of = CEU
+	}
+	provinces = {
+		561
+		3474
+		6421
+		6594
+		9416
+		9557
+		9572
+		11404
+		11417
+		11529
+		11544
+		13116
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

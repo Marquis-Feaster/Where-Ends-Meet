@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 spriteTypes = {
 	SpriteType = {
 		name = "GFX_idea_Chinese_Intervention"
@@ -12,3 +13,35 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/european_protector.dds"
 	}
 }
+=======
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_idea_Chinese_Intervention"
+		texturefile = "gfx/interface/ideas/Chinese_Intervention.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_federal_ideals"
+		texturefile = "gfx/interface/ideas/federal_ideals.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_european_protector"
+		texturefile = "gfx/interface/ideas/european_protector.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_the_USMC"
+		texturefile = "gfx/interface/ideas/the_USMC.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_the_US_Army"
+		texturefile = "gfx/interface/ideas/the_US_Army.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_the_US_navy"
+		texturefile = "gfx/interface/ideas/the_US_navy.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_the_US_airforce"
+		texturefile = "gfx/interface/ideas/the_US_airforce.dds"
+	}
+}
+>>>>>>> Stashed changes

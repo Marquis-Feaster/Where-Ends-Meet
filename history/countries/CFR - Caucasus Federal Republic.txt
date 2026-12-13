@@ -1,0 +1,16 @@
+set_research_slots = 3
+set_stability = 1
+set_war_support = 0.5
+set_politics = {
+	ruling_party = Federalism
+	last_election = "2060.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	Conservative = 0
+	Federalism = 72
+	Militia = 15
+	Parlimentary_Federation = 13
+}
+set_cosmetic_tag = CFR_Caucasus_Federal_Republic

@@ -2,6 +2,7 @@ state = {
 	id = 859
 	name = "STATE_859"
 	manpower = 440000
+<<<<<<< Updated upstream
 
 	resources = {
 		oil = 3.000
@@ -16,6 +17,15 @@ state = {
 			12702 1 
 		}
 
+=======
+	resources = {
+		oil = 3.000
+	}
+	history = {
+		owner = AMA
+		add_core_of = SAU
+		victory_points = { 12702 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 1
 			12702 = {
@@ -23,10 +33,14 @@ state = {
 			}
 		}
 	}
+<<<<<<< Updated upstream
 	
 	provinces = {
 		1955 10791 10850 12702 
 	}
+=======
+	provinces = { 1955 10791 10850 12702 }
+>>>>>>> Stashed changes
 	state_category = rural
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000

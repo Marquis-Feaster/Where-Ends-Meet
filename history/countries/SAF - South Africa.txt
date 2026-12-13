@@ -1,0 +1,26 @@
+set_research_slots = 3
+set_stability = .26
+set_war_support = .73
+set_politics = {
+	ruling_party = Conservative
+	last_election = "2060.4.2"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	communism = 23
+	Conservative = 32
+	Liberal = 14
+	Patriot = 5
+	Federalism = 17
+	Socialism = 5
+	Militia = 4
+}
+declare_war_on = {
+	target = SEA
+	type = annex_everything
+}
+declare_war_on = {
+	target = TVL
+	type = annex_everything
+}

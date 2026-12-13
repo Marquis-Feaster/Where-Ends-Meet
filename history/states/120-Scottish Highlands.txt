@@ -2,6 +2,7 @@ state = {
 	id = 120
 	name = "STATE_120"
 	manpower = 247873
+<<<<<<< Updated upstream
 	
 	state_category = rural
 
@@ -23,6 +24,20 @@ state = {
 		victory_points = {
 			9075 1 #Inverness
 		}
+=======
+	state_category = rural
+	resources = {
+		chromium = 1
+		tungsten = 16
+		aluminium = 9
+	}
+	history = {
+		add_core_of = SCO
+		owner = SCO
+		victory_points = { 6062 1 }
+		victory_points = { 284 1 }
+		victory_points = { 9075 1 }
+>>>>>>> Stashed changes
 		victory_points = { 11064 1 }
 		buildings = {
 			infrastructure = 2
@@ -31,15 +46,41 @@ state = {
 			air_base = 1
 			11064 = {
 				naval_base = 8
+<<<<<<< Updated upstream
 				naval_supply_hub = 1	
+=======
+				naval_supply_hub = 1
+>>>>>>> Stashed changes
 			}
 		}
 		add_core_of = ENG
 	}
+<<<<<<< Updated upstream
 
 	provinces = { 
 		131 284 3159 3178 3373 6046 6062 6104 6205 9075 9090 11064 11161 11266 13269 13270
 	}
 
 	local_supplies=0.0 
+=======
+	provinces = {
+		131
+		284
+		3159
+		3178
+		3373
+		6046
+		6062
+		6104
+		6205
+		9075
+		9090
+		11064
+		11161
+		11266
+		13269
+		13270
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

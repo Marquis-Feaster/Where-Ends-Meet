@@ -2,6 +2,7 @@ state = {
 	id = 16
 	name = "STATE_16"
 	manpower = 7038500
+<<<<<<< Updated upstream
 	
 	state_category = metropolis
 	
@@ -15,12 +16,19 @@ state = {
 			11506 50 # Paris
 		}
 
+=======
+	state_category = metropolis
+	history = {
+		owner = WEU
+		victory_points = { 11506 50 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 4
 			arms_factory = 4
 			industrial_complex = 4
 			anti_air_building = 3
 			air_base = 5
+<<<<<<< Updated upstream
 
             9523 = {
 			    landmark_eiffel_tower = {
@@ -36,12 +44,27 @@ state = {
 			}
 		}
 		
+=======
+			9523 = {
+				landmark_eiffel_tower = {
+					level = 1
+					allowed = {
+						has_dlc = "Gotterdammerung"
+					}
+				}
+			}
+			9534 = {
+				land_facility = 1
+			}
+		}
+>>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				arms_factory = 4
 				industrial_complex = 6
 			}
 		}
+<<<<<<< Updated upstream
 	}
 
 	provinces = {
@@ -49,4 +72,20 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		add_core_of = WEU
+	}
+	provinces = {
+		6547
+		6949
+		9507
+		9523
+		9534
+		9725
+		11491
+		11506
+		11518
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

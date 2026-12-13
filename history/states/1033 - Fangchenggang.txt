@@ -3,12 +3,18 @@ state = {
 	name = "STATE_1033"
 	manpower = 4145000
 	state_category = town
+<<<<<<< Updated upstream
 	resources = {
 
 	}
 
 	history = {
 		owner = GXC
+=======
+	resources = {}
+	history = {
+		owner = PRC
+>>>>>>> Stashed changes
 		add_core_of = GXC
 		1936.1.1 = {
 			IF = {
@@ -22,15 +28,23 @@ state = {
 		}
 		add_core_of = CHI
 		add_core_of = PRC
+<<<<<<< Updated upstream
 
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
 			10004 = { # Fangcheng
+=======
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			10004 = {
+>>>>>>> Stashed changes
 				naval_base = 1
 				coastal_bunker = 1
 			}
 		}
+<<<<<<< Updated upstream
 
 
 		victory_points = { 
@@ -42,10 +56,17 @@ state = {
 			remove_core_of = GXC
 			owner = CHI
 			
+=======
+		victory_points = { 10004 1 }
+		1938.10.25 = {
+			remove_core_of = GXC
+			owner = CHI
+>>>>>>> Stashed changes
 			JAP = {
 				set_province_controller = 1018
 				set_province_controller = 4023
 				set_province_controller = 10004
+<<<<<<< Updated upstream
 			} 			
 		}
 	}
@@ -56,3 +77,20 @@ state = {
 
 	local_supplies = 1.0 
 }
+=======
+			}
+		}
+	}
+	provinces = {
+		1018
+		4023
+		4160
+		7135
+		7192
+		10004
+		10105
+		11926
+	}
+	local_supplies = 1.0
+}
+>>>>>>> Stashed changes

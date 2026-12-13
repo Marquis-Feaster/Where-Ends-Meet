@@ -1,0 +1,16 @@
+declare_war_on = {
+	target = PRC
+	type = annex_everything
+}
+set_politics = {
+	ruling_party = Liberal
+	last_election = "2060.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	Conservative = 62
+	Liberal = 22
+	Patriot = 3
+	Federalism = 13
+}

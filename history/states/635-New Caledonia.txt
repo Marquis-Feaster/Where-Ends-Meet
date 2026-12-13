@@ -2,6 +2,7 @@ state = {
 	id = 635
 	name = "STATE_635"
 	resources = {
+<<<<<<< Updated upstream
 		chromium = 90 # was: 178.000
 	}
 	
@@ -16,6 +17,15 @@ state = {
 			4268 1 # Noumea 
 		}
 
+=======
+		chromium = 90
+	}
+	state_category = small_island
+	history = {
+		owner = AST
+		add_core_of = TAH
+		victory_points = { 4268 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			4268 = {
@@ -23,6 +33,7 @@ state = {
 			}
 		}
 	}
+<<<<<<< Updated upstream
 
 	provinces = {
 		1263 4231 4268 7264 10160 12132 
@@ -31,4 +42,17 @@ state = {
 	buildings_max_level_factor = 1.000
 
 	local_supplies = 0.0 
+=======
+	provinces = {
+		1263
+		4231
+		4268
+		7264
+		10160
+		12132
+	}
+	manpower = 31876
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

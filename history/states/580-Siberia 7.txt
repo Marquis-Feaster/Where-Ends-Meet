@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state = {
 	id = 580
@@ -14,14 +15,52 @@ state = {
 		buildings = {
 			infrastructure = 1
 
+=======
+state = {
+	id = 580
+	name = "STATE_580"
+	manpower = 88126
+	state_category = pastoral
+	history = {
+		victory_points = { 1659 1 }
+		owner = SOV
+		buildings = {
+			infrastructure = 1
+>>>>>>> Stashed changes
 		}
 		add_core_of = SOV
 		add_core_of = OVO
 	}
+<<<<<<< Updated upstream
 
 	provinces = {
 		1659 1744 1812 4710 4715 4746 4774 4846 7733 7768 7796 7867 7895 10592 10604 10620 12602 12630 12700 
 	}
 
 	local_supplies = 3.0 
+=======
+	provinces = {
+		1659
+		1744
+		1812
+		4710
+		4715
+		4746
+		4774
+		4846
+		7733
+		7768
+		7796
+		7867
+		7895
+		10592
+		10604
+		10620
+		12602
+		12630
+		12700
+	}
+	local_supplies = 3.0
+	impassable = yes
+>>>>>>> Stashed changes
 }

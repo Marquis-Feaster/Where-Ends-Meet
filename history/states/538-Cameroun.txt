@@ -4,6 +4,7 @@ state = {
 	resources = {
 		rubber = 5.000
 	}
+<<<<<<< Updated upstream
 
 	state_category = pastoral
 	manpower = 1693974
@@ -13,6 +14,13 @@ state = {
 		owner = BEL
 		add_core_of = COG
 
+=======
+	state_category = pastoral
+	manpower = 1693974
+	history = {
+		owner = COG
+		add_core_of = COG
+>>>>>>> Stashed changes
 		IF = {
 			limit = {
 				has_dlc = "Gotterdammerung"
@@ -22,6 +30,7 @@ state = {
 				modifier = COG_state_loyal_to_free_congo_modifier
 			}
 		}
+<<<<<<< Updated upstream
 
 		victory_points = {
 			988 2 # Coquilhatville
@@ -31,12 +40,19 @@ state = {
 			infrastructure = 1
 		}
 
+=======
+		victory_points = { 988 2 }
+		buildings = {
+			infrastructure = 1
+		}
+>>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				infrastructure = 1
 				industrial_complex = 1
 			}
 		}
+<<<<<<< Updated upstream
 
 	}
 
@@ -44,6 +60,20 @@ state = {
 		988 7219 7931 8048 10071 10883 10951 12741 12824 
 	}
 	
+=======
+	}
+	provinces = {
+		988
+		7219
+		7931
+		8048
+		10071
+		10883
+		10951
+		12741
+		12824
+	}
+>>>>>>> Stashed changes
 	buildings_max_level_factor = 1.000
 	local_supplies = 1.000
 }

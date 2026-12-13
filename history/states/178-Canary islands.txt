@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=178
@@ -11,6 +12,16 @@ state={
 		victory_points = {
 			13071 1
 		}
+=======
+state = {
+	id = 178
+	name = "STATE_178"
+	manpower = 561347
+	state_category = small_island
+	history = {
+		owner = IEU
+		victory_points = { 13071 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			13071 = {
@@ -20,6 +31,7 @@ state={
 		strategic_province_location = {
 			natural_harbor = 13071
 		}
+<<<<<<< Updated upstream
 
 		add_core_of = SPR
 	}
@@ -29,4 +41,10 @@ state={
 	}
 
 	local_supplies=0.0 
+=======
+		add_core_of = IEU
+	}
+	provinces = { 13071 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

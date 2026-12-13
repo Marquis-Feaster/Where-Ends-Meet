@@ -1,0 +1,25 @@
+set_research_slots = 5
+set_stability = .76
+set_war_support = 1
+set_politics = {
+	ruling_party = Patriot
+	last_election = "2043.2.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	communism = 8
+	fascism = 1
+	Conservative = 8
+	Patriot = 51
+	Federalism = 32
+}
+puppet = CFR
+puppet = KAZ
+puppet = UKR
+create_faction = "Russian Expansion Pact"
+add_to_faction = SOV
+add_to_faction = UKR
+add_to_faction = BLR
+add_to_faction = KAZ
+puppet = BLR

@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=272
@@ -15,6 +16,20 @@ state={
 		victory_points = {
 			4948 5 
 		}
+=======
+state = {
+	id = 272
+	name = "STATE_272"
+	manpower = 1638000
+	resources = {
+		steel = 3
+	}
+	state_category = pastoral
+	history = {
+		owner = SEN
+		add_core_of = SEN
+		victory_points = { 4948 5 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			air_base = 4
@@ -23,10 +38,22 @@ state={
 			}
 		}
 	}
+<<<<<<< Updated upstream
 
 	provinces={
 		2100 4948 7972 8015 12710 12834 
 	}
 
 	local_supplies=1.0 
+=======
+	provinces = {
+		2100
+		4948
+		7972
+		8015
+		12710
+		12834
+	}
+	local_supplies = 1.0
+>>>>>>> Stashed changes
 }

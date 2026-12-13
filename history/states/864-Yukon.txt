@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 state = {
 	id = 864
 	name = "STATE_864"
@@ -12,3 +13,19 @@ state = {
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000
 }
+=======
+state = {
+	id = 864
+	name = "STATE_864"
+	manpower = 4230
+	state_category = wasteland
+	history = {
+		owner = FCA
+		add_core_of = FOC
+		add_core_of = FOA
+	}
+	provinces = { 3606 7869 7891 }
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}
+>>>>>>> Stashed changes

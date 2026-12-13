@@ -3,6 +3,7 @@ state = {
 	name = "STATE_57"
 	manpower = 5109333
 	state_category = large_city
+<<<<<<< Updated upstream
 
 	history = {
 		owner = GER
@@ -20,16 +21,29 @@ state = {
 
 		buildings = {
 
+=======
+	history = {
+		owner = CEU
+		victory_points = { 495 5 }
+		buildings = {
+>>>>>>> Stashed changes
 			infrastructure = 4
 			arms_factory = 3
 			industrial_complex = 1
 			air_base = 3
+<<<<<<< Updated upstream
 
 			# Möhne Reservoir
 			11431 = { dam = 1 }
 
 		}
 
+=======
+			11431 = {
+				dam = 1
+			}
+		}
+>>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				radar_station = 1
@@ -37,6 +51,7 @@ state = {
 				industrial_complex = 3
 			}
 		}
+<<<<<<< Updated upstream
 	}
 
 	provinces = {
@@ -44,4 +59,21 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		add_core_of = CEU
+	}
+	provinces = {
+		405
+		495
+		3355
+		3398
+		6535
+		6622
+		9443
+		9509
+		11346
+		11431
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

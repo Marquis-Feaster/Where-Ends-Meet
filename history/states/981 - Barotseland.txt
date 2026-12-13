@@ -1,14 +1,21 @@
 state = {
 	id = 981
+<<<<<<< Updated upstream
 	name = "STATE_981" # Barotseland
 	
 	state_category = rural
 	manpower = 690043
 
+=======
+	name = "STATE_981"
+	state_category = rural
+	manpower = 690043
+>>>>>>> Stashed changes
 	resources = {
 		chromium = 16
 		tungsten = 4
 	}
+<<<<<<< Updated upstream
 
 	history = {
 
@@ -20,10 +27,18 @@ state = {
 			697 1 # Mongu
 		}
 
+=======
+	history = {
+		owner = ZAM
+		add_core_of = ZAM
+		add_core_of = BAR
+		victory_points = { 697 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 1
 		}
 	}
+<<<<<<< Updated upstream
 
 	provinces = {
 		697 7872 10538 12677
@@ -31,4 +46,9 @@ state = {
 	
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.0 
+=======
+	provinces = { 697 7872 10538 12677 }
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

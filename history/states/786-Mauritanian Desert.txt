@@ -1,5 +1,6 @@
 state = {
 	id = 786
+<<<<<<< Updated upstream
 	name = "STATE_786" # Mauritanian Desert
 	manpower = 124200
 	
@@ -24,3 +25,27 @@ state = {
 
 	local_supplies = 0.0 
 }
+=======
+	name = "STATE_786"
+	manpower = 124200
+	state_category = wasteland
+	force_link_ownership_to = 557
+	history = {
+		owner = MRT
+		add_core_of = MRT
+		buildings = {
+			infrastructure = 0
+		}
+	}
+	provinces = {
+		1897
+		1962
+		7943
+		8035
+		10771
+		10779
+		10838
+	}
+	local_supplies = 0.0
+}
+>>>>>>> Stashed changes

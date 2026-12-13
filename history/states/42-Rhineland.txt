@@ -3,6 +3,7 @@ state = {
 	name = "STATE_42"
 	manpower = 3027739
 	resources = {
+<<<<<<< Updated upstream
 		steel = 50 #was 21 #was 35 was 59 # was: 100
 		aluminium = 14 # was: 24
 		coal = 14 # initial distirbution / 660 total
@@ -33,10 +34,23 @@ state = {
 			11531 5 # Saarbrücken
 		}
 
+=======
+		steel = 50
+		aluminium = 14
+		coal = 14
+	}
+	state_category = metropolis
+	history = {
+		owner = CEU
+		victory_points = { 11435 1 }
+		victory_points = { 9575 3 }
+		victory_points = { 11531 5 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 4
 			industrial_complex = 3
 		}
+<<<<<<< Updated upstream
 	
 		set_demilitarized_zone = yes
 		
@@ -44,11 +58,16 @@ state = {
 			set_demilitarized_zone = no
 		}
 
+=======
+>>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				radar_station = 1
 				synthetic_refinery = 3
+<<<<<<< Updated upstream
 				#Westwall Forts
+=======
+>>>>>>> Stashed changes
 				11470 = {
 					bunker = 2
 				}
@@ -69,6 +88,7 @@ state = {
 				}
 			}
 		}
+<<<<<<< Updated upstream
 	}
 
 	provinces = {
@@ -76,4 +96,20 @@ state = {
 	}
 	
 	local_supplies = 0.0 
+=======
+		add_core_of = CEU
+	}
+	provinces = {
+		563
+		3423
+		3558
+		9575
+		11435
+		11470
+		11494
+		11531
+		11547
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

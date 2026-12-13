@@ -1,6 +1,7 @@
 state = {
 	id = 604
 	name = "STATE_604"
+<<<<<<< Updated upstream
 
 	history = {
 
@@ -18,16 +19,29 @@ state = {
 			8018 1 # Yushu
 		}
 
+=======
+	history = {
+		owner = PRC
+		add_core_of = PRC
+		victory_points = { 8018 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 2
 		}
+<<<<<<< Updated upstream
 
+=======
+>>>>>>> Stashed changes
 		1938.10.25 = {
 			IF = {
 				limit = {
 					NOT = {
+<<<<<<< Updated upstream
 						has_dlc = "Waking the Tiger" 
+=======
+						has_dlc = "Waking the Tiger"
+>>>>>>> Stashed changes
 					}
 				}
 				CHI = {
@@ -35,6 +49,7 @@ state = {
 				}
 			}
 		}
+<<<<<<< Updated upstream
 
 	}
 
@@ -46,4 +61,20 @@ state = {
 	state_category = rural
 
 	local_supplies = 1.0 
+=======
+		controller = TIB
+	}
+	provinces = {
+		4914
+		4964
+		7940
+		8018
+		8037
+		12899
+	}
+	manpower = 1196100
+	buildings_max_level_factor = 1.000
+	state_category = rural
+	local_supplies = 1.0
+>>>>>>> Stashed changes
 }

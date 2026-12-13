@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 state={
 	id=80
 	name="STATE_80"
@@ -15,6 +16,19 @@ state={
 			577 1 
 		}
 		owner = ROM
+=======
+state = {
+	id = 80
+	name = "STATE_80"
+	manpower = 474600
+	resources = {
+		coal = 1
+	}
+	state_category = rural
+	history = {
+		victory_points = { 577 1 }
+		owner = UKR
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			arms_factory = 1
@@ -22,9 +36,14 @@ state={
 		add_core_of = ROM
 		add_core_of = UKR
 	}
+<<<<<<< Updated upstream
 	provinces={
 		577 9548
 	}
 
 	local_supplies=0.0 
+=======
+	provinces = { 577 9548 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

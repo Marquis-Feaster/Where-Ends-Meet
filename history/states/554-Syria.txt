@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=554
@@ -17,10 +18,22 @@ state={
 			4486 1 # As-Suwayda  
 		}
 
+=======
+state = {
+	id = 554
+	name = "STATE_554"
+	manpower = 547797
+	state_category = rural
+	history = {
+		owner = ISR
+		victory_points = { 4111 5 }
+		victory_points = { 4486 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			air_base = 1
 		}
+<<<<<<< Updated upstream
 		add_core_of = SYR	
 
 	}
@@ -31,4 +44,10 @@ state={
 	}
 
 	local_supplies=2.0 
+=======
+		add_core_of = SYR
+	}
+	provinces = { 1074 4111 4486 4550 7184 }
+	local_supplies = 2.0
+>>>>>>> Stashed changes
 }

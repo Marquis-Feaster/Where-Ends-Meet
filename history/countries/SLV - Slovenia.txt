@@ -1,0 +1,16 @@
+set_research_slots = 2
+set_stability = 1
+set_war_support = .5
+set_politics = {
+	ruling_party = Conservative
+	last_election = "2060.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	communism = 2
+	fascism = 2
+	Conservative = 45
+	Liberal = 38
+	Federalism = 13
+}

@@ -1,1 +1,13 @@
+<<<<<<< Updated upstream
 on_actions = {}
+=======
+on_actions = {
+	on_startup = {
+		effect = {
+			news_event = {
+				id = WEM_News.1
+			}
+		}
+	}
+}
+>>>>>>> Stashed changes

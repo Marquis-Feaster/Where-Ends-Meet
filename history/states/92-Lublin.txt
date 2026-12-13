@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 state={
 	id=92
 	name="STATE_92"
@@ -7,10 +8,19 @@ state={
 			11399 1 
 		}
 		owner = POL
+=======
+state = {
+	id = 92
+	name = "STATE_92"
+	history = {
+		victory_points = { 11399 1 }
+		owner = EEU
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 2
 			air_base = 1
+<<<<<<< Updated upstream
 
 		}
 		add_core_of = POL
@@ -37,4 +47,32 @@ state={
 	state_category=town
 
 	local_supplies=9.0 
+=======
+		}
+		1939.1.1 = {
+			buildings = {
+				air_base = 3
+			}
+		}
+		add_core_of = EEU
+	}
+	provinces = {
+		3521
+		3559
+		6484
+		6580
+		9452
+		9521
+		9544
+		11399
+		11466
+	}
+	manpower = 2464600
+	resources = {
+		coal = 2
+	}
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 9.0
+>>>>>>> Stashed changes
 }

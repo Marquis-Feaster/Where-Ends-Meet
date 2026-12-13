@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=275
@@ -16,10 +17,27 @@ state={
 		owner = SAF
 		buildings = {
 			infrastructure = 3 #was: 5
+=======
+state = {
+	id = 275
+	name = "STATE_275"
+	manpower = 3680363
+	state_category = city
+	resources = {
+		steel = 11
+		chromium = 53
+		coal = 14
+	}
+	history = {
+		owner = TVL
+		buildings = {
+			infrastructure = 3
+>>>>>>> Stashed changes
 			arms_factory = 1
 			industrial_complex = 5
 			air_base = 3
 		}
+<<<<<<< Updated upstream
 		victory_points = {
 			10400 10
 		}
@@ -31,4 +49,23 @@ state={
 	}
 
 	local_supplies=0.0 
+=======
+		victory_points = { 10400 10 }
+		add_core_of = SAF
+	}
+	provinces = {
+		1688
+		2171
+		2213
+		5106
+		5217
+		5231
+		10400
+		10566
+		10668
+		12064
+		12648
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

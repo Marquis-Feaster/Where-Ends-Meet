@@ -1,0 +1,20 @@
+set_research_slots = 5
+set_stability = 1
+set_war_support = 1
+set_politics = {
+	ruling_party = Federalism
+	last_election = "2060.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	neutrality = 0
+	Federalism = 100
+}
+set_cosmetic_tag = WEU_Western_EU
+create_faction = "European Union"
+add_to_faction = IEU
+add_to_faction = CEU
+add_to_faction = SEU
+add_to_faction = NEU
+add_to_faction = EEU

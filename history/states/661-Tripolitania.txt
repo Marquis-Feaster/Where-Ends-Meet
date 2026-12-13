@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 state={
 	id=661
 	name="STATE_661"
@@ -7,15 +8,40 @@ state={
 	
 	history={
 		owner = ITA
+=======
+state = {
+	id = 661
+	name = "STATE_661"
+	manpower = 17617
+	state_category = wasteland
+	history = {
+		owner = LBA
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 1
 		}
 		add_core_of = LBA
 	}
+<<<<<<< Updated upstream
 	
 	provinces={
 		1174 4051 4117 4176 7154 7194 10037 10067 11940 12009 
 	}
 
 	local_supplies=0.0 
+=======
+	provinces = {
+		1174
+		4051
+		4117
+		4176
+		7154
+		7194
+		10037
+		10067
+		11940
+		12009
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

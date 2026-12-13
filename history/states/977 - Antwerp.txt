@@ -1,5 +1,6 @@
 state = {
 	id = 977
+<<<<<<< Updated upstream
 	name = "STATE_977" # Antwerpen
 	manpower = 1800000
 	
@@ -22,6 +23,18 @@ state = {
 			13068 1 
 		}
 
+=======
+	name = "STATE_977"
+	manpower = 1800000
+	resources = {
+		coal = 2
+	}
+	state_category = metropolis
+	history = {
+		owner = WEU
+		victory_points = { 6598 30 }
+		victory_points = { 13068 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			arms_factory = 2
@@ -31,6 +44,7 @@ state = {
 				naval_base = 8
 			}
 		}
+<<<<<<< Updated upstream
 	
 	}
 
@@ -39,4 +53,10 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		add_core_of = WEU
+	}
+	provinces = { 6598 9574 13068 11419 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

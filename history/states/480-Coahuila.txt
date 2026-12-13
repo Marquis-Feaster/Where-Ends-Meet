@@ -2,6 +2,7 @@ state = {
 	id = 480
 	name = "STATE_480"
 	manpower = 827826
+<<<<<<< Updated upstream
 	
 	state_category = large_town
 	
@@ -17,11 +18,21 @@ state = {
 		add_core_of = MEX
 		add_core_of = RIG
 
+=======
+	state_category = large_town
+	resources = {
+		oil = 8
+		coal = 3
+	}
+	history = {
+		owner = PGM
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			arms_factory = 1
 			industrial_complex = 1
 		}
+<<<<<<< Updated upstream
 		
 		victory_points = {
 			12835 10
@@ -42,4 +53,23 @@ state = {
 		2060 2104 7973 10738 10746 10769 10800 12811 12835 
 	}
 	local_supplies = 0.0 
+=======
+		victory_points = { 12835 10 }
+		victory_points = { 10769 5 }
+		victory_points = { 12811 1 }
+		add_core_of = PGM
+	}
+	provinces = {
+		2060
+		2104
+		7973
+		10738
+		10746
+		10769
+		10800
+		12811
+		12835
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

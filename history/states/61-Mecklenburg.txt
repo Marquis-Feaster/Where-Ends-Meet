@@ -2,6 +2,7 @@ state = {
 	id = 61
 	name = "STATE_61"
 	manpower = 836353
+<<<<<<< Updated upstream
 
 
 	state_category = town
@@ -20,11 +21,19 @@ state = {
 			11305 3 # Lübeck
 		}
 
+=======
+	state_category = town
+	history = {
+		owner = CEU
+		victory_points = { 321 5 }
+		victory_points = { 11305 3 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			arms_factory = 3
 			321 = {
 				naval_base = 6
+<<<<<<< Updated upstream
 
 			}
 			air_base = 3
@@ -37,4 +46,20 @@ state = {
 	}
 
 	local_supplies=3.0 
+=======
+			}
+			air_base = 3
+		}
+		add_core_of = CEU
+	}
+	provinces = {
+		268
+		293
+		321
+		9294
+		11276
+		11305
+	}
+	local_supplies = 3.0
+>>>>>>> Stashed changes
 }

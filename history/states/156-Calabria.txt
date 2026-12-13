@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state = {
 	id = 156
@@ -12,12 +13,25 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2 #was: 5
+=======
+state = {
+	id = 156
+	name = "STATE_156"
+	manpower = 1772000
+	state_category = town
+	history = {
+		owner = CEU
+		victory_points = { 9990 1 }
+		buildings = {
+			infrastructure = 2
+>>>>>>> Stashed changes
 			dockyard = 1
 			fuel_silo = 1
 			9990 = {
 				naval_base = 2
 			}
 		}
+<<<<<<< Updated upstream
 		add_core_of = ITA
 		add_core_of = TTS
 	}
@@ -27,4 +41,10 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		add_core_of = CEU
+	}
+	provinces = { 3901 9990 10027 12066 12098 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

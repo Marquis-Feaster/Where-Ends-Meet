@@ -1,5 +1,6 @@
 state = {
 	id = 46
+<<<<<<< Updated upstream
 	name = "STATE_46" # Muntenia
 	manpower = 3971400 # was 4461400
 	resources = {
@@ -21,12 +22,25 @@ state = {
 			3663 5 
 		}
 
+=======
+	name = "STATE_46"
+	manpower = 3971400
+	resources = {
+		oil = 44
+	}
+	state_category = city
+	history = {
+		owner = SEU
+		victory_points = { 9617 20 }
+		victory_points = { 3663 5 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			arms_factory = 3
 			industrial_complex = 1
 			air_base = 3
 		}
+<<<<<<< Updated upstream
 		
 	}
 
@@ -35,4 +49,25 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+		add_core_of = SEU
+	}
+	provinces = {
+		660
+		674
+		818
+		3636
+		3639
+		3663
+		6658
+		6677
+		6695
+		9617
+		9651
+		11603
+		11619
+		11636
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 state=
 {
 	id=164
@@ -13,6 +14,18 @@ state=
 		}
 		buildings = {
 			infrastructure = 3 #was: 5
+=======
+state = {
+	id = 164
+	name = "STATE_164"
+	manpower = 120000
+	state_category = small_island
+	history = {
+		owner = SEU
+		victory_points = { 10007 1 }
+		buildings = {
+			infrastructure = 3
+>>>>>>> Stashed changes
 			air_base = 1
 			10007 = {
 				naval_base = 4
@@ -22,6 +35,7 @@ state=
 			}
 		}
 		add_core_of = GRE
+<<<<<<< Updated upstream
 
 		### CHANGED TO A MROE ROBUST SYSTEM
 		##CONTROLLED BY ITALY AT GAME START -> ITALIAN NAMES
@@ -34,4 +48,9 @@ state=
 	}
 
 	local_supplies=0.0 
+=======
+	}
+	provinces = { 7003 10007 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=804
@@ -16,6 +17,19 @@ state={
 		victory_points = {
 			9894 3
 		}
+=======
+state = {
+	id = 804
+	name = "STATE_804"
+	manpower = 547200
+	state_category = town
+	resources = {
+		aluminium = 7
+	}
+	history = {
+		owner = BOS
+		victory_points = { 9894 3 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 		}
@@ -23,10 +37,15 @@ state={
 		add_core_of = BOS
 		add_core_of = HRZ
 	}
+<<<<<<< Updated upstream
 
 	provinces={
 		953 6942 9894 11845 
 	}
 
 	local_supplies=0.0 
+=======
+	provinces = { 953 6942 9894 11845 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

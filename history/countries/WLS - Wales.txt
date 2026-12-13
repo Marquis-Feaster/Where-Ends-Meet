@@ -1,0 +1,16 @@
+set_research_slots = 2
+set_stability = 1
+set_war_support = 1
+set_politics = {
+	ruling_party = democratic
+	last_election = "2060.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 38
+	Conservative = 22
+	Liberal = 22
+	Federalism = 5
+	Militia = 13
+}

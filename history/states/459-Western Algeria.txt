@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=459
@@ -20,6 +21,22 @@ state={
 		victory_points = {
 			7132 5 
 		}
+=======
+state = {
+	id = 459
+	name = "STATE_459"
+	manpower = 3089944
+	state_category = town
+	resources = {
+		steel = 65
+		coal = 2
+	}
+	history = {
+		owner = ALG
+		add_core_of = ALG
+		victory_points = { 1145 5 }
+		victory_points = { 7132 5 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			air_base = 5
@@ -31,10 +48,26 @@ state={
 			}
 		}
 	}
+<<<<<<< Updated upstream
 
 	provinces={
 		1013 1145 4116 4131 4146 7132 9964 11923 11939 12760 
 	}
 
 	local_supplies=0.0 
+=======
+	provinces = {
+		1013
+		1145
+		4116
+		4131
+		4146
+		7132
+		9964
+		11923
+		11939
+		12760
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

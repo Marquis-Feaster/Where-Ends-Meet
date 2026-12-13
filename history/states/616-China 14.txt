@@ -1,6 +1,7 @@
 state = {
 	id = 616
 	name = "STATE_616"
+<<<<<<< Updated upstream
 
 	resources = {
 		coal = 2
@@ -40,21 +41,58 @@ state = {
 					has_dlc = "No Compromise, No Surrender" 
 				}
 				NXM = { transfer_state = PREV }
+=======
+	resources = {
+		coal = 2
+	}
+	history = {
+		owner = PRC
+		add_core_of = PRC
+		buildings = {
+			infrastructure = 1
+			8127 = {
+				landmark_great_wall_section = {
+					level = 1
+					allowed = {
+						has_dlc = "No Compromise, No Surrender"
+					}
+				}
+			}
+		}
+		victory_points = { 8127 3 }
+		victory_points = { 5031 1 }
+		1936.1.1 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+				NXM = {
+					transfer_state = PREV
+				}
+>>>>>>> Stashed changes
 				add_core_of = NXM
 				remove_core_of = XSM
 			}
 		}
+<<<<<<< Updated upstream
 
 
+=======
+>>>>>>> Stashed changes
 		1938.10.25 = {
 			if = {
 				limit = {
 					NOT = {
+<<<<<<< Updated upstream
 						has_dlc = "Waking the Tiger" 
+=======
+						has_dlc = "Waking the Tiger"
+>>>>>>> Stashed changes
 					}
 				}
 				CHI = {
 					transfer_state = PREV
+<<<<<<< Updated upstream
 
 				}
 			}
@@ -64,10 +102,29 @@ state = {
 
 	provinces = {
 		3742 5031 7511 8055 8081 8127 10724 12750  
+=======
+				}
+			}
+		}
+	}
+	provinces = {
+		3742
+		5031
+		7511
+		8055
+		8081
+		8127
+		10724
+		12750
+>>>>>>> Stashed changes
 	}
 	manpower = 1077600
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
+<<<<<<< Updated upstream
 
 	local_supplies = 0.0 
+=======
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

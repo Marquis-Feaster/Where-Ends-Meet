@@ -1,0 +1,13 @@
+set_research_slots = 3
+set_stability = 1
+set_war_support = 1
+set_politics = {
+	ruling_party = Patriot
+	last_election = "2060.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	Patriot = 88
+	Militia = 12
+}

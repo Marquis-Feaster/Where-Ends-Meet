@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=475
@@ -24,4 +25,21 @@ state={
 	
 
 	local_supplies=0.0 
+=======
+state = {
+	id = 475
+	name = "STATE_475"
+	manpower = 805874
+	state_category = rural
+	history = {
+		owner = PGM
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = { 1900 3 }
+		add_core_of = PGM
+	}
+	provinces = { 1900 12753 12867 }
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

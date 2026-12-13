@@ -1,0 +1,22 @@
+set_research_slots = 5
+set_stability = .93
+set_war_support = 1
+set_politics = {
+	ruling_party = Conservative
+	last_election = "2060.5.24"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 5
+	neutrality = 5
+	Conservative = 78
+	Liberal = 12
+}
+declare_war_on = {
+	target = PRC
+}
+create_faction = "Asian Protection Pact"
+add_to_faction = CHI
+add_to_faction = KOR
+add_to_faction = JAP

@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=290
@@ -24,6 +25,23 @@ state={
 		victory_points = {
 			12087 1
 		}
+=======
+state = {
+	id = 290
+	name = "STATE_290"
+	manpower = 744000
+	state_category = rural
+	resources = {
+		steel = 40
+	}
+	history = {
+		owner = MOR
+		add_core_of = MOR
+		add_core_of = RIF
+		victory_points = { 9945 3 }
+		victory_points = { 12100 2 }
+		victory_points = { 12087 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			air_base = 3
@@ -35,10 +53,22 @@ state={
 			}
 		}
 	}
+<<<<<<< Updated upstream
 
 	provinces = {
 		4199 7215 9945 10113 12087 12100 
 	}
 
 	local_supplies = 0.0 
+=======
+	provinces = {
+		4199
+		7215
+		9945
+		10113
+		12087
+		12100
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

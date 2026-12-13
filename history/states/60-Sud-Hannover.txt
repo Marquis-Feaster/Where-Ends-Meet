@@ -3,6 +3,7 @@ state = {
 	name = "STATE_60"
 	manpower = 3005214
 	resources = {
+<<<<<<< Updated upstream
 		steel = 9 # was 5 was: 13 was: 20
 		chromium = 3 # was: 4
 		tungsten = 3 # was: 4
@@ -29,15 +30,32 @@ state = {
 			538 2 # Jena
 		}
 
+=======
+		steel = 9
+		chromium = 3
+		tungsten = 3
+		coal = 8
+	}
+	state_category = large_city
+	history = {
+		owner = CEU
+		victory_points = { 3561 5 }
+		victory_points = { 425 1 }
+		victory_points = { 538 2 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
 		}
+<<<<<<< Updated upstream
 		
+=======
+>>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				synthetic_refinery = 3
 				arms_factory = 2
+<<<<<<< Updated upstream
 				# From "The Four Year Plan"
 				industrial_complex = 2
 			}
@@ -49,4 +67,23 @@ state = {
 	}
 
 	local_supplies = 0.0 
+=======
+				industrial_complex = 2
+			}
+		}
+		add_core_of = CEU
+	}
+	provinces = {
+		425
+		482
+		538
+		3500
+		3561
+		6501
+		6524
+		6582
+		9497
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 state={
 	id=48
@@ -19,11 +20,27 @@ state={
 		victory_points = { #Vidin
 			9771 1
 		}
+=======
+state = {
+	id = 48
+	name = "STATE_48"
+	manpower = 1685989
+	resources = {
+		aluminium = 2
+		coal = 1
+	}
+	state_category = city
+	history = {
+		owner = SEU
+		victory_points = { 949 15 }
+		victory_points = { 9771 1 }
+>>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 6
 			air_base = 3
 		}
+<<<<<<< Updated upstream
 		add_core_of = BUL
 	}
 
@@ -32,4 +49,19 @@ state={
 	}
 
 	local_supplies=0.0 
+=======
+		add_core_of = SEU
+	}
+	provinces = {
+		793
+		935
+		949
+		965
+		3908
+		3971
+		9771
+		11754
+	}
+	local_supplies = 0.0
+>>>>>>> Stashed changes
 }

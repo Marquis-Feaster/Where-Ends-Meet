@@ -1,0 +1,10 @@
+default = {
+
+	male = {
+		"GFX_Portrait_World_Generic"
+	}
+	female = {
+		"GFX_Portrait_World_Generic"
+	}
+
+}

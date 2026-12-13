@@ -3,6 +3,7 @@ state = {
 	name = "STATE_1034"
 	manpower = 2472157
 	state_category = town
+<<<<<<< Updated upstream
 	resources = {
 
 	}
@@ -24,10 +25,23 @@ state = {
 			4091 1 # Nantong
 		}
 
+=======
+	resources = {}
+	history = {
+		owner = PRC
+		add_core_of = CHI
+		add_core_of = PRC
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = { 10076 3 }
+		victory_points = { 4091 1 }
+>>>>>>> Stashed changes
 		1938.10.25 = {
 			controller = JAP
 		}
 	}
+<<<<<<< Updated upstream
 
 	provinces = {
 		996 1089 4091 7120 10076 11928 11982 13142 
@@ -35,3 +49,17 @@ state = {
 
 	local_supplies = 0.0 
 }
+=======
+	provinces = {
+		996
+		1089
+		4091
+		7120
+		10076
+		11928
+		11982
+		13142
+	}
+	local_supplies = 0.0
+}
+>>>>>>> Stashed changes
