@@ -1,24 +1,3 @@
-<<<<<<< Updated upstream
-
-state={
-	id=202
-	name="STATE_202"
-	manpower = 2495352
-	resources={
-		oil=8 # was: 14
-		aluminium=7 # was: 12
-	}
-	
-	state_category = city
-
-	history={
-		owner = SOV
-		victory_points = {
-			525 25
-		}
-		buildings = {
-			infrastructure = 4 #was: 7
-=======
 state = {
 	id = 202
 	name = "STATE_202"
@@ -33,7 +12,6 @@ state = {
 		victory_points = { 525 25 }
 		buildings = {
 			infrastructure = 4
->>>>>>> Stashed changes
 			arms_factory = 2
 			industrial_complex = 3
 			fuel_silo = 1
@@ -48,14 +26,6 @@ state = {
 			}
 		}
 	}
-<<<<<<< Updated upstream
-
-	provinces={
-		489 504 525 582 3494 3543 6497 9465 9543 9568 11557 
-	}
-
-	local_supplies=0.0 
-=======
 	provinces = {
 		489
 		504
@@ -70,5 +40,4 @@ state = {
 		11557
 	}
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

@@ -1,6 +1,3 @@
-<<<<<<< Updated upstream
-on_actions = {}
-=======
 on_actions = {
 	on_startup = {
 		effect = {
@@ -10,4 +7,3 @@ on_actions = {
 		}
 	}
 }
->>>>>>> Stashed changes

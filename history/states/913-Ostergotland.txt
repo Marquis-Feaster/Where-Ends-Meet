@@ -6,23 +6,10 @@ state = {
 	resources = {
 		steel = 3
 	}
-<<<<<<< Updated upstream
-
-	history={
-		owner = SWE
-		add_core_of = SWE
-		victory_points = {
-			11380 1 
-		}
-		victory_points = {
-			9393 2 
-		}
-=======
 	history = {
 		owner = NEU
 		victory_points = { 11380 1 }
 		victory_points = { 9393 2 }
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
@@ -31,14 +18,6 @@ state = {
 				naval_base = 1
 			}
 		}
-<<<<<<< Updated upstream
-	}
-
-	provinces = {
-		6311 6397 9308 9393 11289 11311 11380 11390 13095 13264 13265
-	}
-	
-=======
 		add_core_of = NEU
 	}
 	provinces = {
@@ -54,6 +33,5 @@ state = {
 		13264
 		13265
 	}
->>>>>>> Stashed changes
 	local_supplies = 11
 }

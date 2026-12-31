@@ -3,21 +3,6 @@ state = {
 	name = "STATE_763"
 	manpower = 2140234
 	state_category = city
-<<<<<<< Updated upstream
-
-	history = {
-
-		owner = GER
-		add_core_of = GER
-		add_core_of = PRE
-		
-		victory_points = {
-			6332 10 # Königsberg
-		}
-
-		buildings = {
-			infrastructure = 3 #was: 6
-=======
 	history = {
 		owner = SOV
 		add_core_of = GER
@@ -25,7 +10,6 @@ state = {
 		victory_points = { 6332 10 }
 		buildings = {
 			infrastructure = 3
->>>>>>> Stashed changes
 			industrial_complex = 2
 			anti_air_building = 2
 			6332 = {
@@ -34,24 +18,12 @@ state = {
 			}
 			air_base = 6
 		}
-<<<<<<< Updated upstream
-		
-=======
->>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				anti_air_building = 5
 			}
 		}
 	}
-<<<<<<< Updated upstream
-
-	provinces = {
-		281 348 395 3384 6332 11265
-	}
-
-	local_supplies = 0.0 
-=======
 	provinces = {
 		281
 		348
@@ -61,5 +33,4 @@ state = {
 		11265
 	}
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

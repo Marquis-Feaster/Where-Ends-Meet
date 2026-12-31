@@ -1,19 +1,3 @@
-<<<<<<< Updated upstream
-
-state={
-	id=783
-	name="STATE_783" # Sidi Ifni
-	manpower = 11043
-	
-	state_category = pastoral
-
-	history={
-		victory_points = {
-			12857 1
-		}
-
-		owner = SPR
-=======
 state = {
 	id = 783
 	name = "STATE_783"
@@ -22,7 +6,6 @@ state = {
 	history = {
 		victory_points = { 12857 1 }
 		owner = MOR
->>>>>>> Stashed changes
 		add_core_of = MOR
 		buildings = {
 			infrastructure = 1
@@ -31,15 +14,6 @@ state = {
 			}
 		}
 	}
-<<<<<<< Updated upstream
-
-	provinces={
-		12857
-	}
-
-	local_supplies=0.0 
-=======
 	provinces = { 12857 }
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

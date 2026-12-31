@@ -1,44 +1,8 @@
 state = {
-<<<<<<< Updated upstream
-
-=======
->>>>>>> Stashed changes
 	id = 647
 	name = "STATE_647"
 	state_category = small_island
 	manpower = 12100
-<<<<<<< Updated upstream
-
-	resources = {
-		aluminium = 5
-	}
-
-	history = {
-
-		owner = JAP
-		add_core_of = FSM
-		add_core_of = PLU
-
-		buildings = {
-
-			infrastructure = 2
-			air_base = 1
-			
-			4357 = {
-				naval_base = 1
-			}
-
-		}
-		
-		victory_points = {
-			4357 1 # Ngaraard
-		}
-
-		victory_points = {
-			12103 2 # Koror
-		}
-
-=======
 	resources = {
 		aluminium = 5
 	}
@@ -55,7 +19,6 @@ state = {
 		}
 		victory_points = { 4357 1 }
 		victory_points = { 12103 2 }
->>>>>>> Stashed changes
 		strategic_province_location = {
 			defensive_chokepoint = 12103
 		}
@@ -63,15 +26,6 @@ state = {
 			defensible_coastline = 4357
 		}
 	}
-<<<<<<< Updated upstream
-
-	provinces = {
-		4357 12103
-	}
-
-	local_supplies = 0.0 
-=======
 	provinces = { 4357 12103 }
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

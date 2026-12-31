@@ -1,20 +1,5 @@
 state = {
 	id = 768
-<<<<<<< Updated upstream
-	name = "STATE_768" # Rwanda
-	
-	state_category = pastoral
-	manpower = 1716564
-
-	resources = {
-		tungsten = 3
-	}
-
-	history = {
-
-		owner = BEL
-
-=======
 	name = "STATE_768"
 	state_category = pastoral
 	manpower = 1716564
@@ -23,7 +8,6 @@ state = {
 	}
 	history = {
 		owner = COG
->>>>>>> Stashed changes
 		IF = {
 			limit = {
 				has_dlc = "Gotterdammerung"
@@ -31,29 +15,6 @@ state = {
 			transfer_state_to = COG
 			add_dynamic_modifier = {
 				modifier = COG_rwandan_separatism_modifier
-<<<<<<< Updated upstream
-			}	
-		}
-
-		add_core_of = RWA
-
-		victory_points = {
-			9962 1
-		}
-
-		buildings = {
-			infrastructure = 1
-		}
-
-	}
-
-	provinces = {
-		9962 13364
-	}
-
-	buildings_max_level_factor = 1.000
-	local_supplies = 1.0 
-=======
 			}
 		}
 		add_core_of = RWA
@@ -65,5 +26,4 @@ state = {
 	provinces = { 9962 13364 }
 	buildings_max_level_factor = 1.000
 	local_supplies = 1.0
->>>>>>> Stashed changes
 }

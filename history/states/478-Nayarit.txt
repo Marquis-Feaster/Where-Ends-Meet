@@ -1,19 +1,3 @@
-<<<<<<< Updated upstream
-
-state={
-	id=478
-	name="STATE_478" # Jalisco
-	manpower = 2470875
-	
-	state_category = town
-	
-	resources={
-		tungsten=8 # was: 10
-	}
-
-	history={
-		owner = MEX
-=======
 state = {
 	id = 478
 	name = "STATE_478"
@@ -24,32 +8,10 @@ state = {
 	}
 	history = {
 		owner = PGM
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
 		}
-<<<<<<< Updated upstream
-		add_core_of = MEX
-		victory_points = {
-			13089 10
-		}
-		victory_points = {
-			10172 5
-		}
-		victory_points = {
-			12746 1
-		}
-
-	}
-
-	provinces={
-		2051 5052 10172 12746 12873 13089 
-	}
-	
-
-	local_supplies=0.0 
-=======
 		victory_points = { 13089 10 }
 		victory_points = { 10172 5 }
 		victory_points = { 12746 1 }
@@ -64,5 +26,4 @@ state = {
 		13089
 	}
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

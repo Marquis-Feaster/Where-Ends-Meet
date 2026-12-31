@@ -6,36 +6,13 @@ state = {
 	resources = {
 		tungsten = 1
 	}
-<<<<<<< Updated upstream
-
-	history = {
-		owner = XSM
-		add_core_of = XSM
-		add_core_of = CHI
-		add_core_of = PRC
-
-=======
 	history = {
 		owner = PRC
 		add_core_of = PRC
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 1
 			arms_factory = 1
 		}
-<<<<<<< Updated upstream
-
-		victory_points = {
-			5025 1 # Guyuan
-		}
-
-		1936.1.1 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				NXM = { transfer_state = PREV }
-=======
 		victory_points = { 5025 1 }
 		1936.1.1 = {
 			IF = {
@@ -45,49 +22,24 @@ state = {
 				NXM = {
 					transfer_state = PREV
 				}
->>>>>>> Stashed changes
 				add_core_of = NXM
 				remove_core_of = XSM
 			}
 		}
-<<<<<<< Updated upstream
-
-=======
->>>>>>> Stashed changes
 		1938.10.25 = {
 			if = {
 				limit = {
 					NOT = {
 						has_dlc = "Waking the Tiger"
 					}
-<<<<<<< Updated upstream
-
 				}
 				CHI = {
 					transfer_state = PREV
-
-=======
-				}
-				CHI = {
-					transfer_state = PREV
->>>>>>> Stashed changes
 				}
 			}
 		}
 	}
-<<<<<<< Updated upstream
-
-	provinces = {
-		1985 3745 5025 6638
-	}
-	
-	buildings_max_level_factor = 1.000
-	
-
-	local_supplies = 0.0 
-=======
 	provinces = { 1985 3745 5025 6638 }
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

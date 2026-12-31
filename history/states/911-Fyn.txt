@@ -3,20 +3,10 @@ state = {
 	name = "STATE_911"
 	manpower = 497073
 	state_category = town
-<<<<<<< Updated upstream
-
-	history = {
-		owner = DEN
-		add_core_of = DEN
-		victory_points = {
-			3325 5 
-		}
-=======
 	history = {
 		owner = NEU
 		add_core_of = DEN
 		victory_points = { 3325 5 }
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
@@ -37,13 +27,6 @@ state = {
 			}
 		}
 	}
-<<<<<<< Updated upstream
-	provinces = {
-		3325 3374 13260
-	}
-	
-=======
 	provinces = { 3325 3374 13260 }
->>>>>>> Stashed changes
 	local_supplies = 0.000
 }

@@ -1,29 +1,12 @@
 state = {
 	id = 1071
 	name = "STATE_1071"
-<<<<<<< Updated upstream
-	resources = {
-	}
-	
-	state_category = small_island
-
-	history = {
-
-		owner = FRA
-		add_core_of = VAN
-
-		victory_points = {
-			12120 1 # Port Vila 
-		}
-
-=======
 	resources = {}
 	state_category = small_island
 	history = {
 		owner = AST
 		add_core_of = VAN
 		victory_points = { 12120 1 }
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			12120 = {
@@ -34,19 +17,8 @@ state = {
 			}
 		}
 	}
-<<<<<<< Updated upstream
-
-	provinces = {
-		1237 4247 12120 
-	}
-	manpower = 21876
-	buildings_max_level_factor = 1.000
-
-	local_supplies = 0.0 
-=======
 	provinces = { 1237 4247 12120 }
 	manpower = 21876
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

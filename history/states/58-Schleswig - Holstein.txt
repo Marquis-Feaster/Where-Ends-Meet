@@ -1,49 +1,21 @@
 state = {
 	id = 58
 	name = "STATE_58"
-<<<<<<< Updated upstream
-	manpower = 3095630 
-	state_category = large_city
-	
-	history = {
-
-		owner = GER
-		add_core_of = GER
-		add_core_of = SHL
-		add_core_of = PRE
-
-		victory_points = {
-			6389 10 # Kiel
-		}
-		
-		victory_points = {
-			9347 20 # Hamburg
-		}
-
-=======
 	manpower = 3095630
 	state_category = large_city
 	history = {
 		owner = CEU
 		victory_points = { 6389 10 }
 		victory_points = { 9347 20 }
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			arms_factory = 1
 			dockyard = 6
 			air_base = 5
 			6389 = {
-<<<<<<< Updated upstream
-				naval_base = 8	
-			}
-		}
-		
-=======
 				naval_base = 8
 			}
 		}
->>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				synthetic_refinery = 3
@@ -52,16 +24,6 @@ state = {
 				arms_factory = 3
 			}
 		}
-<<<<<<< Updated upstream
-	}
-
-	provinces = {
-		3368 6257 6389 9320 9347 11331 
- 	}
-
-	local_supplies = 0.0 
-}
-=======
 		add_core_of = CEU
 	}
 	provinces = {
@@ -74,4 +36,3 @@ state = {
 	}
 	local_supplies = 0.0
 }
->>>>>>> Stashed changes

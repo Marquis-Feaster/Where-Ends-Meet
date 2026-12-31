@@ -3,29 +3,6 @@ state = {
 	name = "STATE_621"
 	manpower = 1582100
 	state_category = pastoral
-<<<<<<< Updated upstream
-
-	resources = {
-		coal = 7 #initial distribution
-	}
-
-	history = {
-
-		owner = SHX
-		add_core_of = SHX
-		add_core_of = CHI
-		add_core_of = PRC
-		add_core_of = MEN
-
-		victory_points = {
-			7158 1 # Ulanqab 
-		}
-
-		victory_points = {
-			7631 1 # Kweisui/Hohhot 
-		}
-
-=======
 	resources = {
 		coal = 7
 	}
@@ -34,38 +11,15 @@ state = {
 		add_core_of = PRC
 		victory_points = { 7158 1 }
 		victory_points = { 7631 1 }
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1
 		}
-<<<<<<< Updated upstream
-
 		1939.1.1 = {
-
-=======
-		1939.1.1 = {
->>>>>>> Stashed changes
 			remove_building = {
 				type = industrial_complex
 				level = 1
 			}
-<<<<<<< Updated upstream
-
-			owner = PRC
-			controller = MEN
-
-		}
-
-	}
-
-	provinces = {
-		2087 4525 7158 7631 10424 10629 12403 12609 12880 
-	}
-
-	buildings_max_level_factor = 1.000
-	local_supplies = 4.0 
-=======
 			owner = PRC
 			controller = MEN
 		}
@@ -83,5 +37,4 @@ state = {
 	}
 	buildings_max_level_factor = 1.000
 	local_supplies = 4.0
->>>>>>> Stashed changes
 }

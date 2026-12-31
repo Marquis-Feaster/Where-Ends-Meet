@@ -1,20 +1,3 @@
-<<<<<<< Updated upstream
-
-state={
-	id=43
-	name="STATE_43" # Northern Hungary
-	manpower = 3750752
-	resources = {
-		steel = 6 #was 3 was: 4
-		aluminium = 40 # was: 194
-		coal = 4 #initial distribution
-	}
-	
-	state_category = large_city
-
-	history={
-		owner = HUN
-=======
 state = {
 	id = 43
 	name = "STATE_43"
@@ -27,26 +10,12 @@ state = {
 	state_category = large_city
 	history = {
 		owner = EEU
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			arms_factory = 4
 			industrial_complex = 4
 			air_base = 4
 		}
-<<<<<<< Updated upstream
-		victory_points = {
-			9660 20 
-		}
-		add_core_of = HUN
-	}
-
-	provinces={
-		684 716 3713 3731 6716 6751 9660 9690 11520 
-	}
-
-	local_supplies=0.0 
-=======
 		victory_points = { 9660 20 }
 		add_core_of = EEU
 	}
@@ -62,5 +31,4 @@ state = {
 		11520
 	}
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

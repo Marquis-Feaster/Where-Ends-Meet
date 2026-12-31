@@ -1,47 +1,19 @@
 state = {
 	id = 604
 	name = "STATE_604"
-<<<<<<< Updated upstream
-
-	history = {
-
-		owner = XSM
-		add_core_of = XSM
-		add_core_of = CHI
-		add_core_of = PRC
-		add_core_of = TIB
-
-		#victory_points = {
-		#	7940 10 # Goldmud was not ofunded until in the late fifties
-		#}
-
-		victory_points = {
-			8018 1 # Yushu
-		}
-
-=======
 	history = {
 		owner = PRC
 		add_core_of = PRC
 		victory_points = { 8018 1 }
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 2
 		}
-<<<<<<< Updated upstream
-
-=======
->>>>>>> Stashed changes
 		1938.10.25 = {
 			IF = {
 				limit = {
 					NOT = {
-<<<<<<< Updated upstream
-						has_dlc = "Waking the Tiger" 
-=======
 						has_dlc = "Waking the Tiger"
->>>>>>> Stashed changes
 					}
 				}
 				CHI = {
@@ -49,19 +21,6 @@ state = {
 				}
 			}
 		}
-<<<<<<< Updated upstream
-
-	}
-
-	provinces = {
-		4914 4964 7940 8018 8037 12899 
-	}
-	manpower=  1196100
-	buildings_max_level_factor = 1.000
-	state_category = rural
-
-	local_supplies = 1.0 
-=======
 		controller = TIB
 	}
 	provinces = {
@@ -76,5 +35,4 @@ state = {
 	buildings_max_level_factor = 1.000
 	state_category = rural
 	local_supplies = 1.0
->>>>>>> Stashed changes
 }

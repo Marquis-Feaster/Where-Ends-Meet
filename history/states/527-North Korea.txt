@@ -1,21 +1,6 @@
 state = {
 	id = 527
 	name = "STATE_527"
-<<<<<<< Updated upstream
-	manpower = 4516134 # was 6774200
-	state_category = town
-
-	resources = {
-		steel = 8 # was: 30
-		tungsten = 8 # was: 52 - moved 10 to South Korea and the Sangdong province
-	}
-
-	history = {
-
-		owner = JAP
-		add_core_of = KOR
-
-=======
 	manpower = 4516134
 	state_category = town
 	resources = {
@@ -25,7 +10,6 @@ state = {
 	history = {
 		owner = KOR
 		add_core_of = KOR
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -33,28 +17,6 @@ state = {
 				naval_base = 2
 			}
 		}
-<<<<<<< Updated upstream
-		
-		victory_points = {
-			4052 3 # Pyongyang
-		}	
-
-		victory_points = {
-			11835 1 # Shingishū
-		}	
-
-		victory_points = {
-			1003 1 # Kaishū
-		}	
-		
-	}
-
-	provinces = {
-		912 1003 3912 4052 4107 6963 7070 7155 7171 9790 9795 9918 9981 10065 11828 11835 11896 11915 12040 
-	}
-
-	local_supplies = 0.0 
-=======
 		victory_points = { 4052 3 }
 		victory_points = { 11835 1 }
 		victory_points = { 1003 1 }
@@ -81,5 +43,4 @@ state = {
 		12040
 	}
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

@@ -1,17 +1,3 @@
-<<<<<<< Updated upstream
-state=
-{
-	id=638
-	name="STATE_638"
-	state_category = small_island
-	manpower=75153
-	history=
-	{
-		owner = USA
-		add_core_of = GUM
-		buildings = {
-			infrastructure = 3 #was: 5
-=======
 state = {
 	id = 638
 	name = "STATE_638"
@@ -20,38 +6,20 @@ state = {
 	history = {
 		buildings = {
 			infrastructure = 3
->>>>>>> Stashed changes
 			12140 = {
 				naval_base = 1
 			}
 		}
-<<<<<<< Updated upstream
-		victory_points = {
-			12140 1
-		}
-
-=======
 		victory_points = { 12140 1 }
->>>>>>> Stashed changes
 		strategic_province_location = {
 			natural_harbor = 12140
 		}
 		strategic_state_location = {
 			favorable_approach = 12140
 		}
-<<<<<<< Updated upstream
-
-	}
-	provinces={
-		12140
-	}
-
-	local_supplies=0.0 
-=======
 		add_core_of = FOA
 		owner = FOA
 	}
 	provinces = { 12140 }
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

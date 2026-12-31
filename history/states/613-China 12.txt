@@ -1,20 +1,5 @@
 state = {
 	id = 613
-<<<<<<< Updated upstream
-	name = "STATE_613" # Shanghai
-	manpower = 6180392
-	
-	state_category = large_city
-	
-	history = {
-
-		owner = CHI
-		add_core_of = CHI
-		add_core_of = PRC
-
-		buildings = {
-			infrastructure = 3 #was: 5
-=======
 	name = "STATE_613"
 	manpower = 6180392
 	state_category = large_city
@@ -24,7 +9,6 @@ state = {
 		add_core_of = PRC
 		buildings = {
 			infrastructure = 3
->>>>>>> Stashed changes
 			air_base = 6
 			dockyard = 1
 			arms_factory = 2
@@ -34,23 +18,6 @@ state = {
 				bunker = 1
 			}
 		}
-<<<<<<< Updated upstream
-		
-		victory_points = {
-			7014 5 # Shanghai
-		}
-
-		1938.10.25 = {
-			controller = JAP
-		}
-	}
-
-	provinces = {
-		7014 10034 12052 12076 
-	}
-
-	local_supplies = 0.0 
-=======
 		victory_points = { 7014 5 }
 		1938.10.25 = {
 			controller = JAP
@@ -59,5 +26,4 @@ state = {
 	}
 	provinces = { 7014 10034 12052 12076 }
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

@@ -1,21 +1,3 @@
-<<<<<<< Updated upstream
-
-state={
-	id=12
-	name="STATE_12"
-	manpower = 408500
-	resources={
-		steel=1 # was: 2
-	}
-	
-	state_category = rural
-	
-	history={
-		owner = LAT
-		victory_points = {
-			10493 1 #Valmiera
-		}
-=======
 state = {
 	id = 12
 	name = "STATE_12"
@@ -27,7 +9,6 @@ state = {
 	history = {
 		owner = EEU
 		victory_points = { 10493 1 }
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
@@ -35,15 +16,6 @@ state = {
 		}
 		add_core_of = LAT
 	}
-<<<<<<< Updated upstream
-
-	provinces={
-		3388 9317 9501 10493 11302
-	}
-
-	local_supplies=0.0 
-=======
 	provinces = { 3388 9317 9501 10493 11302 }
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

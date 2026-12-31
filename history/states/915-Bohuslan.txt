@@ -1,29 +1,5 @@
 state = {
 	id = 915
-<<<<<<< Updated upstream
-	name = "STATE_915" # Bohuslän
-	manpower = 96212
-	state_category = rural
-
-	history = {
-		victory_points = {
-			6310 1
-		}
-		owner = SWE
-		add_core_of = SWE
-		buildings = {
-			infrastructure = 3
-		}
-	}
-
-
-
-	provinces = {
-		171 6310 
-	}
-
-	local_supplies=0.000
-=======
 	name = "STATE_915"
 	manpower = 96212
 	state_category = rural
@@ -37,5 +13,4 @@ state = {
 	}
 	provinces = { 171 6310 }
 	local_supplies = 0.000
->>>>>>> Stashed changes
 }

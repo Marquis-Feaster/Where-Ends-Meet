@@ -1,14 +1,3 @@
-<<<<<<< Updated upstream
-state=
-{
-	id=646
-	name="STATE_646"
-	state_category = small_island
-	manpower=21657
-	history=
-	{
-		owner = JAP
-=======
 state = {
 	id = 646
 	name = "STATE_646"
@@ -16,7 +5,6 @@ state = {
 	manpower = 21657
 	history = {
 		owner = AST
->>>>>>> Stashed changes
 		add_core_of = JAP
 		add_core_of = GUM
 		buildings = {
@@ -24,31 +12,10 @@ state = {
 			air_base = 3
 			3995 = {
 				naval_base = 1
-<<<<<<< Updated upstream
-
-=======
->>>>>>> Stashed changes
 			}
 			13023 = {
 				naval_base = 1
 			}
-<<<<<<< Updated upstream
-		}	
-		victory_points = {
-			3995 1
-		 }
-
-		 strategic_province_location = {
-		 	defensible_coastline = 3995
-		 }
-
-	}
-	provinces={
-		3995 13023 13024 
-	}
-
-	local_supplies=0.0 
-=======
 		}
 		victory_points = { 3995 1 }
 		strategic_province_location = {
@@ -57,5 +24,4 @@ state = {
 	}
 	provinces = { 3995 13023 13024 }
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

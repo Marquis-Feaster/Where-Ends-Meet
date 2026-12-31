@@ -3,48 +3,16 @@ state = {
 	name = "STATE_558"
 	manpower = 19757000
 	state_category = rural
-<<<<<<< Updated upstream
-
-	resources = {
-		rubber = 2.000
-	}
-
-	history = {
-
-		owner = ENG
-		add_core_of = NGA
-
-=======
 	resources = {
 		rubber = 2.000
 	}
 	history = {
 		owner = NGA
 		add_core_of = NGA
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			arms_factory = 0
 			industrial_complex = 1
-<<<<<<< Updated upstream
-
-			2050 = {
-				naval_base = 3
-			}
-
-		}
-
-		victory_points = {
-			2050 5 # Lagos
-		}
-
-	}
-
-	provinces = {
-		2050 4952 12731 12817 12900 
-	}
-	
-=======
 			2050 = {
 				naval_base = 3
 			}
@@ -52,7 +20,6 @@ state = {
 		victory_points = { 2050 5 }
 	}
 	provinces = { 2050 4952 12731 12817 12900 }
->>>>>>> Stashed changes
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000
 }

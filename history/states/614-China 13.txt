@@ -1,27 +1,3 @@
-<<<<<<< Updated upstream
-
-state={
-	id=614
-	name="STATE_614" # Hebei
-	manpower = 18434900
-
-	resources = {
-		coal = 5 #initial distribution
-	}
-	
-	state_category = town
-
-	history = {
-
-		owner = CHI
-		add_core_of = CHI
-		add_core_of = PRC
-
-		victory_points = {
-			4190 3 # Shijiazhuang
-		}
-
-=======
 state = {
 	id = 614
 	name = "STATE_614"
@@ -34,7 +10,6 @@ state = {
 		owner = PRC
 		add_core_of = PRC
 		victory_points = { 4190 3 }
->>>>>>> Stashed changes
 		1936.1.1 = {
 			IF = {
 				limit = {
@@ -44,30 +19,14 @@ state = {
 				add_core_of = HBC
 			}
 		}
-<<<<<<< Updated upstream
-		
 		buildings = {
 			infrastructure = 2
 		}
-
-=======
-		buildings = {
-			infrastructure = 2
-		}
->>>>>>> Stashed changes
 		1938.10.25 = {
 			owner = CHI
 			controller = JAP
 		}
 	}
-<<<<<<< Updated upstream
-
-	provinces={
-		1169 1188 4032 4093 4114 4190 4208 7000 7109 10022 10053 11944 11996 12062 
-	}
-
-	local_supplies=0.0 
-=======
 	provinces = {
 		1169
 		1188
@@ -85,5 +44,4 @@ state = {
 		12062
 	}
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

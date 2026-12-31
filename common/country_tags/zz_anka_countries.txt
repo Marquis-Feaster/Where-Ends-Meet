@@ -1,9 +1,3 @@
-<<<<<<< Updated upstream
-FOA = "countries/Federation Of America.txt"
-FOC = "countries/Federation Of Canada.txt"
-PGQ = "countries/Provisional Government Of Quebec.txt"
-PGM = "countries/Provisional Government of Mexico.txt"
-=======
 FOA = "countries/Federation Of America.txt"
 FOC = "countries/Federation Of Canada.txt"
 PGQ = "countries/Provisional Government Of Quebec.txt"
@@ -27,4 +21,3 @@ NEU = "countries/Northern EU.txt"
 SEU = "countries/Southern EU.txt"
 EEU = "countries/Eastern EU.txt"
 MUR = "countries/Mauritius.txt"
->>>>>>> Stashed changes

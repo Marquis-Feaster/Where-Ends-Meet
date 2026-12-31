@@ -1,31 +1,6 @@
 state = {
 	id = 461
 	name = "STATE_461"
-<<<<<<< Updated upstream
-
-	resources = {
-		chromium = 12.000 #added due to portugal setup
-		coal = 3 #initial distribution
-	}
-
-	manpower = 3197719
-	
-	state_category = rural
-	
-	history = {
-
-		owner = FRA
-		add_core_of = MOR
-
-		victory_points = {
-			7069 10 # Casablanca
-		}
-
-		victory_points = {
-			10070 2 # Rabat
-		}
-
-=======
 	resources = {
 		chromium = 12.000
 		coal = 3
@@ -37,7 +12,6 @@ state = {
 		add_core_of = MOR
 		victory_points = { 7069 10 }
 		victory_points = { 10070 2 }
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -47,14 +21,6 @@ state = {
 			}
 		}
 	}
-<<<<<<< Updated upstream
-
-	provinces = {
-		989 1079 1111 1194 4084 4097 4139 7069 7100 7116 7173 10013 10023 10070 11943 11987 12042 
-	}
-
-	local_supplies = 0.0 
-=======
 	provinces = {
 		989
 		1079
@@ -75,5 +41,4 @@ state = {
 		12042
 	}
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

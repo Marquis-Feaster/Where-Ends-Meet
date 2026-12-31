@@ -3,30 +3,6 @@ state = {
 	name = "STATE_1044"
 	manpower = 1010300
 	state_category = pastoral
-<<<<<<< Updated upstream
-
-	history = {
-
-		owner = XSM
-		add_core_of = XSM
-		add_core_of = CHI
-		add_core_of = PRC
-
-		buildings = {
-			infrastructure = 1
-		}
-
-		victory_points = {
-			5100 1 #Wuwei
-		}
-
-		1936.1.1 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				GSM = { transfer_state = PREV }
-=======
 	history = {
 		owner = PRC
 		add_core_of = PRC
@@ -42,24 +18,15 @@ state = {
 				GSM = {
 					transfer_state = PREV
 				}
->>>>>>> Stashed changes
 				add_core_of = GSM
 				remove_core_of = XSM
 			}
 		}
-<<<<<<< Updated upstream
-
-=======
->>>>>>> Stashed changes
 		1938.10.25 = {
 			if = {
 				limit = {
 					NOT = {
-<<<<<<< Updated upstream
-						has_dlc = "Waking the Tiger" 
-=======
 						has_dlc = "Waking the Tiger"
->>>>>>> Stashed changes
 					}
 				}
 				CHI = {
@@ -67,22 +34,8 @@ state = {
 				}
 			}
 		}
-<<<<<<< Updated upstream
-
-	}
-
-	provinces = {
-		1630 5057 5100 12327 12776 
-	}
-	
-	buildings_max_level_factor = 1.000
-	
-
-	local_supplies = 0.0 
-=======
 	}
 	provinces = { 1630 5057 5100 12327 12776 }
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

@@ -1,24 +1,4 @@
 state = {
-<<<<<<< Updated upstream
-
-	id = 1031
-	name = "STATE_1031"
-	manpower = 3761368
-	
-	state_category = rural
-
-	resources = {
-	}
-
-	history = {
-
-		owner = JAP
-		add_core_of = KOR
-
-		buildings = {
-			infrastructure = 2
-			industrial_complex = 1 
-=======
 	id = 1031
 	name = "STATE_1031"
 	manpower = 3761368
@@ -30,37 +10,10 @@ state = {
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
->>>>>>> Stashed changes
 			7175 = {
 				naval_base = 3
 			}
 		}
-<<<<<<< Updated upstream
-
-		victory_points = {
-			10115 1 # Seishū
-		}
-
-		victory_points = {
-			11977 1 # Taiden
-		}
-
-		victory_points = {
-			4126 1 # Zenshū
-		}
-
-		victory_points = {
-			10110 1 # Kōshū
-		}
-
-	}
-
-	provinces = {
-		1177 4126 7175 7204 10110 10115 11948 11977 11992 12085  
-	}
-
-	local_supplies = 0.0 
-=======
 		victory_points = { 10115 1 }
 		victory_points = { 11977 1 }
 		victory_points = { 4126 1 }
@@ -79,5 +32,4 @@ state = {
 		12085
 	}
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

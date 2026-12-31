@@ -2,23 +2,6 @@ state = {
 	id = 177
 	name = "STATE_177"
 	manpower = 365500
-<<<<<<< Updated upstream
-	
-	state_category = rural
-	
-	history = {
-
-		victory_points = {
-			9793 1
-		}
-
-		owner = SPR
-		add_core_of = SPR
-		add_claim_by = CAT
-
-		buildings = {
-			infrastructure = 3 #was: 6
-=======
 	state_category = rural
 	history = {
 		victory_points = { 9793 1 }
@@ -26,7 +9,6 @@ state = {
 		add_claim_by = CAT
 		buildings = {
 			infrastructure = 3
->>>>>>> Stashed changes
 			air_base = 1
 			9793 = {
 				naval_base = 2
@@ -35,16 +17,8 @@ state = {
 				naval_base = 1
 			}
 		}
-<<<<<<< Updated upstream
-		
-	}
-	
-	provinces = { 7114 9793 9845 }
-	local_supplies = 0.0 
-=======
 		add_core_of = IEU
 	}
 	provinces = { 7114 9793 9845 }
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

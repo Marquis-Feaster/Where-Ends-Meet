@@ -1,13 +1,3 @@
-<<<<<<< Updated upstream
-state={
-	id=897
-	name="STATE_897"
-	manpower = 1812000
-	state_category = pastoral 
-
-	history={
-		owner = POR
-=======
 state = {
 	id = 897
 	name = "STATE_897"
@@ -15,27 +5,10 @@ state = {
 	state_category = pastoral
 	history = {
 		owner = MZB
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			2123 = {
 				naval_base = 1
-<<<<<<< Updated upstream
-
-			}
-
-		}
-
-		add_core_of = MZB
-
-	}
-	provinces={
-		2123 2159 2180 2202 2217 5164 10972 12971 
-	}
-
-	buildings_max_level_factor=1.000
-	local_supplies=0.000
-=======
 			}
 		}
 		add_core_of = MZB
@@ -52,5 +25,4 @@ state = {
 	}
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000
->>>>>>> Stashed changes
 }

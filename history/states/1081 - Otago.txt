@@ -1,45 +1,10 @@
 state = {
 	id = 1081
-<<<<<<< Updated upstream
-	name = "STATE_1081" # Otago 
-=======
 	name = "STATE_1081"
->>>>>>> Stashed changes
 	manpower = 114181
 	resources = {
 		tungsten = 1
 	}
-<<<<<<< Updated upstream
-
-	state_category = rural
-
-
-	history = {
-
-		owner = NZL
-		add_core_of = NZL
-
-		buildings = {
-
-			infrastructure = 2 
-
-		}
-
-		victory_points = {
-			2211 2 # Dunedin
-		}
-
-		victory_points = {
-			8241 1 # Invercargill
-		}
-		
-	}
-	provinces = {
-		2211 8232 8241 12988 12980 
-	}
-
-	local_supplies = 0.0 
-=======
 	state_category = rural
 	history = {
 		owner = AST
@@ -52,5 +17,4 @@ state = {
 	}
 	provinces = { 2211 8232 8241 12988 12980 }
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

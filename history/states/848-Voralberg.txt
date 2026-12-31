@@ -1,13 +1,3 @@
-<<<<<<< Updated upstream
-
-state={
-	id=848
-	name="STATE_848"
-	manpower = 154354
-	state_category = pastoral
-	history={
-		owner = AUS
-=======
 state = {
 	id = 848
 	name = "STATE_848"
@@ -15,33 +5,19 @@ state = {
 	state_category = pastoral
 	history = {
 		owner = CEU
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
 		}
-<<<<<<< Updated upstream
-		add_core_of = AUS
-=======
->>>>>>> Stashed changes
 		add_claim_by = SWI
 		1938.3.12 = {
 			owner = GER
 			controller = GER
 			add_core_of = GER
 		}
-<<<<<<< Updated upstream
-	}
-	provinces={
-		6678 6680 
-	}
-	buildings_max_level_factor=1.000
-	local_supplies=0.000
-=======
 		add_core_of = CEU
 	}
 	provinces = { 6678 6680 }
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000
->>>>>>> Stashed changes
 }

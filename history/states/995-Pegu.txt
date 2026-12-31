@@ -1,23 +1,10 @@
 state = {
 	id = 995
 	name = "STATE_995"
-<<<<<<< Updated upstream
-	
-	state_category = city
-	manpower = 1272324
-	
-	
-	history = {
-
-		owner = BRM
-		add_core_of = BRM
-
-=======
 	state_category = city
 	manpower = 1272324
 	history = {
 		owner = RAJ
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -26,26 +13,6 @@ state = {
 				naval_base = 1
 			}
 		}
-<<<<<<< Updated upstream
-
-		victory_points = {
-			1330 15 # Rangoon
-		}
-
-		victory_points = {
-			10344 1 # Taungoo
-		}
-
-	}
-
-	provinces = {
-		1330 1650 10154 10283 10344 12127 
-	}
-
-	buildings_max_level_factor = 1.000
-	local_supplies = 6
-	
-=======
 		victory_points = { 1330 15 }
 		victory_points = { 10344 1 }
 		add_core_of = RAJ
@@ -60,5 +27,4 @@ state = {
 	}
 	buildings_max_level_factor = 1.000
 	local_supplies = 6
->>>>>>> Stashed changes
 }

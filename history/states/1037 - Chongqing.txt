@@ -1,32 +1,6 @@
 state = {
 	id = 1037
 	name = "STATE_1037"
-<<<<<<< Updated upstream
-	resources = {
-	}
-
-	history = {
-
-		owner = CHI
-		add_core_of = CHI
-		add_core_of = PRC
-
-		buildings = {
-			infrastructure = 2 #was 3
-			arms_factory = 1
-			industrial_complex = 1 #was 2
-			air_base = 2
-		}
-
-		victory_points = {
-			6999 20 # Chongqing
-		}
-
-		victory_points = {
-			11972 1 # Yibin
-		}
-
-=======
 	resources = {}
 	history = {
 		owner = PRC
@@ -39,7 +13,6 @@ state = {
 		}
 		victory_points = { 6999 20 }
 		victory_points = { 11972 1 }
->>>>>>> Stashed changes
 		1936.1.1 = {
 			IF = {
 				limit = {
@@ -49,20 +22,6 @@ state = {
 				add_core_of = SIC
 			}
 		}
-<<<<<<< Updated upstream
-
-		1938.10.25 = {	
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				remove_core_of = SIC
-			}	
-			owner = CHI
-			controller = CHI
-		}
-
-=======
 		1938.10.25 = {
 			IF = {
 				limit = {
@@ -73,7 +32,6 @@ state = {
 			owner = CHI
 			controller = CHI
 		}
->>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				industrial_complex = 3
@@ -82,24 +40,10 @@ state = {
 				arms_factory = 1
 			}
 		}
-<<<<<<< Updated upstream
-
-	}
-
-	provinces = {
-		4431 6999 7240 11972 12705 
-	}
-	manpower = 31777980
-	buildings_max_level_factor = 1.000
-	state_category = city
-
-	local_supplies = 0.0 
-=======
 	}
 	provinces = { 4431 6999 7240 11972 12705 }
 	manpower = 31777980
 	buildings_max_level_factor = 1.000
 	state_category = city
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

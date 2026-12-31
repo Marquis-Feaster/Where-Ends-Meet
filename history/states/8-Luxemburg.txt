@@ -1,21 +1,6 @@
 state = {
 	id = 8
 	name = "STATE_8"
-<<<<<<< Updated upstream
-	
-	state_category = town
-	
-	manpower = 294748
-	resources = {
-		steel = 14 # was: 5
-	}
-
-	history = {
-
-		owner = LUX
-		add_core_of = LUX
-
-=======
 	state_category = town
 	manpower = 294748
 	resources = {
@@ -23,29 +8,14 @@ state = {
 	}
 	history = {
 		owner = WEU
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 3
 			arms_factory = 1
 			industrial_complex = 3
 		}
-<<<<<<< Updated upstream
-		victory_points = { 
-			6583 5 # Luxembourg City
-		}
-		
-	}
-
-	provinces = {
-		6583 13375
-	}
-
-	local_supplies = 0.0 
-=======
 		victory_points = { 6583 5 }
 		add_core_of = WEU
 	}
 	provinces = { 6583 13375 }
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

@@ -1,20 +1,4 @@
 state = {
-<<<<<<< Updated upstream
-	id = 840 # Gojjam (including Gammu Gofa)
-	name = "STATE_840"
-	manpower = 900000
-	resources = {
-	}
-	
-	state_category = pastoral
-
-	history = {
-		set_variable = { ETH_state_development_production_speed = -0.3 }
-		set_variable = { ETH_state_development_local_building_slots_factor = -0.3 }
-		#set_variable = { ETH_state_decentralization_defence = 0.2 }
-		#set_variable = { ETH_state_decentralization_infrastructure = -0.3 }
-		#set_variable = { ETH_state_decentralization_resources = -0.3 }
-=======
 	id = 840
 	name = "STATE_840"
 	manpower = 900000
@@ -27,7 +11,6 @@ state = {
 		set_variable = {
 			ETH_state_development_local_building_slots_factor = -0.3
 		}
->>>>>>> Stashed changes
 		add_dynamic_modifier = {
 			modifier = ETH_state_development_dynamic_modifier
 		}
@@ -35,41 +18,16 @@ state = {
 			modifier = ETH_state_decentralization_dynamic_modifier
 			scope = ETH
 		}
-<<<<<<< Updated upstream
-		
-		buildings = {
-			# infrastructure = 1
-		}
-		
-		victory_points = { 
-			13242 2 
-		}
-		
-		owner = ETH
-		add_core_of = ETH
-		add_core_of = BEG
-
-=======
 		buildings = {}
 		victory_points = { 13242 2 }
 		owner = EAU
 		add_core_of = ETH
 		add_core_of = BEG
->>>>>>> Stashed changes
 		1936.6.1 = {
 			owner = ITA
 			controller = ITA
 		}
 	}
-<<<<<<< Updated upstream
-
-	provinces = {
- 		4954 13242
- 	}
-
-	local_supplies = 0.0 
-=======
 	provinces = { 4954 13242 }
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

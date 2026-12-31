@@ -1,40 +1,19 @@
 state = {
 	id = 910
-<<<<<<< Updated upstream
-	name="STATE_910"
-	state_category = small_island
-	manpower = 45819
-
-	history = {
-		owner = DEN
-=======
 	name = "STATE_910"
 	state_category = small_island
 	manpower = 45819
 	history = {
 		owner = NEU
->>>>>>> Stashed changes
 		add_core_of = DEN
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
-<<<<<<< Updated upstream
-		6361 = {
-=======
 			6361 = {
->>>>>>> Stashed changes
 				naval_base = 1
 			}
 		}
 	}
-<<<<<<< Updated upstream
-
-	provinces={
-		6361 
-	}
-	
-=======
 	provinces = { 6361 }
->>>>>>> Stashed changes
 	local_supplies = 0.000
 }

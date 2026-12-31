@@ -4,22 +4,13 @@ state = {
 	manpower = 661102
 	state_category = pastoral
 	history = {
-<<<<<<< Updated upstream
-		owner = ENG
-=======
 		owner = EAU
->>>>>>> Stashed changes
 		add_core_of = SUD
 		buildings = {
 			infrastructure = 1
 		}
 	}
 	provinces = {
-<<<<<<< Updated upstream
-		1914 4918 10743 10784 12862 12887 
-	}
-	
-=======
 		1914
 		4918
 		10743
@@ -27,7 +18,6 @@ state = {
 		12862
 		12887
 	}
->>>>>>> Stashed changes
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000
 }

@@ -1,21 +1,9 @@
-<<<<<<< Updated upstream
-state= { 
-	id = 856
-	name = "STATE_856"
-	
-	history = {
-
-		owner = SAU
-		add_core_of	= SAU
-
-=======
 state = {
 	id = 856
 	name = "STATE_856"
 	history = {
 		owner = AMA
 		add_core_of = SAU
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 1
 			arms_factory = 1
@@ -23,27 +11,6 @@ state = {
 				naval_base = 5
 			}
 		}
-<<<<<<< Updated upstream
-
-		victory_points = {
-			12883 1 
-		}
-
-		victory_points = {
-			5037 5
-		}
-	}
-	manpower = 500000
-	state_category = pastoral
-
-	provinces = {
-		1923 2090 5037 8073 10786 12883 
-	}
-
-	buildings_max_level_factor = 1.000
-	local_supplies = 0.000
-
-=======
 		victory_points = { 12883 1 }
 		victory_points = { 5037 5 }
 	}
@@ -59,5 +26,4 @@ state = {
 	}
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000
->>>>>>> Stashed changes
 }

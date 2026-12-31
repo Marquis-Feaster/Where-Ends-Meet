@@ -1,26 +1,3 @@
-<<<<<<< Updated upstream
-
-state={
-	id=131
-	name="STATE_131"
-	manpower = 2128860
-	
-	state_category = city
-	resources = {
-		steel = 18
-		coal = 23 #initial distribution
-		
-	}
-
-	history={
-		owner = ENG
-		add_core_of = ENG
-		victory_points = {
-			351 8 
-		}
-		buildings = {
-			infrastructure = 3 #was: 6
-=======
 state = {
 	id = 131
 	name = "STATE_131"
@@ -36,7 +13,6 @@ state = {
 		victory_points = { 351 8 }
 		buildings = {
 			infrastructure = 3
->>>>>>> Stashed changes
 			industrial_complex = 1
 			dockyard = 4
 			air_base = 6
@@ -51,15 +27,6 @@ state = {
 			}
 		}
 	}
-<<<<<<< Updated upstream
-
-	provinces={
-		351 11270 11299 
-	}
-
-	local_supplies=14.0 
-=======
 	provinces = { 351 11270 11299 }
 	local_supplies = 14.0
->>>>>>> Stashed changes
 }

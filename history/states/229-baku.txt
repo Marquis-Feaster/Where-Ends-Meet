@@ -1,20 +1,3 @@
-<<<<<<< Updated upstream
-state={
-	id=229
-	name="STATE_229"
-	resources={
-		oil=70 # was: 126.000
-	}
-
-	history={
-		owner = SOV
-		victory_points = {
-			7661 10 
-		}
-		victory_points = {
-			11674 1 
-		}
-=======
 state = {
 	id = 229
 	name = "STATE_229"
@@ -25,7 +8,6 @@ state = {
 		owner = CFR
 		victory_points = { 7661 10 }
 		victory_points = { 11674 1 }
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -34,19 +16,6 @@ state = {
 		}
 		add_core_of = SOV
 		add_core_of = AZR
-<<<<<<< Updated upstream
-
-	}
-
-	provinces={
-		1467 1536 1539 1610 4458 4473 4477 4545 4614 6763 7495 7661 9715 11645 11674 11704 12434 
-	}
-	manpower=2881049
-	buildings_max_level_factor=1.000
-	state_category=large_town
-
-	local_supplies=7.0 
-=======
 	}
 	provinces = {
 		1467
@@ -71,5 +40,4 @@ state = {
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 7.0
->>>>>>> Stashed changes
 }

@@ -3,25 +3,6 @@ state = {
 	name = "STATE_1010"
 	state_category = rural
 	manpower = 479801
-<<<<<<< Updated upstream
-
-	resources = {
-		oil = 3
-	}
-
-	history = {
-		owner = IRQ
-		add_core_of = IRQ
-		victory_points = {
-			12413 1 # Rumadiyah
-		}
-	}
-
-	provinces = {
-		1631 4951 12413 
-	}
-	
-=======
 	resources = {
 		oil = 3
 	}
@@ -31,7 +12,6 @@ state = {
 		victory_points = { 12413 1 }
 	}
 	provinces = { 1631 4951 12413 }
->>>>>>> Stashed changes
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000
 }

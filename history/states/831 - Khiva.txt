@@ -1,21 +1,4 @@
 state = {
-<<<<<<< Updated upstream
-
-	id = 831
-	name = "STATE_831" #Khiva
-
-	history = {
-	
-		victory_points = {
-			12465 1
-		}
-		owner = SOV
-		buildings = {
-			infrastructure = 2
-
-		}
-		
-=======
 	id = 831
 	name = "STATE_831"
 	history = {
@@ -24,30 +7,14 @@ state = {
 		buildings = {
 			infrastructure = 2
 		}
->>>>>>> Stashed changes
 		add_core_of = SOV
 		add_core_of = UZB
 		add_core_of = KKP
 		add_core_of = KHI
-<<<<<<< Updated upstream
-		
-	}
-
-	provinces = {
-		 10395 10435 12324 12454 12465
-	}
-	
-	manpower = 258430
-	buildings_max_level_factor = 1.000
-	state_category = rural
-
-	local_supplies = 0.0 
-=======
 	}
 	provinces = { 10395 10435 12324 12454 12465 }
 	manpower = 258430
 	buildings_max_level_factor = 1.000
 	state_category = rural
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

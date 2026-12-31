@@ -1,31 +1,3 @@
-<<<<<<< Updated upstream
-
-state={
-	id=447
-	name="STATE_447"
-	manpower = 3859239
-	resources={
-		oil=1 # was: 2
-		tungsten = 3 #maganese
-		steel = 3 #Maganese
-		
-	}
-	
-	state_category = town
-
-	history={
-		owner = ENG
-		
-		victory_points = {
-			4076 10 
-		}
-		
-		victory_points = {
-			1071 1 
-		}		
-		buildings = {
-			infrastructure = 3 #was: 5
-=======
 state = {
 	id = 447
 	name = "STATE_447"
@@ -42,7 +14,6 @@ state = {
 		victory_points = { 1071 1 }
 		buildings = {
 			infrastructure = 3
->>>>>>> Stashed changes
 			industrial_complex = 1
 			air_base = 6
 			4076 = {
@@ -50,17 +21,6 @@ state = {
 				naval_supply_hub = 1
 			}
 		}
-<<<<<<< Updated upstream
-
-		add_core_of = EGY
-	}
-
-	provinces={
-		1071 4076 4145 7091 7164 10073 11964  
-	}
-
-	local_supplies=0.0 
-=======
 		add_core_of = EGY
 	}
 	provinces = {
@@ -73,5 +33,4 @@ state = {
 		11964
 	}
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

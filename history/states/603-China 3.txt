@@ -1,27 +1,13 @@
-<<<<<<< Updated upstream
-state={
-	id=603
-	name="STATE_603"
-
-	history={
-		owner = CHI
-		add_core_of = CHI
-=======
 state = {
 	id = 603
 	name = "STATE_603"
 	history = {
 		owner = PRC
->>>>>>> Stashed changes
 		add_core_of = PRC
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1
 			arms_factory = 2
-<<<<<<< Updated upstream
-
-=======
->>>>>>> Stashed changes
 		}
 		1939.1.1 = {
 			buildings = {
@@ -29,30 +15,6 @@ state = {
 				infrastructure = 2
 				air_base = 1
 				arms_factory = 2
-<<<<<<< Updated upstream
-
-			}
-
-		}
-		victory_points = {
-			4504 3 
-		}
-
-	}
-
-	provinces={
-		1474 1884 4504 4532 7521 7549 7577 8095 10616 10819  
-	}
-	manpower=7543200
-
-	resources = {
-		coal = 3 # initial distribution
-	}
-	buildings_max_level_factor=1.000
-	state_category=town
-
-	local_supplies=3.0 
-=======
 			}
 		}
 		victory_points = { 4504 3 }
@@ -76,5 +38,4 @@ state = {
 	buildings_max_level_factor = 1.000
 	state_category = town
 	local_supplies = 3.0
->>>>>>> Stashed changes
 }

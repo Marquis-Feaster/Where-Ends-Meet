@@ -1,35 +1,5 @@
 state = {
 	id = 6
-<<<<<<< Updated upstream
-	name = "STATE_6" # Flanders
-	manpower = 2947700 # was 4747700
-
-	resources = {
-		steel = 4 # was: 48, then 25 then 15
-	}
-	
-	state_category = metropolis
-
-	history = {
-
-		owner = BEL
-		add_core_of = BEL
-
-		victory_points = { 
-			516 30 
-		}
-
-		victory_points = { 
-			6560 5 
-		}
-
-		victory_points = { 
-			3576 1 
-		}
-
-		buildings = {
-			infrastructure = 3 #was: 5
-=======
 	name = "STATE_6"
 	manpower = 2947700
 	resources = {
@@ -43,7 +13,6 @@ state = {
 		victory_points = { 3576 1 }
 		buildings = {
 			infrastructure = 3
->>>>>>> Stashed changes
 			arms_factory = 3
 			industrial_complex = 4
 			air_base = 2
@@ -51,22 +20,9 @@ state = {
 				naval_base = 3
 			}
 		}
-<<<<<<< Updated upstream
-		
-		add_extra_state_shared_building_slots = 2
-	
-	}
-
-	provinces = {
-		516 3576 6446 6560 
-	}
-
-	local_supplies = 0.0 
-=======
 		add_extra_state_shared_building_slots = 2
 		add_core_of = WEU
 	}
 	provinces = { 516 3576 6446 6560 }
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }

@@ -4,32 +4,14 @@ state = {
 	resources = {
 		steel = 10
 	}
-<<<<<<< Updated upstream
-
-	history = {
-
-		owner = CHI
-		add_core_of = CHI
-		add_core_of = PRC
-
-		victory_points = {
-			11865 1 # Wanxian
-		}
-
-=======
 	history = {
 		owner = PRC
 		add_core_of = PRC
 		victory_points = { 11865 1 }
->>>>>>> Stashed changes
 		buildings = {
 			infrastructure = 2
 			arms_factory = 1
 		}
-<<<<<<< Updated upstream
-
-=======
->>>>>>> Stashed changes
 		1936.1.1 = {
 			IF = {
 				limit = {
@@ -39,20 +21,6 @@ state = {
 				add_core_of = SIC
 			}
 		}
-<<<<<<< Updated upstream
-
-		1938.10.25 = {
-		IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				remove_core_of = SIC
-			}		
-			owner = CHI
-			controller = CHI
-		}
-		
-=======
 		1938.10.25 = {
 			IF = {
 				limit = {
@@ -63,22 +31,12 @@ state = {
 			owner = CHI
 			controller = CHI
 		}
->>>>>>> Stashed changes
 		1939.1.1 = {
 			buildings = {
 				industrial_complex = 1
 				infrastructure = 3
 				arms_factory = 1
 			}
-<<<<<<< Updated upstream
-
-		}
-
-	}
-
-	provinces = {
-		1893 2030 2091 4041 4141 5048 7256 7948 10144 10304 10822 11865 12274  
-=======
 		}
 	}
 	provinces = {
@@ -95,18 +53,9 @@ state = {
 		10822
 		11865
 		12274
->>>>>>> Stashed changes
 	}
 	manpower = 2724437
 	buildings_max_level_factor = 1.000
 	state_category = rural
-<<<<<<< Updated upstream
-
-	local_supplies = 0.0 
-}
-
-
-=======
 	local_supplies = 0.0
 }
->>>>>>> Stashed changes

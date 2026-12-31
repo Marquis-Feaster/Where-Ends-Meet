@@ -1,32 +1,5 @@
 state = {
 	id = 775
-<<<<<<< Updated upstream
-	name = "STATE_775" # BET - Borkou-Ennedi-Tibesti region
-	manpower = 18744
-	
-	state_category = wasteland
-	impassable = yes
-	force_link_ownership_to = 774 # Chad
-
-	history = {
-
-		owner = FRA
-		add_core_of = CHA
-
-		buildings = {
-			infrastructure = 0
-		}
-		
-	}
-
-	provinces = {
-		4902 5136 10893
-	}
-	
-	buildings_max_level_factor = 1.000
-
-	local_supplies = 1.0 
-=======
 	name = "STATE_775"
 	manpower = 18744
 	state_category = wasteland
@@ -41,5 +14,4 @@ state = {
 	provinces = { 4902 5136 10893 }
 	buildings_max_level_factor = 1.000
 	local_supplies = 1.0
->>>>>>> Stashed changes
 }

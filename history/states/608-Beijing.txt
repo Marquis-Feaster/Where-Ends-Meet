@@ -1,19 +1,3 @@
-<<<<<<< Updated upstream
-
-state={
-	id=608
-	name="STATE_608"
-	manpower = 9648400
-	
-	state_category = large_city
-
-	history = {
-
-		owner = CHI
-		add_core_of = CHI
-		add_core_of = PRC
-
-=======
 state = {
 	id = 608
 	name = "STATE_608"
@@ -22,7 +6,6 @@ state = {
 	history = {
 		owner = PRC
 		add_core_of = PRC
->>>>>>> Stashed changes
 		1936.1.1 = {
 			IF = {
 				limit = {
@@ -32,23 +15,6 @@ state = {
 				add_core_of = HBC
 			}
 		}
-<<<<<<< Updated upstream
-
-		buildings = {
-			infrastructure = 3 #was: 5
-			industrial_complex = 2
-			air_base = 3
-
-			9843 = {
-                landmark_forbidden_city = {
-                    level = 1
-                    allowed = {
-                        has_dlc = "No Compromise, No Surrender"
-                    }
-                }
-			}
-
-=======
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 2
@@ -61,43 +27,18 @@ state = {
 					}
 				}
 			}
->>>>>>> Stashed changes
 			10068 = {
 				naval_base = 2
 			}
 		}
-<<<<<<< Updated upstream
-
-		victory_points = {
-			9843 20 # Beijing 
-		}
-
-		victory_points = {
-			10068 2 # Tianjin
-		}
-
-		victory_points = {
-			12026 1 # Baoding
-		}
-
-=======
 		victory_points = { 9843 20 }
 		victory_points = { 10068 2 }
 		victory_points = { 12026 1 }
->>>>>>> Stashed changes
 		1938.10.25 = {
 			owner = CHI
 			controller = JAP
 		}
 	}
-<<<<<<< Updated upstream
-
-	provinces={
-		1134 4137 4140 6828 9843 9969 10068 11761 12026 
-	}
-
-	local_supplies=0.0 
-=======
 	provinces = {
 		1134
 		4137
@@ -110,5 +51,4 @@ state = {
 		12026
 	}
 	local_supplies = 0.0
->>>>>>> Stashed changes
 }
