@@ -1,0 +1,12 @@
+United_States_Army = {
+	army_attack_factor = USAAF
+	army_org_factor = USORGF
+	acclimatization_cold_climate_gain_factor = USCAF
+	air_cas_efficiency = USCASF
+	icon = GFX_AST_ace_m_1
+}
+Chinese_Intervention_Attack_Bonuses = {
+	icon = GFX_idea_Chinese_Intervention_Attack_Bonuses
+	army_attack_factor = CIAF
+	army_org_factor = CIORGF
+}
