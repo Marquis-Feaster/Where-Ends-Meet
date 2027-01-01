@@ -29,4 +29,65 @@ characters = {
 			logistics_skill = 4
 		}
 	}
+	Gen_Marquis = {
+		name = Gen_Marquis
+		country_leader = {
+			ideology = populism
+			expire = "1965.1.1.1"
+			traits = {}
+			id = -1
+		}
+		field_marshal = {
+			traits = {}
+			skill = 3
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	MGEN_Ellenbolt = {
+		name = MGEN_Ellenbolt
+		corps_commander = {
+			traits = {}
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 7
+			logistics_skill = 6
+		}
+	}
+	MGEN_Snow = {
+		name = MGEN_Snow
+		corps_commander = {
+			traits = {}
+			skill = 6
+			attack_skill = 6
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	LT_General_Decker = {
+		name = LT_General_Decker
+		corps_commander = {
+			traits = {}
+			skill = 8
+			attack_skill = 5
+			defense_skill = 6
+			planning_skill = 7
+			logistics_skill = 7
+		}
+	}
+	MGEN_Marone = {
+		name = MGEN_Marone
+		corps_commander = {
+			traits = {}
+			skill = 3
+			attack_skill = 3
+			defense_skill = 6
+			planning_skill = 2
+			logistics_skill = 10
+		}
+	}
 }

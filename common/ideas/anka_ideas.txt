@@ -1,18 +1,5 @@
 ideas = {
 	country = {
-		chinese_intervention = {
-			allowed = {
-				always = yes
-			}
-			removal_cost = -1
-			picture = Chinese_Intervention
-			modifier = {
-				army_org_factor = 0.05
-				air_cas_efficiency = 0.05
-				army_attack_factor = 0.1
-			}
-			ledger = military
-		}
 		federal_ideals = {
 			allowed = {
 				always = yes
@@ -44,14 +31,6 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			modifier = {}
-		}
-		the_US_Army = {
-			allowed = {
-				always = yes
-			}
-			removal_cost = -1
-			picture = the_US_Army
 			modifier = {}
 		}
 		the_US_navy = {

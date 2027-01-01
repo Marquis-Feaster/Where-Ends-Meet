@@ -27,4 +27,8 @@ spriteTypes = {
 		name = "GFX_idea_the_US_airforce"
 		texturefile = "gfx/interface/ideas/the_US_airforce.dds"
 	}
+	SpriteType = {
+		name = "GFX_idea_Chinese_Intervention_Attack_Bonuses"
+		texturefile = "gfx/interface/ideas/Chinese_Intervention_Attack_Bonuses.dds"
+	}
 }
