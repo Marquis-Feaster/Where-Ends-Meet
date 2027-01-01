@@ -26,28 +26,5 @@ ideas = {
 			picture = european_protector
 			modifier = {}
 		}
-		the_USMC = {
-			allowed = {
-				always = yes
-			}
-			removal_cost = -1
-			modifier = {}
-		}
-		the_US_navy = {
-			allowed = {
-				always = yes
-			}
-			removal_cost = -1
-			picture = the_US_navy
-			modifier = {}
-		}
-		the_US_airforce = {
-			allowed = {
-				always = yes
-			}
-			removal_cost = -1
-			picture = the_US_airforce
-			modifier = {}
-		}
 	}
 }

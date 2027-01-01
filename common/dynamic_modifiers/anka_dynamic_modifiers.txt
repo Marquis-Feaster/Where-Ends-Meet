@@ -10,3 +10,13 @@ Chinese_Intervention_Attack_Bonuses = {
 	army_attack_factor = CIAF
 	army_org_factor = CIORGF
 }
+United_States_Marines = {
+	icon = GFX_AST_ace_m_1
+	extra_marine_supply_grace = EMSG
+	naval_invasion_capacity = MNIC
+	special_forces_cap = MSFC
+	naval_invasion_prep_speed = MNPS
+}
+United_States_Navy = {
+	icon = GFX_AST_ace_m_1
+}

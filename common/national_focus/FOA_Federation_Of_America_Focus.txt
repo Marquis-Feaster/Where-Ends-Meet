@@ -208,6 +208,9 @@ focus_tree = {
 		prerequisite = {
 			focus = The_One_True_China
 		}
+		available = {
+			has_completed_focus = Legacy_Of_The_Boxer_Rebellion
+		}
 	}
 	focus = {
 		id = Failure_To_Report
@@ -858,6 +861,9 @@ focus_tree = {
 		prerequisite = {
 			focus = Legacy_Of_The_Boxers
 		}
+		available = {
+			has_completed_focus = Increased_Carrier_Output
+		}
 	}
 	focus = {
 		id = Blockade_The_Russians
@@ -1038,7 +1044,23 @@ focus_tree = {
 		x = 51
 		y = 5
 		cost = 10
-		completion_reward = {}
+		completion_reward = {
+			set_variable = {
+				EMSG = 0.1
+			}
+			set_variable = {
+				MNIC = 6
+			}
+			set_variable = {
+				MSFC = 24
+			}
+			set_variable = {
+				MNPS = 0.2
+			}
+			add_dynamic_modifier = {
+				modifier = United_States_Marines
+			}
+		}
 		prerequisite = {
 			focus = State_Of_The_Military
 		}
