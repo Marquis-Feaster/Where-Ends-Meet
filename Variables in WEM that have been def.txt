@@ -1,13 +1,14 @@
 Variables in WEM that have been defined:
 
 USAAF is the United States Army Attack Factor
-
 USORGF is the United States Org Factor
-
 USCAF is the United States Cold Acclimation Factor
-
 USCASF is the United States CAS Factor
 
 CIAF Chinese Intervention Attack Factor
-
 CIORGF Chinese Intervention Org factor
+
+EMSG - Extra Marine Supply Grace
+MNIC - Marine Naval Invasion Capacity
+MSFC - Marine Special Forces Cap
+MNPS - Naval Invasion Prep Speed
