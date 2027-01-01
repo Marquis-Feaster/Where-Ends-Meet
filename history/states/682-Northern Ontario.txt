@@ -11,6 +11,7 @@ state = {
 	history = {
 		owner = FOC
 		add_core_of = FOC
+		add_core_of = CAN
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1

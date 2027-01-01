@@ -20,6 +20,7 @@ state = {
 			}
 		}
 		add_core_of = WEU
+		add_core_of = FRA
 	}
 	provinces = {
 		648

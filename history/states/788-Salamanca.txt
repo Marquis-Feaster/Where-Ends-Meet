@@ -11,6 +11,7 @@ state = {
 			infrastructure = 3
 		}
 		add_core_of = IEU
+		add_core_of = SPR
 	}
 	provinces = {
 		794

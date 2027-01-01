@@ -15,6 +15,7 @@ state = {
 			}
 		}
 		add_core_of = WEU
+		add_core_of = HOL
 	}
 	provinces = {
 		6241

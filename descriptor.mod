@@ -9,7 +9,7 @@ replace_path="common/decisions"
 replace_path="music"
 replace_path="music/hoi2"
 replace_path="music/hoi3"
-version="1.03"
+version="1.04"
 tags={
 	"Technologies"
 	"National Focuses"

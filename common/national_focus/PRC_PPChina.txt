@@ -7,10 +7,6 @@ focus_tree = {
 			tag = PRC
 		}
 	}
-	continuous_focus_position = {
-		x = 100000
-		y = 100000
-	}
 	default = no
 	reset_on_civilwar = no
 	focus = {
@@ -1065,5 +1061,9 @@ focus_tree = {
 		prerequisite = {
 			focus = Operation_Snowy_Tundra
 		}
+	}
+	continuous_focus_position = {
+		x = 10000
+		y = 10000
 	}
 }

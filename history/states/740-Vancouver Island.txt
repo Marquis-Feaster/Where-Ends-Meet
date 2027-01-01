@@ -7,6 +7,7 @@ state = {
 		owner = FCA
 		add_core_of = FOA
 		add_core_of = FOC
+		add_core_of = CAN
 		buildings = {
 			infrastructure = 1
 		}

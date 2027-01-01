@@ -8,13 +8,14 @@ state = {
 	history = {
 		owner = PGQ
 		add_core_of = FOC
+		add_core_of = PGQ
+		add_core_of = CAN
 		buildings = {
 			infrastructure = 1
 			3691 = {
 				naval_base = 1
 			}
 		}
-		add_core_of = PGQ
 	}
 	provinces = {
 		490

@@ -19,6 +19,7 @@ state = {
 			air_base = 1
 		}
 		add_core_of = WEU
+		add_core_of = BEL
 	}
 	provinces = { 3516 9536 11519 13081 }
 	local_supplies = 14.0

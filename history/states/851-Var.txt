@@ -23,6 +23,7 @@ state = {
 			}
 		}
 		add_core_of = WEU
+		add_core_of = FRA
 	}
 	provinces = { 911 956 3928 3961 }
 	local_supplies = 0.0

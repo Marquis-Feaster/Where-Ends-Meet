@@ -11,6 +11,7 @@ state = {
 		}
 		add_core_of = FOC
 		add_core_of = FOA
+		add_core_of = CAN
 	}
 	provinces = { 1869 }
 	manpower = 12684

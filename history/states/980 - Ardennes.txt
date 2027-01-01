@@ -17,6 +17,7 @@ state = {
 			}
 		}
 		add_core_of = WEU
+		add_core_of = BEL
 	}
 	provinces = { 3488 6537 9418 9444 11407 }
 	local_supplies = 14.0

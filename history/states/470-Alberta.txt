@@ -9,6 +9,8 @@ state = {
 		}
 		victory_points = { 3010 3 }
 		add_core_of = FOC
+		add_core_of = CAN
+		add_core_of = FAL
 	}
 	provinces = {
 		515

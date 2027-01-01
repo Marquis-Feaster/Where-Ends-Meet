@@ -13,6 +13,7 @@ state = {
 			}
 		}
 		add_core_of = IEU
+		add_core_of = SPR
 	}
 	provinces = {
 		738

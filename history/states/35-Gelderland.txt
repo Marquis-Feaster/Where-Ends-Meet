@@ -11,6 +11,7 @@ state = {
 		victory_points = { 6496 3 }
 		victory_points = { 11562 1 }
 		add_core_of = WEU
+		add_core_of = HOL
 	}
 	provinces = {
 		480

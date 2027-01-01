@@ -7,6 +7,7 @@ state = {
 		owner = FCA
 		add_core_of = FOC
 		add_core_of = FOA
+		add_core_of = CAN
 	}
 	provinces = { 3606 7869 7891 }
 	buildings_max_level_factor = 1.000

@@ -13,6 +13,7 @@ state = {
 		}
 		victory_points = { 10765 5 }
 		add_core_of = PGM
+		add_core_of = MEX
 	}
 	provinces = {
 		2069

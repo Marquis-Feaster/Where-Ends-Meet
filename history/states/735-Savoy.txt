@@ -5,7 +5,6 @@ state = {
 	manpower = 907500
 	history = {
 		owner = WEU
-		add_claim_by = SPM
 		victory_points = { 778 1 }
 		victory_points = { 9909 5 }
 		buildings = {
@@ -15,6 +14,7 @@ state = {
 			}
 		}
 		add_core_of = WEU
+		add_core_of = FRA
 	}
 	provinces = {
 		764

@@ -12,6 +12,7 @@ state = {
 		}
 		add_core_of = FOC
 		add_core_of = PGQ
+		add_core_of = CAN
 	}
 	provinces = {
 		1426
