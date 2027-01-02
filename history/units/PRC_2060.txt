@@ -1,0 +1,128 @@
+division_template = {
+	name = "Infantry division"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+		infantry = {
+			x = 1
+			y = 1
+		}
+		infantry = {
+			x = 1
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 3
+		}
+		artillery_brigade = {
+			x = 2
+			y = 0
+		}
+		artillery_brigade = {
+			x = 2
+			y = 1
+		}
+		motorized = {
+			x = 3
+			y = 0
+		}
+		motorized = {
+			x = 3
+			y = 1
+		}
+		mechanized = {
+			x = 4
+			y = 0
+		}
+		mechanized = {
+			x = 4
+			y = 1
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		anti_air = {
+			x = 0
+			y = 1
+		}
+		anti_tank = {
+			x = 0
+			y = 2
+		}
+		military_police = {
+			x = 0
+			y = 3
+		}
+		recon = {
+			x = 0
+			y = 4
+		}
+	}
+}
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "PRC"
+		}
+		requested_factories = 5
+		progress = 0.50
+		efficiency = 80
+	}
+}
+units = {
+	division = {
+		division_template = "Infantry division"
+		location = 4140
+	}
+	division = {
+		division_template = "Infantry division"
+		location = 4140
+	}
+	division = {
+		division_template = "Infantry division"
+		location = 4140
+	}
+	division = {
+		division_template = "Infantry division"
+		location = 4140
+	}
+	division = {
+		division_template = "Infantry division"
+		location = 4140
+	}
+	division = {
+		division_template = "Infantry division"
+		location = 4140
+	}
+	division = {
+		division_template = "Infantry division"
+		location = 4140
+	}
+	division = {
+		division_template = "Infantry division"
+		location = 4140
+	}
+}

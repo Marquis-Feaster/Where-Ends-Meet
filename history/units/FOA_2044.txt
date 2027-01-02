@@ -82,4 +82,379 @@ division_template = {
 		}
 	}
 }
-units = {}
+division_template = {
+	name = "National Guard"
+	division_names_group = FOA_infantry
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		hq_infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+		hq_infantry = {
+			x = 1
+			y = 1
+		}
+		infantry = {
+			x = 1
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 3
+		}
+		infantry = {
+			x = 2
+			y = 0
+		}
+		infantry = {
+			x = 2
+			y = 1
+		}
+		infantry = {
+			x = 2
+			y = 2
+		}
+		infantry = {
+			x = 2
+			y = 3
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		logistics_company = {
+			x = 0
+			y = 1
+		}
+		maintenance_company = {
+			x = 0
+			y = 2
+		}
+		military_police = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Mechanized Infantry"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		mechanized = {
+			x = 0
+			y = 3
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 1
+			y = 2
+		}
+		mechanized = {
+			x = 1
+			y = 3
+		}
+		motorized = {
+			x = 2
+			y = 0
+		}
+		motorized = {
+			x = 2
+			y = 1
+		}
+		motorized = {
+			x = 3
+			y = 0
+		}
+		motorized = {
+			x = 3
+			y = 1
+		}
+		medium_armor = {
+			x = 4
+			y = 0
+		}
+		medium_armor = {
+			x = 4
+			y = 1
+		}
+	}
+	support = {
+		anti_air = {
+			x = 0
+			y = 0
+		}
+		anti_tank = {
+			x = 0
+			y = 1
+		}
+		engineer = {
+			x = 0
+			y = 2
+		}
+		recon = {
+			x = 0
+			y = 3
+		}
+		signal_company = {
+			x = 0
+			y = 4
+		}
+	}
+	division_names_group = FOA_infantry
+}
+division_template = {
+	name = "Heavy Division"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		hq_infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+		infantry = {
+			x = 1
+			y = 1
+		}
+		hq_infantry = {
+			x = 1
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 3
+		}
+		light_armor = {
+			x = 2
+			y = 0
+		}
+		light_armor = {
+			x = 2
+			y = 1
+		}
+		light_armor = {
+			x = 2
+			y = 2
+		}
+		mechanized = {
+			x = 3
+			y = 0
+		}
+		mechanized = {
+			x = 3
+			y = 1
+		}
+		mechanized = {
+			x = 4
+			y = 0
+		}
+		mechanized = {
+			x = 4
+			y = 1
+		}
+	}
+	support = {
+		anti_air = {
+			x = 0
+			y = 0
+		}
+		anti_tank = {
+			x = 0
+			y = 1
+		}
+		engineer = {
+			x = 0
+			y = 2
+		}
+		recon = {
+			x = 0
+			y = 3
+		}
+		armored_signal = {
+			x = 0
+			y = 4
+		}
+	}
+}
+division_template = {
+	name = "Mountaineer Division"
+	regiments = {
+		mountaineers = {
+			x = 0
+			y = 0
+		}
+		mountaineers = {
+			x = 0
+			y = 1
+		}
+		mountaineers = {
+			x = 0
+			y = 2
+		}
+		mountaineers = {
+			x = 1
+			y = 0
+		}
+		mountaineers = {
+			x = 1
+			y = 1
+		}
+		mountaineers = {
+			x = 1
+			y = 2
+		}
+		mountaineers = {
+			x = 2
+			y = 0
+		}
+		mountaineers = {
+			x = 2
+			y = 1
+		}
+		mountaineers = {
+			x = 2
+			y = 2
+		}
+		mountaineers = {
+			x = 3
+			y = 0
+		}
+		mountaineers = {
+			x = 3
+			y = 1
+		}
+		mountaineers = {
+			x = 3
+			y = 2
+		}
+	}
+	support = {
+		anti_air = {
+			x = 0
+			y = 0
+		}
+		anti_tank = {
+			x = 0
+			y = 1
+		}
+		helicopter_recon = {
+			x = 0
+			y = 2
+		}
+		signal_company = {
+			x = 0
+			y = 3
+		}
+		engineer = {
+			x = 0
+			y = 4
+		}
+	}
+}
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "FOA"
+		}
+		requested_factories = 5
+		progress = 0.50
+		efficiency = 80
+	}
+}
+units = {
+	division = {
+		division_template = "Light Division"
+		name = "10th Light Division "The Mountaineers""
+		location = 4747
+	}
+	division = {
+		division_template = "Light Division"
+		name = "71st Light Division "The Red Circle""
+		location = 4747
+	}
+	division = {
+		division_template = "Light Division"
+		name = "89th Light Division "The Rolling W""
+		location = 7442
+	}
+	division = {
+		division_template = "Mechanized Infantry"
+		name = "4th Motorized Division "Ivy Division""
+		location = 7442
+	}
+	division = {
+		division_template = "Mechanized Infantry"
+		name = "6th Motorized Division "Red Star""
+		location = 10327
+	}
+	division = {
+		division_template = "Mechanized Infantry"
+		name = "7th Motorized Division "Hourglass Division""
+		location = 10327
+	}
+	division = {
+		division_template = "Mechanized Infantry"
+		name = "8th Motorized Division "Golden Arrow Division Pathfinder""
+		location = 10690
+	}
+	division = {
+		division_template = "Mechanized Infantry"
+		name = "90th Motorized Division "Tough 'Ombres""
+		location = 10690
+	}
+	division = {
+		division_template = "Mountaineer Division"
+		name = "10th Mountain Division "The Mountaineers""
+		location = 12155
+	}
+}
