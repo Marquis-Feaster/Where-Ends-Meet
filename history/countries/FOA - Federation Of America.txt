@@ -46,3 +46,4 @@ add_to_faction = FOC
 add_to_faction = PGC
 add_to_faction = PCM
 add_to_faction = PGQ
+add_nuclear_bombs = 999

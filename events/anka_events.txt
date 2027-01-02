@@ -29,3 +29,14 @@ news_event = {
 	}
 	major = yes
 }
+country_event = {
+	id = FOA_Events.3
+	title = FOA_Events.3.t
+	desc = FOA_Events.3.d
+	picture = GFX_report_event_generic_sign_treaty
+	is_triggered_only = yes
+	option = {
+		name = FOA_Events.3.a
+	}
+	fire_only_once = yes
+}

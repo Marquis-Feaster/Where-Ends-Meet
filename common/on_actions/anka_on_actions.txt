@@ -1,1 +1,21 @@
-on_actions = {}
+on_actions = {
+	on_nuke_drop = {
+		effect = {
+			if = {
+				limit = {
+					FROM = {
+						OWNER = {
+							is_major = yes
+						}
+					}
+				}
+				ROOT = {
+					news_event = {
+						id = FOA_Events.3
+						days = 5
+					}
+				}
+			}
+		}
+	}
+}
